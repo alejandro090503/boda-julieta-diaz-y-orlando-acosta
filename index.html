@@ -44,7 +44,8 @@
 
 /* ── RESET ── */
 *{margin:0;padding:0;box-sizing:border-box}
-html,body{overflow-x:hidden;max-width:100vw}
+html{overflow-x:hidden;overflow-x:clip}
+body{overflow:visible;overflow-x:clip;max-width:100vw}
 a,button,input,select,textarea{touch-action:manipulation}
 html{scroll-behavior:auto}
 body{
@@ -168,6 +169,7 @@ body{
   max-width:430px;
   margin:0 auto;
   overflow:hidden;
+  overflow:clip;
   position:relative;
   z-index:1;
   visibility:hidden;
@@ -649,7 +651,7 @@ body{
 }
 
 /* ── GALERÍA RUEDA 3D ── */
-#galeria{padding:72px 28px 80px;background:var(--bg);text-align:center;overflow:visible}
+#galeria{text-align:center}
 .wheel-scene{
   position:relative;
   width:100%;
@@ -1367,32 +1369,50 @@ html{background:var(--bg)}
 }
 @keyframes goldSweep{0%,100%{background-position:0% 0}50%{background-position:100% 0}}
 
-/* Portada: foto en tarjeta con reflejo nacarado que sigue el dedo */
-#hero{height:100vh;height:100dvh;min-height:600px;display:flex;align-items:center;justify-content:center;padding:52px 0 86px;overflow:hidden;
-  background:radial-gradient(70% 45% at 50% 34%,rgba(247,231,206,.95),rgba(247,231,206,0) 70%),radial-gradient(60% 40% at 12% 92%,rgba(91,18,48,.10),transparent 70%),radial-gradient(55% 38% at 92% 8%,rgba(201,154,69,.14),transparent 70%),var(--bg)}
-#hero .lp-caida{z-index:1}
-#hero .lp-niebla{top:auto;height:46%;bottom:0}
-.hero-content{position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;padding:0 22px}
-.hero-eyebrow{margin-bottom:14px}
-.glare-stage{position:relative;perspective:900px;margin:0 0 20px;touch-action:pan-y}
-.glare{position:relative;width:min(270px,66vw,calc(46dvh*.72));aspect-ratio:.72;border-radius:20px;transform-style:preserve-3d;
-  transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .12s linear;
-  box-shadow:0 34px 60px -26px rgba(60,7,27,.55),0 0 0 1px rgba(201,154,69,.55),0 0 0 7px rgba(251,246,238,.9),0 0 0 8px rgba(153,101,21,.35)}
-.glare .ph{position:absolute;inset:0;border-radius:20px;overflow:hidden}
-.glare .ph-img{position:absolute;inset:0;background:url('portada.jpg') center/cover no-repeat var(--surface);transform-origin:50% 40%;will-change:transform}
-.glare .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(60,7,27,0) 55%,rgba(60,7,27,.35))}
-.glare .gl{position:absolute;inset:0;border-radius:20px;pointer-events:none;mix-blend-mode:overlay;
-  background:radial-gradient(farthest-corner circle at var(--gx,50%) var(--gy,30%),rgba(255,250,240,.85) 0%,rgba(255,246,230,.25) 22%,rgba(30,2,10,.28) 90%)}
-/* tornasol de nácar: rosa → champán → lila, se mueve con la inclinación */
-.glare .holo{position:absolute;inset:0;border-radius:20px;pointer-events:none;mix-blend-mode:color-dodge;opacity:.42;
-  background:linear-gradient(115deg,transparent 24%,rgba(255,196,214,.5) calc(var(--hp,45%) - 6%),rgba(255,226,180,.55) var(--hp,45%),rgba(214,200,255,.45) calc(var(--hp,45%) + 7%),rgba(196,236,230,.3) calc(var(--hp,45%) + 13%),transparent calc(var(--hp,45%) + 22%))}
-.glare-perla{position:absolute;z-index:4;pointer-events:none;filter:drop-shadow(2px 6px 8px rgba(60,7,27,.35))}
-.glare-perla--a{left:-18px;bottom:-14px}
-.glare-perla--b{right:-10px;top:22px}
-.hero-names{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(44px,12.5vw,60px);line-height:1;color:var(--wine);margin:0;display:flex;flex-direction:column;align-items:center;letter-spacing:.5px}
-.hero-names .hero-amp{display:block;font-style:italic;font-size:.55em;margin:.06em 0 .02em;color:var(--gold)}
+/* Portada: foto completa que se funde al marfil, velo vino bajo los nombres, horizonte de luz y polvo de estrellas (21st · 29) */
+#hero{height:100vh;height:100dvh;min-height:620px;display:block;padding:0;overflow:hidden;background:var(--bg);position:relative}
+.hero-photo{position:absolute;left:0;right:0;top:0;height:88%;overflow:hidden;
+  -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 62%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 62%,transparent 100%)}
+.hero-photo .ph-img{position:absolute;inset:-4%;background:url('portada.jpg') 50% 30%/cover no-repeat var(--surface);transform-origin:50% 40%;will-change:transform}
+.hero-velo{position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(180deg,rgba(42,4,18,.28) 0%,rgba(42,4,18,0) 22%,rgba(42,4,18,0) 36%,rgba(42,4,18,.78) 56%,rgba(42,4,18,.92) 70%,rgba(42,4,18,.6) 84%,rgba(251,246,238,0) 100%)}
+#hero .lp-caida{z-index:2}
+.hero-content{position:absolute;left:0;right:0;bottom:36%;z-index:3;display:flex;flex-direction:column;align-items:center;padding:0 22px;text-align:center}
+.hero-eyebrow{color:var(--gold-hi)!important;margin-bottom:10px}
+.hero-names{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(46px,13vw,60px);line-height:.98;margin:0;display:flex;flex-direction:column;align-items:center;letter-spacing:.01em}
+.hero-names .hero-amp{display:block;font-style:italic;font-weight:500;font-size:.48em;margin:.08em 0;color:#E9CB8B}
 .hero-names .lp-glints{display:inline-block}
-.scroll-hint{bottom:18px}
+.hero-horizon{position:absolute;left:50%;bottom:31%;z-index:3;transform:translateX(-50%);width:78%;height:1.5px;
+  background:linear-gradient(90deg,transparent,#B8862F 22%,#FFF3DA 50%,#B8862F 78%,transparent);box-shadow:0 0 18px 3px rgba(243,220,166,.5)}
+.hero-horizon::after{content:"";position:absolute;left:35%;right:35%;top:-3px;height:7px;background:radial-gradient(closest-side,#FFF6E2,transparent);filter:blur(3px)}
+.hero-dust{position:absolute;left:0;right:0;bottom:12%;height:19%;z-index:2;width:100%;pointer-events:none;
+  -webkit-mask-image:radial-gradient(62% 90% at 50% 0%,#000 25%,transparent 100%);mask-image:radial-gradient(62% 90% at 50% 0%,#000 25%,transparent 100%)}
+.hero-flare{position:absolute;left:50%;bottom:31%;width:240px;height:240px;margin:0 0 -120px -120px;z-index:3;pointer-events:none;
+  background:url(assets/flare.webp) center/contain no-repeat;opacity:.55;animation:heroFl 7s ease-in-out infinite}
+@keyframes heroFl{0%,100%{opacity:.35;transform:scale(.9)}50%{opacity:.72;transform:scale(1.05)}}
+.scroll-hint{bottom:14px;z-index:4}
+
+/* Galería en diagonal premium (21st · 31) en vino y champán */
+.diag{position:relative;height:300vh;background:#2a0412;padding:0!important}
+.diag-fade{position:absolute;left:0;right:0;height:160px;z-index:7;pointer-events:none}
+.diag-fade--top{top:0;background:linear-gradient(180deg,var(--bg),rgba(42,4,18,0))}
+.diag-fade--bot{bottom:0;background:linear-gradient(0deg,var(--bg),rgba(42,4,18,0))}
+.diag-st{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;perspective:1100px}
+.diag-rig{position:absolute;left:50%;top:50%;width:1100px;margin-left:-550px;transform-style:preserve-3d;display:grid;gap:14px;will-change:transform}
+.diag-rw{display:flex;gap:14px;will-change:transform}
+.diag-c{flex:none;width:230px;aspect-ratio:3/4;position:relative;border-radius:3px;overflow:hidden;background:#3c071b;box-shadow:0 26px 40px -22px rgba(0,0,0,.85)}
+.diag-rw.w .diag-c{aspect-ratio:4/3;width:280px}
+.diag-c img{width:100%;height:100%;object-fit:cover;transform:scale(1.08)}
+.diag-c::before{content:"";position:absolute;inset:7px;border:1px solid rgba(243,220,166,.5);z-index:2;pointer-events:none}
+.diag-c::after{content:"";position:absolute;inset:0;z-index:3;background:linear-gradient(115deg,transparent 35%,rgba(255,244,220,.22) 48%,transparent 60%) 0 0/300% 100% no-repeat;background-position:var(--sw,140%) 0}
+.diag-c i{position:absolute;inset:0;z-index:3;background:#2a0412;pointer-events:none}
+.diag-fog{position:absolute;inset:0;z-index:4;pointer-events:none;background:radial-gradient(85% 65% at 50% 50%,transparent 40%,rgba(42,4,18,.88) 100%)}
+.diag-grain{position:absolute;inset:-50%;z-index:5;pointer-events:none;opacity:.07;background-image:var(--grain);animation:diagGr .9s steps(4) infinite}
+@keyframes diagGr{0%{transform:translate(0,0)}25%{transform:translate(-4%,3%)}50%{transform:translate(3%,-2%)}75%{transform:translate(-2%,-4%)}100%{transform:translate(0,0)}}
+.diag-ttl{position:absolute;left:0;right:0;top:11%;z-index:6;text-align:center}
+.diag-ttl .eyebrow{color:var(--gold-hi)}
+.diag-h{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:2.6rem;line-height:1.1;margin:6px 0 0;
+  background:linear-gradient(176deg,#FFF8EA 6%,#F3DCA6 30%,#E1BE7A 55%,#B8862F 78%,#F3DCA6);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;padding:.1em .3em}
 
 /* Fecha para rascar: perla viva en la esquina y barrido de luz en la lámina */
 .scratch-wrap{position:relative;width:min(100%,330px);margin:0 auto}
@@ -1477,7 +1497,7 @@ html{background:var(--bg)}
 #footer>*:not(.lp-caida):not(.lp-niebla){position:relative;z-index:3}
 
 @media (prefers-reduced-motion:reduce){
-  .glare{transform:none!important}
+  .hero-photo .ph-img,.hero-flare,.diag-grain{animation:none!important}
   .scratch-sheen::before,.cd-num,.dc-fig img,.dc-swatch,.dc-swatch-dot,.dc-swatch-dot::after,.bx-rim i,.bx-sheen i,.bx-flare b{animation:none!important}
 }
 </style>
@@ -1521,25 +1541,20 @@ html{background:var(--bg)}
 
   <!-- ── 1. HERO ── -->
   <section id="hero">
-    <canvas class="lp-caida" data-sprites="assets/perla-1.webp,assets/perla-2.webp,assets/perla-3.webp" data-n="7"></canvas>
-    <div class="lp-niebla"></div>
+    <div class="hero-photo"><div class="ph-img" id="heroBg"></div></div>
+    <div class="hero-velo"></div>
+    <canvas class="lp-caida" data-sprites="assets/perla-1.webp,assets/perla-2.webp,assets/perla-3.webp" data-n="6"></canvas>
     <div class="hero-content">
       <span class="hero-eyebrow rv">Nos casamos</span>
-      <div class="glare-stage rv" id="glareStage">
-        <div class="glare" id="glare">
-          <div class="ph"><div class="ph-img" id="heroBg"></div></div>
-          <div class="holo"></div><div class="gl"></div>
-          <div class="lp-flare" data-x="20%" data-y="14%" data-s=".85"></div>
-        </div>
-        <canvas class="nacar-suelta glare-perla glare-perla--a" data-size="58" aria-hidden="true"></canvas>
-        <canvas class="nacar-suelta glare-perla glare-perla--b" data-size="30" aria-hidden="true"></canvas>
-      </div>
       <h1 class="hero-names rv" aria-label="Julieta y Orlando">
-        <span class="lp-glints"><span class="lp-cascada lp-claro">Julieta</span></span>
+        <span class="lp-glints"><span class="lp-cascada">Julieta</span></span>
         <span class="hero-amp">&amp;</span>
-        <span class="lp-glints"><span class="lp-cascada lp-claro">Orlando</span></span>
+        <span class="lp-glints"><span class="lp-cascada">Orlando</span></span>
       </h1>
     </div>
+    <div class="hero-flare" aria-hidden="true"></div>
+    <div class="hero-horizon" aria-hidden="true"></div>
+    <canvas class="hero-dust" aria-hidden="true"></canvas>
     <div class="scroll-hint" id="scrollHint">
       <span class="scroll-hint-txt">Desliza</span>
       <span class="scroll-hint-arrow">
@@ -1995,60 +2010,20 @@ html{background:var(--bg)}
   <!-- ── HILO DE PERLAS ── -->
   <div class="pearl-strand " aria-hidden="true"><svg viewBox="0 0 320 70" width="320" height="70"><path class="pl-thread" d="M6 10 Q160.0 62 314 10" fill="none" stroke="#C99A45" stroke-width=".7" opacity=".6"/><circle class="pl" cx="6.0" cy="10.0" r="2.2" fill="url(#pg)"/><circle class="pl" cx="21.4" cy="14.9" r="2.5" fill="url(#pg)"/><circle class="pl" cx="36.8" cy="19.4" r="2.7" fill="url(#pg)"/><circle class="pl" cx="52.2" cy="23.3" r="3.0" fill="url(#pg)"/><circle class="pl" cx="67.6" cy="26.6" r="3.2" fill="url(#pg)"/><circle class="pl" cx="83.0" cy="29.5" r="3.5" fill="url(#pg)"/><circle class="pl" cx="98.4" cy="31.8" r="3.8" fill="url(#pg)"/><circle class="pl" cx="113.8" cy="33.7" r="4.0" fill="url(#pg)"/><circle class="pl" cx="129.2" cy="35.0" r="4.3" fill="url(#pg)"/><circle class="pl" cx="144.6" cy="35.7" r="4.5" fill="url(#pg)"/><circle class="pl" cx="160.0" cy="36.0" r="4.8" fill="url(#pg)"/><circle class="pl" cx="175.4" cy="35.7" r="4.5" fill="url(#pg)"/><circle class="pl" cx="190.8" cy="35.0" r="4.3" fill="url(#pg)"/><circle class="pl" cx="206.2" cy="33.7" r="4.0" fill="url(#pg)"/><circle class="pl" cx="221.6" cy="31.8" r="3.8" fill="url(#pg)"/><circle class="pl" cx="237.0" cy="29.5" r="3.5" fill="url(#pg)"/><circle class="pl" cx="252.4" cy="26.6" r="3.2" fill="url(#pg)"/><circle class="pl" cx="267.8" cy="23.3" r="3.0" fill="url(#pg)"/><circle class="pl" cx="283.2" cy="19.4" r="2.7" fill="url(#pg)"/><circle class="pl" cx="298.6" cy="14.9" r="2.5" fill="url(#pg)"/><circle class="pl" cx="314.0" cy="10.0" r="2.2" fill="url(#pg)"/><line x1="160.0" y1="40" x2="160.0" y2="50" stroke="#C99A45" stroke-width=".7"/><circle class="pl pl-drop" cx="160.0" cy="57" r="6.6" fill="url(#pg)"/></svg></div>
 
-  <!-- ── 13. GALERÍA RUEDA 3D ── -->
-  <section id="galeria">
-    <p class="eyebrow rv">Nosotros</p>
-    <h2 class="script-title rv">Nuestra Historia</h2>
-    <p class="gal-sub rv">Algunos momentos que nos trajeron hasta aquí</p>
-    <div class="wheel-scene rv" id="wheel-scene">
-      <div class="wheel-ring" id="wheel-ring">
-        <div class="wheel-card"><img src="foto1.jpg" alt="Julieta y Orlando" loading="lazy"></div>
-        <div class="wheel-card"><img src="foto2.jpg" alt="Julieta y Orlando" loading="lazy"></div>
-        <div class="wheel-card"><img src="foto3.jpg" alt="Julieta y Orlando" loading="lazy"></div>
-        <div class="wheel-card"><img src="foto4.jpg" alt="Julieta y Orlando" loading="lazy"></div>
-        <div class="wheel-card"><img src="foto5.jpg" alt="Julieta y Orlando" loading="lazy"></div>
-        <div class="wheel-card"><img src="foto6.jpg" alt="Julieta y Orlando" loading="lazy"></div>
+  <!-- ── 13. GALERÍA EN DIAGONAL ── -->
+  <section id="galeria" class="diag" aria-label="Galería de fotos">
+    <div class="diag-fade diag-fade--top" aria-hidden="true"></div>
+    <div class="diag-st">
+      <div class="diag-rig" id="diagRig"></div>
+      <div class="diag-fog" aria-hidden="true"></div>
+      <div class="diag-grain" aria-hidden="true"></div>
+      <div class="diag-ttl" id="diagTtl">
+        <p class="eyebrow">Nosotros</p>
+        <h2 class="diag-h">Nuestra Historia</h2>
       </div>
     </div>
-    <p class="gal-hint rv">Arrastra para girar</p>
+    <div class="diag-fade diag-fade--bot" aria-hidden="true"></div>
   </section>
-
-  <!-- ── ORNAMENTO B ── -->
-  <div class="ornament rv">
-    <svg viewBox="0 0 260 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <!-- fine rules -->
-      <line x1="10" y1="15.5" x2="113" y2="15.5" stroke="#996515" stroke-width=".75" opacity=".40"/>
-      <line x1="147" y1="15.5" x2="250" y2="15.5" stroke="#996515" stroke-width=".75" opacity=".40"/>
-      <line x1="10" y1="17.5" x2="113" y2="17.5" stroke="#996515" stroke-width=".3" opacity=".18"/>
-      <line x1="147" y1="17.5" x2="250" y2="17.5" stroke="#996515" stroke-width=".3" opacity=".18"/>
-      <!-- 4-petal blossom -->
-      <path d="M130 7 C127 9 127 13 130 14 C133 13 133 9 130 7 Z" fill="none" stroke="#996515" stroke-width=".75" opacity=".52"/>
-      <path d="M130 18 C127 19.5 127 23.5 130 25 C133 23.5 133 19.5 130 18 Z" fill="none" stroke="#996515" stroke-width=".75" opacity=".52"/>
-      <path d="M122 16 C122 13.5 118.5 12.5 117 14.5 C118.5 17 122 17 122 16 Z" fill="none" stroke="#996515" stroke-width=".75" opacity=".52"/>
-      <path d="M138 16 C138 13.5 141.5 12.5 143 14.5 C141.5 17 138 17 138 16 Z" fill="none" stroke="#996515" stroke-width=".75" opacity=".52"/>
-      <circle cx="130" cy="16" r="2.1" fill="#996515" opacity=".48"/>
-      <circle cx="130" cy="16" r="5.8" fill="none" stroke="#996515" stroke-width=".35" opacity=".22"/>
-      <!-- diamond accents -->
-      <path d="M97 15.5 L100 18 L97 20.5 L94 18 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".30"/>
-      <path d="M163 15.5 L166 18 L163 20.5 L160 18 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".30"/>
-      <path d="M72 15.5 L75 18 L72 20.5 L69 18 Z" fill="none" stroke="#996515" stroke-width=".45" opacity=".24"/>
-      <path d="M188 15.5 L191 18 L188 20.5 L185 18 Z" fill="none" stroke="#996515" stroke-width=".45" opacity=".24"/>
-      <!-- leaf pairs (stroke only) -->
-      <path d="M84 14 C82 11 84 9 86 10 C86 13 85 14 84 14 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".26"/>
-      <path d="M84 18 C82 21 84 23 86 22 C86 19 85 18 84 18 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".26"/>
-      <path d="M57 14 C55 11 57 9 59 10 C59 13 58 14 57 14 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".22"/>
-      <path d="M57 18 C55 21 57 23 59 22 C59 19 58 18 57 18 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".22"/>
-      <path d="M176 14 C178 11 176 9 174 10 C174 13 175 14 176 14 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".26"/>
-      <path d="M176 18 C178 21 176 23 174 22 C174 19 175 18 176 18 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".26"/>
-      <path d="M203 14 C205 11 203 9 201 10 C201 13 202 14 203 14 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".22"/>
-      <path d="M203 18 C205 21 203 23 201 22 C201 19 202 18 203 18 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".22"/>
-      <!-- end ornaments -->
-      <circle cx="10" cy="16.5" r="2.3" fill="#996515" opacity=".40"/>
-      <circle cx="10" cy="16.5" r="4.8" fill="none" stroke="#996515" stroke-width=".55" opacity=".20"/>
-      <circle cx="250" cy="16.5" r="2.3" fill="#996515" opacity=".40"/>
-      <circle cx="250" cy="16.5" r="4.8" fill="none" stroke="#996515" stroke-width=".55" opacity=".20"/>
-    </svg>
-  </div>
 
   <!-- ── REGALOS ── -->
   <section id="regalos">
@@ -3256,7 +3231,6 @@ function initVida(){
   });
 
   /* Galería: revelado con máscara */
-  mm('#wheel-scene', { clipPath: 'inset(0% 50% 0% 50%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.4, ease: 'power3.inOut' }, { trigger: '#galeria', start: 'top 70%' });
 
   /* Regalos: destello que cruza la tarjeta */
   document.querySelectorAll('.gift-card').forEach(function(g){
@@ -3328,28 +3302,6 @@ window.LP_CONFIG={flareMini:'assets/flare-mini.webp',
 (function(){
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* Glare Card (21st · efecto 28) con tornasol nacarado */
-  (function(){
-    var st = document.getElementById('glareStage'), c = document.getElementById('glare');
-    if (!st || !c || reduce) return;
-    var tx = 0, ty = 0, x = 0, y = 0, idle = -1e9, on = true;
-    function mv(e){ var r = c.getBoundingClientRect();
-      tx = Math.max(-1, Math.min(1, ((e.clientX - r.left) / r.width - .5) * 2));
-      ty = Math.max(-1, Math.min(1, ((e.clientY - r.top) / r.height - .5) * 2)); idle = performance.now(); }
-    st.addEventListener('pointermove', mv); st.addEventListener('pointerdown', mv);
-    if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ on = es[0].isIntersecting; }).observe(st);
-    (function loop(t){
-      if (on && !document.hidden){
-        if (t - idle > 2200){ tx = Math.sin(t / 1500) * .7; ty = Math.sin(t / 2100) * .5; }
-        x += (tx - x) * .12; y += (ty - y) * .12;
-        c.style.setProperty('--ry', (x * 11).toFixed(2) + 'deg'); c.style.setProperty('--rx', (-y * 11).toFixed(2) + 'deg');
-        c.style.setProperty('--gx', (50 + x * 45).toFixed(1) + '%'); c.style.setProperty('--gy', (50 + y * 45).toFixed(1) + '%');
-        c.style.setProperty('--hp', (45 + x * 30).toFixed(1) + '%');
-      }
-      requestAnimationFrame(loop);
-    })(0);
-  })();
-
   /* Filo de luz y reflejo en las tarjetas */
   var cards = document.querySelectorAll('.fam-card,.loc-card,.gift-card,.rsvp-card,.cd-box,.scratch-card');
   cards.forEach(function(card, i){
@@ -3359,6 +3311,62 @@ window.LP_CONFIG={flareMini:'assets/flare-mini.webp',
     var sh = document.createElement('i'); sh.className = 'bx-sheen'; sh.setAttribute('aria-hidden', 'true'); sh.style.setProperty('--del', del); sh.innerHTML = '<i></i>';
     card.appendChild(sh); card.appendChild(rim);
   });
+  function cl(x){ return Math.max(0, Math.min(1, x)); }
+  function ease(x){ return 1 - Math.pow(1 - x, 3); }
+
+  /* Polvo de estrellas champán bajo los nombres (21st · 29) */
+  document.querySelectorAll('canvas.hero-dust').forEach(function(cv){
+    var g = cv.getContext('2d'), dpr = Math.min(2, devicePixelRatio || 1), W, H, P = [], on = false;
+    function size(){ var r = cv.getBoundingClientRect(); W = r.width; H = r.height; cv.width = W * dpr; cv.height = H * dpr; g.setTransform(dpr, 0, 0, dpr, 0, 0);
+      P = []; var n = Math.round(W * H / 260);
+      for (var i = 0; i < n; i++) P.push({ x: Math.random() * W, y: Math.pow(Math.random(), 1.6) * H, r: Math.random() * 1.05 + .2, ph: Math.random() * 6.3, sp: .5 + Math.random() * 2.4, vx: (Math.random() - .5) * .08, vy: -(.02 + Math.random() * .07), gold: Math.random() < .3 }); }
+    function f(t){
+      g.clearRect(0, 0, W, H);
+      for (var i = 0; i < P.length; i++){ var p = P[i];
+        if (!reduce){ p.x += p.vx; p.y += p.vy; if (p.y < -2){ p.y = H; p.x = Math.random() * W; } }
+        var a = .5 + .5 * Math.sin(t / 1000 * p.sp + p.ph); a = a * a; g.globalAlpha = a; g.fillStyle = p.gold ? '#E9CB8B' : '#FFF7E6';
+        g.beginPath(); g.arc(p.x, p.y, p.r, 0, 6.3); g.fill();
+        if (p.r > 1.05 && a > .75){ g.globalAlpha = (a - .75) * 2.4; g.fillRect(p.x - 3.2, p.y - .25, 6.4, .5); g.fillRect(p.x - .25, p.y - 3.2, .5, 6.4); } }
+      if (on && !document.hidden) requestAnimationFrame(f); else on = false;
+    }
+    size(); addEventListener('resize', size);
+    new IntersectionObserver(function(es){ var v = es[0].isIntersecting; if (v && !on){ on = true; requestAnimationFrame(f); } else if (!v) on = false; }).observe(cv);
+    document.addEventListener('visibilitychange', function(){ if (!document.hidden && !on){ on = true; requestAnimationFrame(f); } });
+  });
+
+  /* Galería en diagonal premium (21st · 31): filete de oro, profundidad, barrido de luz, grano e inercia */
+  (function(){
+    var diag = document.getElementById('galeria'), rig = document.getElementById('diagRig'), ttl = document.getElementById('diagTtl');
+    if (!diag || !rig) return;
+    var c = document.createElement('canvas'); c.width = c.height = 140; var gg = c.getContext('2d'), im = gg.createImageData(140, 140), d = im.data;
+    for (var i = 0; i < d.length; i += 4){ var nz = Math.random() * 255; d[i] = d[i+1] = d[i+2] = nz; d[i+3] = 60; }
+    gg.putImageData(im, 0, 0); document.documentElement.style.setProperty('--grain', 'url(' + c.toDataURL() + ')');
+    var IM = ['foto1', 'foto2', 'foto3', 'foto4', 'foto5', 'foto6'], rows = [], cards = [];
+    [[0, 'w'], [1, ''], [2, 'w']].forEach(function(cfg, r){
+      var rw = document.createElement('div'); rw.className = 'diag-rw ' + cfg[1];
+      for (var k = 0; k < 7; k++){
+        var cd = document.createElement('div'); cd.className = 'diag-c';
+        var img = document.createElement('img'); img.src = IM[(r * 5 + k * 3) % IM.length] + '.jpg'; img.alt = (r === 1 && k === 3) ? 'Julieta y Orlando' : ''; img.decoding = 'async';
+        var dm = document.createElement('i'); cd.appendChild(img); cd.appendChild(dm); rw.appendChild(cd); cards.push({ c: cd, r: r, k: k, dm: dm });
+      }
+      rig.appendChild(rw); rows.push(rw);
+    });
+    var dP = reduce ? 1 : 0, on = false;
+    function prog(){ var r = diag.getBoundingClientRect(), h = r.height - innerHeight; return h > 0 ? cl(-r.top / h) : 1; }
+    function frame(t){
+      var dt = reduce ? 1 : prog(); dP += (dt - dP) * .09; var q = ease(cl(dP / .78));
+      rig.style.transform = 'translate3d(0,calc(-50% + ' + (-60 + q * 60).toFixed(1) + 'px),0) rotateX(' + (16 * (1 - q)).toFixed(2) + 'deg) rotateZ(' + (-14 * (1 - q)).toFixed(2) + 'deg) scale(' + (.78 + .22 * q).toFixed(3) + ')';
+      rows.forEach(function(rw, i){ var dir = i % 2 ? 1 : -1; rw.style.transform = 'translate3d(' + (dir * (1 - dP) * 240 + (i % 2 ? -150 : -60)).toFixed(1) + 'px,0,0)'; });
+      cards.forEach(function(o){ var depth = o.r === 1 ? 0 : 1, dd = Math.abs(o.k - 3) / 3;
+        o.dm.style.opacity = ((depth * .45 + dd * .35) * (1 - q * .75)).toFixed(3);
+        if (!reduce) o.c.style.setProperty('--sw', (140 - ((t / 40 + o.k * 90 + o.r * 60) % 520)).toFixed(1) + '%'); });
+      ttl.style.opacity = (1 - cl(dP / .25)).toFixed(3); ttl.style.transform = 'translateY(' + (-24 * cl(dP / .25)).toFixed(1) + 'px)';
+      if (on && !document.hidden) requestAnimationFrame(frame); else on = false;
+    }
+    frame(0);
+    new IntersectionObserver(function(es){ var v = es[0].isIntersecting; if (v && !on){ on = true; requestAnimationFrame(frame); } else if (!v) on = false; }, { rootMargin: '100px' }).observe(diag);
+  })();
+
   /* destellos de lente solo donde el fondo es oscuro (RSVP sobre seda vino) */
   var rc = document.querySelector('.rsvp-card');
   if (rc){ [['0%', '0%', '0s'], ['100%', '100%', '-4.5s']].forEach(function(q){
