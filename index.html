@@ -1528,8 +1528,8 @@ html{background:var(--bg)}
 
 <!-- ═══════════════════════════════════════════ ENVELOPE OPENING -->
 <div id="envelope-screen">
-  <img id="envImage" src="sobre.png" alt="Invitación de boda de Julieta y Orlando">
-  <video id="envVideo" src="apertura.mp4" muted playsinline preload="auto" poster="sobre.png"></video>
+  <img id="envImage" src="sobre.jpg" alt="Invitación de boda de Julieta y Orlando">
+  <video id="envVideo" src="apertura.mp4" muted playsinline preload="auto" poster="sobre.jpg"></video>
   <div class="env-pearls" id="envPearls" aria-hidden="true"></div>
   <div class="env-burst" id="envBurst" aria-hidden="true"></div>
   <div class="lp-flare" data-x="50%" data-y="50%" data-s="1.15"></div>
@@ -2271,7 +2271,7 @@ function initEnvelope(){
   );
   /* Perlas sueltas sobre el sobre */
   const envPearls = document.getElementById('envPearls');
-  const PEARL_POS = [[8,12,9],[16,6,6],[88,9,8],[80,16,5],[6,34,6],[93,38,9],[12,58,7],[90,62,6],[20,80,9],[78,84,8],[50,7,6],[62,92,6],[34,94,7],[96,78,5],[4,88,6],[70,4,5]];
+  const PEARL_POS = [[5,22,8],[94,30,9],[4,64,7],[95,70,8],[10,92,9],[88,94,7],[50,4,6],[30,97,6]];
   PEARL_POS.forEach(function(p, i){
     const d = document.createElement('canvas');
     d.className = 'env-pearl';
@@ -2301,7 +2301,11 @@ function initEnvelope(){
           { opacity: 1, scale: 1, x: Math.cos(a) * dist, y: Math.sin(a) * dist, rotation: 120, duration: .9, ease: 'power3.out' })
         .to(st, { opacity: 0, scale: .2, duration: .6, ease: 'sine.in' }, '-=.25');
     }
-    gsap.to('.env-pearl', { opacity: 0, scale: 1.4, duration: .7, stagger: .02, ease: 'power2.in' });
+    /* estallido de perlas: salen disparadas desde el sello hacia afuera */
+    document.querySelectorAll('.env-pearl').forEach(function(p, i){
+      const r = p.getBoundingClientRect(), dx = r.left + r.width/2 - cx, dy = r.top + r.height/2 - cy, k = 1 / Math.max(1, Math.hypot(dx, dy));
+      gsap.to(p, { x: dx * k * 160, y: dy * k * 160, rotation: (i % 2 ? 1 : -1) * 120, scale: 1.5, opacity: 0, duration: .9, delay: i * .02, ease: 'power3.out' });
+    });
   }
   gsap.fromTo(envTap,
     { opacity: 0, y: 8 },
