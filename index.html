@@ -371,8 +371,8 @@ body{
   font-weight:500;
 }
 .quote-sig{
-  font-family:'Great Vibes',cursive;
-  font-size:38px;
+  font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;
+  font-size:26px;
   color:var(--accent);
   margin-top:22px;
   display:block;
@@ -870,8 +870,8 @@ body{
 /* ── FOOTER ── */
 #footer{padding:64px 28px;text-align:center;background:var(--bg)}
 .footer-names{
-  font-family:'Great Vibes',cursive;
-  font-size:50px;
+  font-family:'Cormorant Garamond',serif;font-weight:600;letter-spacing:.5px;
+  font-size:clamp(34px,10vw,44px);
   color:var(--dark);
 }
 .footer-date{
@@ -1110,62 +1110,9 @@ html{background:var(--bg)}
 .itin-dot{background:var(--wine);box-shadow:0 0 0 2px var(--gold)}
 .itin-note{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:17px;color:var(--text);margin:8px auto 0;max-width:300px;line-height:1.5}
 
-/* ── DRESS CODE · botones "Ver ideas" + carrusel (de boda-fabiola-y-fernando, repintado) ── */
+/* ── DRESS CODE (formato C-dresscode: figuras levitando + bolitas) ── */
 #dresscode{text-align:center;background:linear-gradient(to bottom,var(--bg) 0%,var(--surface) 14%,var(--surface) 86%,var(--bg) 100%)}
-.dc-note{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:600;font-style:italic;color:var(--text);margin:6px 0 26px}
-.dc-looks{display:flex;flex-direction:column;gap:12px;max-width:380px;margin:8px auto 30px}
-.dc-look{display:flex;align-items:center;gap:14px;width:100%;padding:14px 16px;cursor:pointer;border-radius:14px;text-align:left;
-  border:1px solid rgba(153,101,21,.4);background:linear-gradient(120deg,#FFFFFF 0%,var(--bg) 100%);
-  box-shadow:0 10px 24px rgba(60,7,27,.12);transition:transform .22s cubic-bezier(.34,1.56,.64,1),border-color .22s,box-shadow .22s;
-  -webkit-tap-highlight-color:transparent;animation:dcLookBreathe 3.4s ease-in-out infinite}
-.dc-looks .dc-look:nth-child(2){animation-delay:1.7s}
-@keyframes dcLookBreathe{0%,100%{box-shadow:0 10px 24px rgba(60,7,27,.12),0 0 0 0 rgba(153,101,21,0)}50%{box-shadow:0 10px 24px rgba(60,7,27,.12),0 0 20px 2px rgba(153,101,21,.25)}}
-.dc-look:hover,.dc-look:focus-visible{transform:translateY(-3px);border-color:var(--gold);outline:none}
-.dc-look:active{transform:translateY(-1px) scale(.985)}
-.dc-look-ico{flex:0 0 auto;width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold-hi);
-  background:linear-gradient(140deg,#7A1A3E,var(--wine) 55%,#2a0412);box-shadow:0 4px 12px rgba(60,7,27,.35),inset 0 1px 0 rgba(255,255,255,.25);
-  animation:dcSway 5s ease-in-out infinite}
-.dc-looks .dc-look:nth-child(2) .dc-look-ico{animation-delay:-2.5s}
-@keyframes dcSway{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-4px) rotate(4deg)}}
-.dc-look-ico svg{width:24px;height:24px}
-.dc-look-txt{display:flex;flex-direction:column;gap:2px;flex:1}
-.dc-look-rol{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;font-size:23px;color:var(--wine);line-height:1.15}
-.dc-look-cta{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:13px;letter-spacing:2.4px;text-transform:uppercase;color:var(--accent)}
-.dc-look-arrow{flex:0 0 auto;width:22px;height:22px;color:var(--accent);animation:dcArrowNudge 1.9s ease-in-out infinite}
-.dc-look-arrow svg{width:100%;height:100%}
-@keyframes dcArrowNudge{0%,100%{transform:translateX(0);opacity:.6}50%{transform:translateX(4px);opacity:1}}
-.dc-viewer{position:fixed;inset:0;z-index:100000;display:flex;align-items:center;justify-content:center;padding:16px;
-  background:rgba(42,4,18,.6);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);opacity:0;transition:opacity .28s ease}
-.dc-viewer.on{opacity:1}
-.dc-viewer[hidden]{display:none!important}
-.dc-viewer:not(.on){pointer-events:none}
-.dcv-box{position:relative;width:min(92vw,440px);border-radius:20px;overflow:hidden;background:var(--bg);border:1px solid rgba(153,101,21,.5);
-  box-shadow:0 26px 70px rgba(42,4,18,.5);padding:18px 0 16px}
-.dcv-head{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;font-size:23px;color:var(--wine);text-align:center;margin:0 56px 14px}
-.dcv-viewport{overflow:hidden}
-.dcv-track{display:flex;transition:transform .42s cubic-bezier(.25,.8,.25,1);touch-action:pan-y}
-.dcv-slide{flex:0 0 100%;margin:0;display:flex;justify-content:center;padding:0 40px}
-.dcv-frame{position:relative;width:100%;max-width:300px;height:min(56vh,440px);padding:14px;border-radius:6px;
-  background:linear-gradient(145deg,#E9CB8B 0%,#996515 30%,#F7E7CE 52%,#8A5A12 74%,#E1BE7A 100%);
-  box-shadow:0 14px 30px rgba(42,4,18,.3),inset 0 0 0 1px rgba(255,255,255,.55),inset 0 0 0 4px rgba(60,7,27,.18)}
-.dcv-mat{position:relative;height:100%;border-radius:3px;display:flex;align-items:flex-end;justify-content:center;padding:20px 18px 14px;
-  background:radial-gradient(ellipse 72% 58% at 50% 62%,#FFFFFF 0%,#FBF6EE 62%,#F3E6D2 100%);
-  box-shadow:inset 0 0 0 1px rgba(60,7,27,.28),inset 0 0 0 7px #FBF6EE,inset 0 0 0 8px rgba(153,101,21,.5),inset 0 3px 10px rgba(42,4,18,.16)}
-.dcv-mat img{max-height:100%;max-width:100%;object-fit:contain;display:block;filter:drop-shadow(0 6px 10px rgba(42,4,18,.2))}
-.dcv-frame::before,.dcv-frame::after{content:'';position:absolute;width:18px;height:18px;border:1.5px solid var(--wine);opacity:.55;pointer-events:none}
-.dcv-frame::before{top:6px;left:6px;border-right:none;border-bottom:none}
-.dcv-frame::after{bottom:6px;right:6px;border-left:none;border-top:none}
-.dcv-cap{margin:14px 16px 8px;text-align:center;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:14px;letter-spacing:1.8px;text-transform:uppercase;color:var(--text)}
-.dcv-dots{display:flex;justify-content:center;gap:9px}
-.dcv-dot{width:9px;height:9px;border-radius:50%;padding:0;cursor:pointer;border:1px solid var(--wine);background:transparent;transition:transform .2s,background .2s}
-.dcv-dot.on{background:var(--wine);transform:scale(1.25)}
-.dcv-nav,.dc-viewer-close{position:absolute;z-index:3;width:40px;height:40px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;
-  color:var(--gold-hi);border:none;background:linear-gradient(140deg,#7A1A3E,var(--wine) 55%,#2a0412);box-shadow:0 6px 16px rgba(42,4,18,.35)}
-.dcv-nav{top:50%;transform:translateY(-50%)}
-.dcv-nav svg{width:20px;height:20px}
-.dcv-prev{left:6px}.dcv-next{right:6px}
-.dc-viewer-close{top:10px;right:10px;z-index:4}
-.dc-viewer-close svg{width:18px;height:18px}
+.dc-note{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:600;font-style:italic;color:var(--text);margin:6px 0 22px}
 .dc-avoid-block{margin-top:6px}
 .dc-avoid{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;font-size:17px;color:#8E2B2B;margin-bottom:14px}
 .dc-swatches{display:grid;grid-template-columns:repeat(5,1fr);gap:12px 6px;max-width:340px;margin:0 auto}
@@ -1333,6 +1280,206 @@ html{background:var(--bg)}
 @media (prefers-reduced-motion:reduce){
   .loc-card,.dc-look,.dc-look-ico,.dc-look-arrow,.btn-wa,.qr-outer,.sec--wine .script-title .w,.scratch-date,.loc-pin::after{animation:none!important}
 }
+
+/* ═══ Luz Premium Elysium · aprobados (1, 2, 3, 8, 10, 12, 14) ═══
+   Copiar TAL CUAL. Solo se cambian las variables de color de :root de la invitación:
+   --lp-metal-1..5 (oscuro → brillo → oscuro del metálico), --lp-glow (r,g,b del brillo).
+   Rutas de assets: assets/flare.webp y assets/flare-mini.webp (los del kit, repintados con flares.py). */
+
+:root{
+  --lp-metal-1:#7D8494; --lp-metal-2:#AEB4C0; --lp-metal-3:#FBFCFD; --lp-metal-4:#DCE0E7; --lp-metal-5:#B9BFCB;
+  --lp-glow:220,226,240;
+}
+
+/* ── 1 · Destello con fantasmas de lente ──
+   <div class="lp-flare" data-x="18%" data-y="20%" data-s="1"></div> dentro de un contenedor position:relative */
+.lp-flare-wrap{position:absolute;inset:0;pointer-events:none;z-index:4;overflow:hidden}
+.lp-fl{position:absolute;width:0;height:0}
+.lp-fl b{position:absolute;width:calc(220px*var(--s,1));height:calc(220px*var(--s,1));margin:calc(-110px*var(--s,1)) 0 0 calc(-110px*var(--s,1));
+  background:url(assets/flare.webp) center/contain no-repeat;opacity:.5;transform:scale(.72);
+  animation:lpBloom var(--dur,8s) cubic-bezier(.45,0,.3,1) infinite;animation-delay:var(--del,0s)}
+@keyframes lpBloom{0%,34%{opacity:.5;transform:scale(.72)}48%{opacity:1;transform:scale(1.12)}56%{opacity:.88;transform:scale(1)}74%,100%{opacity:.5;transform:scale(.72)}}
+.lp-ghost{position:absolute;border-radius:50%;opacity:0;mix-blend-mode:screen;animation:lpGhost var(--dur,8s) cubic-bezier(.45,0,.3,1) infinite;animation-delay:var(--del,0s)}
+.lp-ghost.hex{border-radius:0;clip-path:polygon(25% 3%,75% 3%,100% 50%,75% 97%,25% 97%,0 50%)}
+@keyframes lpGhost{0%,38%{opacity:0}50%{opacity:var(--o,.35)}62%,100%{opacity:0}}
+
+/* ── 2 · Destellos de diamante en las letras ── (el contenedor del texto lleva class="lp-glints") */
+.lp-glints{position:relative;display:inline-block}
+.lp-glint{position:absolute;width:46px;height:46px;margin:-23px 0 0 -23px;background:url(assets/flare-mini.webp) center/contain no-repeat;pointer-events:none;z-index:4;opacity:0}
+
+/* ── 3 · Caída temática (canvas) ── <canvas class="lp-caida" data-sprites="assets/p1.webp,assets/p2.webp"></canvas> */
+.lp-caida{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+
+/* ── 8 · Cáusticas de cristal (WebGL) ── <canvas class="lp-causticas"></canvas> dentro de un contenedor relative */
+.lp-causticas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;mix-blend-mode:screen;
+  -webkit-mask-image:radial-gradient(70% 65% at 40% 40%,#000 30%,transparent 80%);mask-image:radial-gradient(70% 65% at 40% 40%,#000 30%,transparent 80%)}
+
+/* ── 10 · Cascada de brillo letra por letra ── (texto con class="lp-cascada"; el JS lo separa en letras) */
+.lp-cascada span{display:inline-block;
+  background-image:linear-gradient(104deg,transparent 30%,rgba(255,255,255,1) 50%,transparent 70%),
+    linear-gradient(178deg,var(--lp-metal-3) 6%,var(--lp-metal-4) 28%,var(--lp-metal-2) 46%,var(--lp-metal-1) 52%,var(--lp-metal-4) 62%,var(--lp-metal-3) 80%,var(--lp-metal-5) 98%);
+  background-size:300% 100%,100% 100%;background-repeat:no-repeat;background-position:150% 0,0 0;
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  animation:lpLetra 6s ease-in-out infinite;animation-delay:calc(var(--i)*90ms + var(--lp-del,0s));
+  filter:drop-shadow(0 1px 0 rgba(0,0,0,.45))}
+.lp-cascada span.sp{width:.3em}
+.lp-cascada{padding:.22em .45em;margin:-.22em -.45em;line-height:1.25}
+@keyframes lpLetra{0%,8%{background-position:150% 0,0 0}22%,100%{background-position:-60% 0,0 0}}
+/* En fondo claro: el pico del brillo no llega a blanco */
+.lp-claro .lp-cascada span,.lp-cascada.lp-claro span{background-image:linear-gradient(104deg,transparent 30%,var(--lp-metal-4) 50%,transparent 70%),
+    linear-gradient(178deg,var(--lp-metal-2) 6%,var(--lp-metal-1) 40%,var(--lp-metal-5) 62%,var(--lp-metal-1) 98%);filter:none}
+
+/* ── 12 · Niebla en capas ── <div class="lp-niebla"></div> dentro de una sección relative (el JS crea las 3 capas) */
+.lp-niebla{position:absolute;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+.lp-niebla i{position:absolute;left:0;right:0;background-repeat:repeat-x;background-size:1024px 100%}
+.lp-niebla i:nth-child(1){top:30%;height:70%;opacity:.55;animation:lpNiebla 60s linear infinite}
+.lp-niebla i:nth-child(2){top:45%;height:60%;opacity:.4;animation:lpNiebla 38s linear infinite reverse}
+.lp-niebla i:nth-child(3){top:60%;height:45%;opacity:.7;animation:lpNiebla 26s linear infinite}
+@keyframes lpNiebla{to{background-position:-1024px 0}}
+
+/* ── 14 · Seda iluminada (WebGL compartido) ── fondo de sección: <canvas class="lp-seda"></canvas> como primer hijo */
+.lp-seda{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-2}
+/* fundido de la seda hacia el color exacto de la sección vecina (lo crea el JS con LP_CONFIG.borde) */
+.lp-sfade{position:absolute;left:0;right:0;pointer-events:none;z-index:-1}
+.lp-sfade--top{top:0}.lp-sfade--bot{bottom:0}
+
+/* ── 15 · Velo de luz y 17 · Cortina de seda en la unión ──
+   En la sección de ABAJO: data-lp-union="velo" o data-lp-union="seda". El JS crea la capa en su borde superior.
+   Va encima del fundido de color medio entre secciones (no lo sustituye). Colores de la cortina: LP_CONFIG.cortina {sombra,base,luz} (metálico). */
+.lp-union{position:absolute;left:0;right:0;pointer-events:none;z-index:5}
+/* sin mix-blend-mode: la sección tiene isolation:isolate y la mitad que asoma arriba se mezclaría distinto (deja línea) */
+.lp-union--velo{left:0;right:0;top:-130px;height:260px;opacity:0;
+  background:radial-gradient(75% 50% at 50% 50%,rgba(var(--lp-glow),.5),rgba(var(--lp-glow),.16) 50%,rgba(var(--lp-glow),0) 74%)}
+.lp-union--seda{top:-90px;height:180px;
+  -webkit-mask-image:linear-gradient(transparent,#000 40%,#000 60%,transparent);mask-image:linear-gradient(transparent,#000 40%,#000 60%,transparent)}
+.lp-union--seda .lp-seda{z-index:0}
+
+@media (prefers-reduced-motion:reduce){
+  .lp-fl b,.lp-ghost,.lp-cascada span,.lp-niebla i{animation:none!important}
+}
+
+
+/* ════════════ PREMIUM · perlas de nácar vivas + Glare Card nacarada (26-nov) ════════════ */
+:root{
+  --lp-metal-1:#5E3C0B; --lp-metal-2:#996515; --lp-metal-3:#F3DCA6; --lp-metal-4:#C99A45; --lp-metal-5:#7A4E0E;
+  --lp-glow:243,220,166;
+  --foil:linear-gradient(100deg,#7A4E0E 0%,#B8862F 26%,#FFF3D6 50%,#C99A45 72%,#7A4E0E 100%);
+}
+@keyframes goldSweep{0%,100%{background-position:0% 0}50%{background-position:100% 0}}
+
+/* Portada: foto en tarjeta con reflejo nacarado que sigue el dedo */
+#hero{height:100vh;height:100dvh;min-height:600px;display:flex;align-items:center;justify-content:center;padding:52px 0 86px;overflow:hidden;
+  background:radial-gradient(70% 45% at 50% 34%,rgba(247,231,206,.95),rgba(247,231,206,0) 70%),radial-gradient(60% 40% at 12% 92%,rgba(91,18,48,.10),transparent 70%),radial-gradient(55% 38% at 92% 8%,rgba(201,154,69,.14),transparent 70%),var(--bg)}
+#hero .lp-caida{z-index:1}
+#hero .lp-niebla{top:auto;height:46%;bottom:0}
+.hero-content{position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;padding:0 22px}
+.hero-eyebrow{margin-bottom:14px}
+.glare-stage{position:relative;perspective:900px;margin:0 0 20px;touch-action:pan-y}
+.glare{position:relative;width:min(270px,66vw,calc(46dvh*.72));aspect-ratio:.72;border-radius:20px;transform-style:preserve-3d;
+  transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .12s linear;
+  box-shadow:0 34px 60px -26px rgba(60,7,27,.55),0 0 0 1px rgba(201,154,69,.55),0 0 0 7px rgba(251,246,238,.9),0 0 0 8px rgba(153,101,21,.35)}
+.glare .ph{position:absolute;inset:0;border-radius:20px;overflow:hidden}
+.glare .ph-img{position:absolute;inset:0;background:url('portada.jpg') center/cover no-repeat var(--surface);transform-origin:50% 40%;will-change:transform}
+.glare .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(60,7,27,0) 55%,rgba(60,7,27,.35))}
+.glare .gl{position:absolute;inset:0;border-radius:20px;pointer-events:none;mix-blend-mode:overlay;
+  background:radial-gradient(farthest-corner circle at var(--gx,50%) var(--gy,30%),rgba(255,250,240,.85) 0%,rgba(255,246,230,.25) 22%,rgba(30,2,10,.28) 90%)}
+/* tornasol de nácar: rosa → champán → lila, se mueve con la inclinación */
+.glare .holo{position:absolute;inset:0;border-radius:20px;pointer-events:none;mix-blend-mode:color-dodge;opacity:.42;
+  background:linear-gradient(115deg,transparent 24%,rgba(255,196,214,.5) calc(var(--hp,45%) - 6%),rgba(255,226,180,.55) var(--hp,45%),rgba(214,200,255,.45) calc(var(--hp,45%) + 7%),rgba(196,236,230,.3) calc(var(--hp,45%) + 13%),transparent calc(var(--hp,45%) + 22%))}
+.glare-perla{position:absolute;z-index:4;pointer-events:none;filter:drop-shadow(2px 6px 8px rgba(60,7,27,.35))}
+.glare-perla--a{left:-18px;bottom:-14px}
+.glare-perla--b{right:-10px;top:22px}
+.hero-names{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(44px,12.5vw,60px);line-height:1;color:var(--wine);margin:0;display:flex;flex-direction:column;align-items:center;letter-spacing:.5px}
+.hero-names .hero-amp{display:block;font-style:italic;font-size:.55em;margin:.06em 0 .02em;color:var(--gold)}
+.hero-names .lp-glints{display:inline-block}
+.scroll-hint{bottom:18px}
+
+/* Fecha para rascar: perla viva en la esquina y barrido de luz en la lámina */
+.scratch-wrap{position:relative;width:min(100%,330px);margin:0 auto}
+.scratch-wrap .scratch-card{margin:0}
+.scratch-perla{position:absolute;right:-14px;top:-16px;z-index:5;pointer-events:none;filter:drop-shadow(2px 5px 6px rgba(60,7,27,.3))}
+.scratch-sheen{position:absolute;inset:0;z-index:3;pointer-events:none;overflow:hidden;border-radius:14px}
+.scratch-sheen::before{content:'';position:absolute;top:-20%;bottom:-20%;left:0;width:38%;transform:translateX(-160%) skewX(-18deg);
+  background:linear-gradient(100deg,transparent,rgba(255,250,235,.15) 30%,rgba(255,252,240,.7) 50%,rgba(255,250,235,.15) 70%,transparent);
+  animation:scratchSheen 4.6s cubic-bezier(.5,0,.2,1) infinite}
+@keyframes scratchSheen{0%,40%{transform:translateX(-160%) skewX(-18deg)}80%,100%{transform:translateX(380%) skewX(-18deg)}}
+.flare-once{position:absolute;width:240px;height:240px;margin:-120px 0 0 -120px;pointer-events:none;z-index:6;background:url(assets/flare.webp) center/contain no-repeat;opacity:0}
+
+/* Secciones vino con seda iluminada */
+.sec--wine{isolation:isolate;overflow-x:clip}
+#rsvp{padding-top:110px}
+#album{overflow:visible}
+.cd-num{background:var(--foil);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#E9CB8B;
+  animation:goldSweep 7s ease-in-out infinite;padding:.08em .02em;font-size:clamp(30px,9vw,38px);filter:drop-shadow(0 0 6px rgba(243,220,166,.25))}
+.cd-lbl{letter-spacing:.4px!important;font-size:11px!important}
+.cd-box{padding:18px 2px 14px!important}
+.cd-box:nth-child(2) .cd-num{animation-delay:-1.7s}.cd-box:nth-child(3) .cd-num{animation-delay:-3.4s}.cd-box:nth-child(4) .cd-num{animation-delay:-5.1s}
+
+/* Hilo de perlas pintado por el motor de nácar */
+.pearl-strand{position:relative}
+.nacar-hilo{position:absolute;pointer-events:none}
+.env-pearl{position:absolute;filter:drop-shadow(1px 4px 5px rgba(60,40,20,.3))}
+.pearl{background:url(assets/perla-1.webp) center/contain no-repeat!important;box-shadow:none!important}
+
+/* Regalos: perla en la esquina */
+.gift-card{overflow:visible}
+.gift-card::after{display:none}
+.gift-perla{position:absolute;right:-12px;top:-14px;z-index:5;pointer-events:none;filter:drop-shadow(2px 5px 6px rgba(60,7,27,.3))}
+
+/* Dress code · figuras que levitan + bolitas con brillo */
+.dc-figs{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:360px;margin:6px auto 30px;align-items:end}
+.dc-fig{margin:0;display:flex;flex-direction:column;align-items:center;gap:10px}
+.dc-fig img{height:clamp(190px,56vw,240px);width:auto;display:block;transform-origin:50% 100%;
+  filter:drop-shadow(0 10px 14px rgba(60,7,27,.22));animation:dcFloat 6s ease-in-out infinite}
+.dc-fig:nth-child(2) img{animation-delay:-3s}
+@keyframes dcFloat{0%,100%{transform:translateY(0) rotate(-1.6deg)}50%{transform:translateY(-8px) rotate(1.6deg)}}
+.dc-fig figcaption{display:flex;flex-direction:column;align-items:center;gap:2px}
+.dc-fig-rol{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:700;font-size:22px;color:var(--wine)}
+.dc-fig-sub{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:14px;letter-spacing:2px;text-transform:uppercase;color:var(--accent)}
+.dc-col-ttl{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:15px;letter-spacing:3px;text-transform:uppercase;color:var(--wine);margin:4px 0 16px}
+.dc-col-ttl--sug{margin-top:26px;margin-bottom:4px}
+.dc-sug-note{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:18px;color:var(--text)}
+.dc-swatches{display:flex!important;flex-wrap:wrap;justify-content:center;gap:16px 0;max-width:340px;margin:0 auto}
+.dc-swatch{flex:0 0 25%;display:flex;flex-direction:column;align-items:center;gap:7px;animation:dcBob 5.5s ease-in-out infinite;animation-delay:calc(var(--d,0s)*-1)}
+@keyframes dcBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.dc-swatch-dot{width:40px;height:40px;border-radius:50%;position:relative;overflow:hidden;
+  border:1.5px solid transparent;background-clip:padding-box;
+  box-shadow:0 0 0 1.5px #C99A45,0 3px 10px rgba(60,7,27,.14),0 0 0 0 rgba(201,154,69,.45);animation:dcGlow 3.2s ease-in-out infinite;animation-delay:calc(var(--d,0s)*-1)}
+@keyframes dcGlow{0%,100%{box-shadow:0 0 0 1.5px #C99A45,0 3px 10px rgba(60,7,27,.14),0 0 0 0 rgba(201,154,69,0)}50%{box-shadow:0 0 0 1.5px #C99A45,0 3px 10px rgba(60,7,27,.14),0 0 14px 3px rgba(201,154,69,.45)}}
+.dc-swatch-dot::after{content:'';position:absolute;top:-30%;bottom:-30%;left:0;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent);
+  transform:translateX(-150%) skewX(-18deg);animation:dcSweep 4.8s cubic-bezier(.5,0,.2,1) infinite;animation-delay:var(--d,0s)}
+@keyframes dcSweep{0%,55%{transform:translateX(-150%) skewX(-18deg)}85%,100%{transform:translateX(330%) skewX(-18deg)}}
+.dc-swatch-n{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:14px;line-height:1.2;color:var(--text);text-align:center;max-width:78px}
+
+/* Filo de luz en oro antiguo para las tarjetas (D-brillo, fondo claro: metal dorado, nunca blanco) */
+.bx{position:relative}
+.bx-rim{position:absolute;inset:-1px;border-radius:inherit;padding:1.5px;overflow:hidden;pointer-events:none;z-index:3;
+  background:linear-gradient(138deg,#F3DCA6 0%,#C99A45 9%,rgba(153,101,21,.45) 24%,rgba(153,101,21,.22) 50%,rgba(153,101,21,.3) 72%,#B8862F 90%,#E9CB8B 100%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;
+  mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.bx-rim i{position:absolute;left:50%;top:50%;width:175%;aspect-ratio:1;margin:-87.5% 0 0 -87.5%;
+  background:conic-gradient(from 0deg,transparent 0deg,transparent 150deg,rgba(243,220,166,.25) 166deg,#FFF3D6 179deg,rgba(255,243,214,0) 183deg,transparent 330deg,rgba(243,220,166,.2) 348deg,#FFF3D6 359deg,transparent 360deg);
+  animation:bxSpin 11s linear infinite;animation-delay:var(--del,0s)}
+@keyframes bxSpin{to{transform:rotate(360deg)}}
+.bx-sheen{position:absolute;inset:0;border-radius:inherit;overflow:hidden;pointer-events:none;z-index:2}
+.bx-sheen i{position:absolute;top:-30%;bottom:-30%;left:0;width:44%;
+  background:linear-gradient(100deg,transparent,rgba(243,220,166,.10) 30%,rgba(255,246,226,.42) 49%,rgba(243,220,166,.12) 56%,transparent);
+  transform:translateX(-140%) skewX(-16deg);animation:bxGlass 10s cubic-bezier(.5,0,.2,1) infinite;animation-delay:var(--del,0s)}
+@keyframes bxGlass{0%,62%{transform:translateX(-140%) skewX(-16deg)}88%,100%{transform:translateX(340%) skewX(-16deg)}}
+.bx-flare{position:absolute;width:0;height:0;z-index:5;pointer-events:none}
+.bx-flare b{position:absolute;width:150px;height:150px;margin:-75px 0 0 -75px;background:url(assets/flare.webp) center/contain no-repeat;opacity:.55;transform:scale(.74);
+  animation:lpBloom 9s cubic-bezier(.45,0,.3,1) infinite;animation-delay:var(--del,0s)}
+.cd-box .bx-rim{padding:1px}
+
+/* Pie */
+#footer{position:relative;overflow:hidden}
+#footer .lp-niebla{top:auto;height:60%;bottom:0}
+#footer>*:not(.lp-caida):not(.lp-niebla){position:relative;z-index:3}
+
+@media (prefers-reduced-motion:reduce){
+  .glare{transform:none!important}
+  .scratch-sheen::before,.cd-num,.dc-fig img,.dc-swatch,.dc-swatch-dot,.dc-swatch-dot::after,.bx-rim i,.bx-sheen i,.bx-flare b{animation:none!important}
+}
 </style>
 </head>
 <body>
@@ -1365,6 +1512,7 @@ html{background:var(--bg)}
   <video id="envVideo" src="apertura.mp4" muted playsinline preload="auto" poster="sobre.png"></video>
   <div class="env-pearls" id="envPearls" aria-hidden="true"></div>
   <div class="env-burst" id="envBurst" aria-hidden="true"></div>
+  <div class="lp-flare" data-x="50%" data-y="50%" data-s="1.15"></div>
   <div class="env-tap" id="envTap">Toca para abrir</div>
 </div>
 
@@ -1373,13 +1521,24 @@ html{background:var(--bg)}
 
   <!-- ── 1. HERO ── -->
   <section id="hero">
-    <div class="hero-bg" id="heroBg"></div>
-    <div class="hero-veil"></div>
+    <canvas class="lp-caida" data-sprites="assets/perla-1.webp,assets/perla-2.webp,assets/perla-3.webp" data-n="7"></canvas>
+    <div class="lp-niebla"></div>
     <div class="hero-content">
       <span class="hero-eyebrow rv">Nos casamos</span>
-      <span class="hero-bride rv">Julieta</span>
-      <span class="hero-amp rv">&amp;</span>
-      <span class="hero-groom rv">Orlando</span>
+      <div class="glare-stage rv" id="glareStage">
+        <div class="glare" id="glare">
+          <div class="ph"><div class="ph-img" id="heroBg"></div></div>
+          <div class="holo"></div><div class="gl"></div>
+          <div class="lp-flare" data-x="20%" data-y="14%" data-s=".85"></div>
+        </div>
+        <canvas class="nacar-suelta glare-perla glare-perla--a" data-size="58" aria-hidden="true"></canvas>
+        <canvas class="nacar-suelta glare-perla glare-perla--b" data-size="30" aria-hidden="true"></canvas>
+      </div>
+      <h1 class="hero-names rv" aria-label="Julieta y Orlando">
+        <span class="lp-glints"><span class="lp-cascada lp-claro">Julieta</span></span>
+        <span class="hero-amp">&amp;</span>
+        <span class="lp-glints"><span class="lp-cascada lp-claro">Orlando</span></span>
+      </h1>
     </div>
     <div class="scroll-hint" id="scrollHint">
       <span class="scroll-hint-txt">Desliza</span>
@@ -1456,19 +1615,23 @@ html{background:var(--bg)}
     <p class="eyebrow rv">Guarda la fecha</p>
     <h2 class="script-title rv">Nuestro Día</h2>
     <p class="scratch-hint rv">Rasca la tarjeta con tu dedo para descubrir la fecha</p>
-    <div class="scratch-card rv" id="scratchCard">
+    <div class="scratch-wrap rv"><canvas class="nacar-suelta scratch-perla" data-size="46" aria-hidden="true"></canvas>
+    <div class="scratch-card" id="scratchCard">
       <div class="scratch-under">
         <span class="scratch-day">Sábado</span>
         <span class="scratch-date"><b>24</b><i></i>Abril<i></i>2027</span>
         <span class="scratch-time">5:30 de la tarde &middot; Ciudad de México</span>
       </div>
       <canvas id="scratchCanvas" aria-label="Tarjeta para rascar: debajo está la fecha de la boda" role="img"></canvas>
+      <div class="scratch-sheen" id="scratchSheen" aria-hidden="true"></div>
+    </div>
     </div>
     <button class="scratch-skip rv" id="scratchSkip" type="button">Revelar la fecha</button>
   </section>
 
   <!-- ── 4. CUENTA REGRESIVA ── -->
   <section id="countdown" class="sec sec--wine">
+    <canvas class="lp-seda"></canvas>
     <p class="eyebrow rv">Faltan</p>
     <h2 class="script-title rv">Cuenta Regresiva</h2>
     <div class="cd-grid">
@@ -1794,71 +1957,33 @@ html{background:var(--bg)}
     <h2 class="script-title rv">Formal</h2>
     <p class="dc-note rv">Acompáñanos vestido para la ocasión</p>
 
-    <div class="dc-looks rv">
-      <button class="dc-look" type="button" data-look="caballeros" aria-label="Ver ideas de vestimenta para caballeros">
-        <span class="dc-look-ico" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M8 3l4 3 4-3 3 2.2c1.2.9 1.9 2.3 1.9 3.8V21H3V9c0-1.5.7-2.9 1.9-3.8L8 3z"/>
-            <path d="M12 6v15"/><path d="M9.4 4.2L12 9l2.6-4.8"/>
-          </svg>
-        </span>
-        <span class="dc-look-txt">
-          <span class="dc-look-rol">Caballeros</span>
-          <span class="dc-look-cta">Ver ideas</span>
-        </span>
-        <span class="dc-look-arrow" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
-        </span>
-      </button>
-
-      <button class="dc-look" type="button" data-look="damas" aria-label="Ver ideas de vestimenta para damas">
-        <span class="dc-look-ico" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M9 3h6l-1.4 5.2L21 21H3l7.4-12.8L9 3z"/><path d="M10.6 8.2h2.8"/>
-          </svg>
-        </span>
-        <span class="dc-look-txt">
-          <span class="dc-look-rol">Damas</span>
-          <span class="dc-look-cta">Ver ideas</span>
-        </span>
-        <span class="dc-look-arrow" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
-        </span>
-      </button>
-    </div>
-
-    <div class="dc-viewer" id="dcViewer" role="dialog" aria-modal="true" aria-label="Ideas de vestimenta" hidden>
-      <div class="dcv-box">
-        <button class="dc-viewer-close" id="dcViewerClose" type="button" aria-label="Cerrar">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
-        </button>
-        <p class="dcv-head" id="dcvHead"></p>
-        <div class="dcv-viewport"><div class="dcv-track" id="dcvTrack"></div></div>
-        <button class="dcv-nav dcv-prev" id="dcvPrev" type="button" aria-label="Anterior">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
-        </button>
-        <button class="dcv-nav dcv-next" id="dcvNext" type="button" aria-label="Siguiente">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
-        </button>
-        <p class="dcv-cap" id="dcvCap"></p>
-        <div class="dcv-dots" id="dcvDots"></div>
-      </div>
+    <div class="dc-figs rv">
+      <figure class="dc-fig">
+        <img src="caballero.png" alt="Caballero con traje formal oscuro" width="300" height="610">
+        <figcaption><span class="dc-fig-rol">Caballeros</span><span class="dc-fig-sub">Traje formal</span></figcaption>
+      </figure>
+      <figure class="dc-fig">
+        <img src="dama.png" alt="Dama con vestido largo formal" width="248" height="604">
+        <figcaption><span class="dc-fig-rol">Damas</span><span class="dc-fig-sub">Vestido formal</span></figcaption>
+      </figure>
     </div>
 
     <div class="dc-avoid-block rv">
-      <p class="dc-avoid">Por favor evitar estos colores</p>
+      <p class="dc-col-ttl">Colores a evitar</p>
       <div class="dc-swatches" id="dcAvoidSwatches">
-          <span class="dc-swatch"><span class="dc-swatch-dot" style="background:#FFFFFF"></span><span class="dc-swatch-n">Blanco</span></span>
-          <span class="dc-swatch"><span class="dc-swatch-dot" style="background:#fefcdd"></span><span class="dc-swatch-n">Crema</span></span>
-          <span class="dc-swatch"><span class="dc-swatch-dot" style="background:#dad4d6"></span><span class="dc-swatch-n">Gris perla</span></span>
-          <span class="dc-swatch"><span class="dc-swatch-dot" style="background:#e6e2d7"></span><span class="dc-swatch-n">Hueso</span></span>
-          <span class="dc-swatch"><span class="dc-swatch-dot" style="background:#e9ecd7"></span><span class="dc-swatch-n">Verde pálido</span></span>
-          <span class="dc-swatch"><span class="dc-swatch-dot" style="background:#e3dccc"></span><span class="dc-swatch-n">Arena</span></span>
-          <span class="dc-swatch"><span class="dc-swatch-dot" style="background:#f8f4e9"></span><span class="dc-swatch-n">Marfil</span></span>
-          <span class="dc-swatch"><span class="dc-swatch-dot" style="background:#eedfcc"></span><span class="dc-swatch-n">Beige</span></span>
-          <span class="dc-swatch"><span class="dc-swatch-dot" style="background:#f7e1bc"></span><span class="dc-swatch-n">Durazno claro</span></span>
-          <span class="dc-swatch"><span class="dc-swatch-dot" style="background:#fef6e1"></span><span class="dc-swatch-n">Vainilla</span></span>
+        <span class="dc-swatch" style="--d:0.00s"><span class="dc-swatch-dot" style="background:#FFFFFF"></span><span class="dc-swatch-n">Blanco</span></span>
+        <span class="dc-swatch" style="--d:0.37s"><span class="dc-swatch-dot" style="background:#fefcdd"></span><span class="dc-swatch-n">Crema</span></span>
+        <span class="dc-swatch" style="--d:0.74s"><span class="dc-swatch-dot" style="background:#dad4d6"></span><span class="dc-swatch-n">Gris perla</span></span>
+        <span class="dc-swatch" style="--d:1.11s"><span class="dc-swatch-dot" style="background:#e6e2d7"></span><span class="dc-swatch-n">Hueso</span></span>
+        <span class="dc-swatch" style="--d:1.48s"><span class="dc-swatch-dot" style="background:#e9ecd7"></span><span class="dc-swatch-n">Verde pálido</span></span>
+        <span class="dc-swatch" style="--d:1.85s"><span class="dc-swatch-dot" style="background:#e3dccc"></span><span class="dc-swatch-n">Arena</span></span>
+        <span class="dc-swatch" style="--d:2.22s"><span class="dc-swatch-dot" style="background:#f8f4e9"></span><span class="dc-swatch-n">Marfil</span></span>
+        <span class="dc-swatch" style="--d:2.59s"><span class="dc-swatch-dot" style="background:#eedfcc"></span><span class="dc-swatch-n">Beige</span></span>
+        <span class="dc-swatch" style="--d:2.96s"><span class="dc-swatch-dot" style="background:#f7e1bc"></span><span class="dc-swatch-n">Durazno claro</span></span>
+        <span class="dc-swatch" style="--d:3.33s"><span class="dc-swatch-dot" style="background:#fef6e1"></span><span class="dc-swatch-n">Vainilla</span></span>
       </div>
+      <p class="dc-col-ttl dc-col-ttl--sug">Colores sugeridos</p>
+      <p class="dc-sug-note">A tu elección</p>
     </div>
 
     <div class="no-kids rv" id="kids-policy">
@@ -1930,6 +2055,7 @@ html{background:var(--bg)}
     <p class="eyebrow rv">Mesa de Regalos</p>
     <h2 class="script-title rv">Lluvia de Sobres</h2>
     <div class="gift-card rv">
+      <canvas class="nacar-suelta gift-perla" data-size="40" aria-hidden="true"></canvas>
       <div class="gift-ico" aria-hidden="true">
         <svg viewBox="0 0 64 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round">
           <rect x="4" y="8" width="56" height="36" rx="3"/>
@@ -2008,7 +2134,8 @@ html{background:var(--bg)}
   </div>
 
   <!-- ── ÁLBUM COMPARTIDO ── -->
-  <section id="album" class="sec sec--wine album-sec">
+  <section id="album" class="sec sec--wine album-sec" data-lp-union="velo" data-lp-borde-bot="none">
+    <canvas class="lp-seda" data-base="#55102c"></canvas>
     <p class="eyebrow rv">Comparte el momento</p>
     <h2 class="script-title rv">Álbum de Fotos</h2>
     <p class="album-txt rv">Ayúdanos a guardar cada momento: sube aquí las fotos que tomes durante el evento.</p>
@@ -2024,7 +2151,8 @@ html{background:var(--bg)}
   </section>
 
   <!-- ── 15. RSVP (Panel Celestial · X pases) ── -->
-  <section id="rsvp" class="sec sec--wine">
+  <section id="rsvp" class="sec sec--wine" data-lp-union="seda" data-lp-borde-top="none">
+    <canvas class="lp-seda" data-base="#4a0d26"></canvas>
     <p class="eyebrow rv">Confirma tu asistencia</p>
     <h2 class="script-title rv">R.S.V.P.</h2>
     <p class="rsvp-note rv">Nos encantaría contar contigo</p>
@@ -2081,8 +2209,9 @@ html{background:var(--bg)}
 
   <!-- ── 16. FOOTER ── -->
   <footer id="footer">
-    <svg class="pearl-mini" viewBox="0 0 112 18" aria-hidden="true"><circle cx="8" cy="9" r="3.0" fill="url(#pg)"/><circle cx="24" cy="9" r="3.6" fill="url(#pg)"/><circle cx="40" cy="9" r="4.3" fill="url(#pg)"/><circle cx="56" cy="9" r="5.2" fill="url(#pg)"/><circle cx="72" cy="9" r="4.3" fill="url(#pg)"/><circle cx="88" cy="9" r="3.6" fill="url(#pg)"/><circle cx="104" cy="9" r="3.0" fill="url(#pg)"/></svg>
-    <div class="footer-names rv">Julieta &amp; Orlando</div>
+    <canvas class="lp-caida" data-sprites="assets/perla-1.webp,assets/perla-2.webp,assets/perla-3.webp" data-n="5"></canvas>
+    <div class="lp-niebla"></div>
+    <div class="footer-names rv"><span class="lp-glints"><span class="lp-cascada lp-claro">Julieta &amp; Orlando</span></span></div>
     <div class="footer-date rv">24 &middot; Abril &middot; 2027</div>
     <div class="footer-city rv">Ciudad de México</div>
     <div class="footer-hr"></div>
@@ -2104,7 +2233,7 @@ html{background:var(--bg)}
   <div class="vinyl-spin">
     <div class="vinyl-disc">
       <div class="vinyl-sheen"></div>
-      <div class="vinyl-label-text">O&amp;J<small>2027</small></div>
+      
       <div class="vinyl-hole"></div>
     </div>
   </div>
@@ -2137,6 +2266,7 @@ html{background:var(--bg)}
 <div id="env-flash"></div>
 
 <!-- ── SCRIPTS ── -->
+<script src="assets/nacar.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" crossorigin="anonymous"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" crossorigin="anonymous"></script>
 <script>
@@ -2168,11 +2298,12 @@ function initEnvelope(){
   const envPearls = document.getElementById('envPearls');
   const PEARL_POS = [[8,12,9],[16,6,6],[88,9,8],[80,16,5],[6,34,6],[93,38,9],[12,58,7],[90,62,6],[20,80,9],[78,84,8],[50,7,6],[62,92,6],[34,94,7],[96,78,5],[4,88,6],[70,4,5]];
   PEARL_POS.forEach(function(p, i){
-    const d = document.createElement('span');
+    const d = document.createElement('canvas');
     d.className = 'env-pearl';
+    d.dataset.size = Math.round(p[2] * 1.9);
     d.style.left = p[0] + '%'; d.style.top = p[1] + '%';
-    d.style.width = d.style.height = (p[2] * 1.6) + 'px';
     envPearls.appendChild(d);
+    if (window.Nacar) window.Nacar.suelta(d);
     gsap.fromTo(d, { opacity: 0, scale: .4, y: -8 }, { opacity: 1, scale: 1, y: 0, duration: .8, delay: .6 + i * .07, ease: 'back.out(2)' });
   });
 
@@ -2330,9 +2461,8 @@ function launchSparkle(){
 
 function startParticles(){
   if (prefersReduced) return;
-  for (let i = 0; i < 9; i++)  setTimeout(launchPearl, i * 900 + Math.random() * 600);
-  for (let i = 0; i < 14; i++) setTimeout(launchShimmer, i * 250 + Math.random() * 300);
-  for (let j = 0; j < 4; j++)  setTimeout(launchSparkle, j * 1500 + Math.random() * 2000);
+  for (let i = 0; i < 6; i++) setTimeout(launchShimmer, i * 500 + Math.random() * 400);
+  for (let j = 0; j < 2; j++) setTimeout(launchSparkle, j * 2500 + Math.random() * 2000);
 }
 
 /* ─────────────── COUNTDOWN ─────────────── */
@@ -2986,6 +3116,8 @@ function initAll(){
     if (done) return; done = true;
     gsap.to(cv, { opacity: 0, duration: .8, ease: 'power2.out', onComplete: function(){ cv.style.display = 'none'; } });
     card.classList.add('revealed');
+    var sh = document.getElementById('scratchSheen'); if (sh) sh.remove();
+    if (window.flareOnce) window.flareOnce(card);
     if (skip) gsap.to(skip, { opacity: 0, duration: .4, onComplete: function(){ skip.style.visibility = 'hidden'; } });
     if (window.celebrar) window.celebrar(card);
   }
@@ -3024,76 +3156,6 @@ window.celebrar = function(el){
     })(d);
   }
 };
-
-/* ═════════════ DRESS CODE · carrusel de ideas (boda-fabiola-y-fernando) ═════════════ */
-(function(){
-  function init(){
-    var viewer = document.getElementById('dcViewer');
-    if(!viewer) return;
-    if(viewer.parentNode !== document.body) document.body.appendChild(viewer);
-    var track = document.getElementById('dcvTrack'), head = document.getElementById('dcvHead'),
-        cap = document.getElementById('dcvCap'), dots = document.getElementById('dcvDots'),
-        close = document.getElementById('dcViewerClose');
-    var LOOKS = {
-      caballeros:{head:'Caballeros', items:[
-        {src:'looks/cab-1.png', cap:'Chaleco y pantalón de vestir'},
-        {src:'looks/cab-2.png', cap:'Traje en tono arena'},
-        {src:'looks/cab-3.png', cap:'Traje oscuro'}]},
-      damas:{head:'Damas', items:[
-        {src:'looks/dama-1.png', cap:'Vestido largo de color'},
-        {src:'looks/dama-2.png', cap:'Vestido marino'},
-        {src:'looks/dama-3.png', cap:'Vestido de gala'}]}
-    };
-    var items = [], idx = 0, last = null;
-    function render(){
-      track.style.transform = 'translateX(' + (-idx*100) + '%)';
-      cap.textContent = items[idx].cap + '  ·  ' + (idx+1) + ' / ' + items.length;
-      [].forEach.call(dots.children, function(d,i){ d.classList.toggle('on', i===idx); });
-    }
-    function go(i){ idx = (i + items.length) % items.length; render(); }
-    function open(key){
-      var L = LOOKS[key]; if(!L) return;
-      items = L.items; idx = 0; last = document.activeElement;
-      head.textContent = L.head; track.innerHTML = ''; dots.innerHTML = '';
-      items.forEach(function(it,i){
-        var sl = document.createElement('figure'); sl.className = 'dcv-slide';
-        sl.innerHTML = '<div class="dcv-frame"><div class="dcv-mat"><img alt=""></div></div>';
-        var im = sl.querySelector('img'); im.src = it.src; im.alt = L.head + ' — ' + it.cap;
-        track.appendChild(sl);
-        var d = document.createElement('button'); d.type='button'; d.className='dcv-dot';
-        d.setAttribute('aria-label','Ver idea '+(i+1));
-        d.addEventListener('click', function(){ go(i); }); dots.appendChild(d);
-      });
-      render();
-      viewer.removeAttribute('hidden'); viewer.classList.add('on');
-      document.body.style.overflow = 'hidden'; close.focus();
-    }
-    function hide(){
-      viewer.classList.remove('on'); document.body.style.overflow = '';
-      setTimeout(function(){ viewer.setAttribute('hidden',''); }, 300);
-      if(last && last.focus) last.focus();
-    }
-    document.querySelectorAll('.dc-look').forEach(function(b){
-      b.addEventListener('click', function(e){ e.preventDefault(); open(b.dataset.look); });
-    });
-    close.addEventListener('click', hide);
-    document.getElementById('dcvPrev').addEventListener('click', function(e){ e.stopPropagation(); go(idx-1); });
-    document.getElementById('dcvNext').addEventListener('click', function(e){ e.stopPropagation(); go(idx+1); });
-    viewer.addEventListener('click', function(e){ if(e.target === viewer) hide(); });
-    document.addEventListener('keydown', function(e){
-      if(!viewer.classList.contains('on')) return;
-      if(e.key==='Escape') hide(); if(e.key==='ArrowLeft') go(idx-1); if(e.key==='ArrowRight') go(idx+1);
-    });
-    var x0 = null;
-    track.addEventListener('touchstart', function(e){ x0 = e.touches[0].clientX; }, {passive:true});
-    track.addEventListener('touchend', function(e){
-      if(x0===null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null;
-      if(Math.abs(dx) > 40) go(idx + (dx < 0 ? 1 : -1));
-    }, {passive:true});
-  }
-  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
-  else init();
-})();
 
 /* ═════════════ ÁLBUM: bloqueado hasta el día del evento ═════════════ */
 (function(){
@@ -3157,7 +3219,6 @@ function initVida(){
   var hb = document.getElementById('heroBg');
   if (hb){
     gsap.fromTo(hb, { scale: 1.12 }, { scale: 1.02, duration: 9, ease: 'sine.out' });
-    gsap.to(hb, { yPercent: 18, scale: 1.08, ease: 'none', scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true } });
     gsap.to('.hero-content', { y: -70, opacity: 0, ease: 'none', scrollTrigger: { trigger: '#hero', start: '30% top', end: 'bottom top', scrub: true } });
   }
 
@@ -3174,9 +3235,6 @@ function initVida(){
     var pls = st.querySelectorAll('.pl');
     var th = st.querySelector('.pl-thread');
     if (th){ var L = th.getTotalLength(); th.style.strokeDasharray = L; mm(th, { strokeDashoffset: L }, { strokeDashoffset: 0, duration: 1.4, ease: 'power2.inOut' }, { trigger: st }); }
-    mm(pls, { opacity: 0, y: -14, scale: .3, transformOrigin: '50% 50%' }, { opacity: 1, y: 0, scale: 1, duration: .55, ease: 'back.out(2.4)', stagger: { each: .045, from: 'center' } }, { trigger: st });
-    var drop = st.querySelector('.pl-drop');
-    if (drop) gsap.to(drop, { y: 3, duration: 2.4, ease: 'sine.inOut', yoyo: true, repeat: -1, delay: 1.5 });
   });
 
   /* Ornamentos que se dibujan */
@@ -3255,6 +3313,66 @@ initEnvelope();
   ['pointerdown','touchend','click','keydown'].forEach(function(ev){
     document.addEventListener(ev,onGesture,{capture:true,passive:true});
   });
+})();
+</script>
+<script>
+window.LP_CONFIG={flareMini:'assets/flare-mini.webp',
+  seda:{sombra:'#1c020b',base:'#4d0e27',luz:'#F3DCA6'},
+  borde:'#FBF6EE',fundido:200,
+  cortina:{sombra:'#5E3C0B',base:'#B8862F',luz:'#FFF3D6'},
+  niebla:'247,231,206'};
+</script>
+<script src="assets/luz-premium.js"></script>
+<script>
+/* ═════════════ PREMIUM · Glare Card, filos de luz y destello al revelar ═════════════ */
+(function(){
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Glare Card (21st · efecto 28) con tornasol nacarado */
+  (function(){
+    var st = document.getElementById('glareStage'), c = document.getElementById('glare');
+    if (!st || !c || reduce) return;
+    var tx = 0, ty = 0, x = 0, y = 0, idle = -1e9, on = true;
+    function mv(e){ var r = c.getBoundingClientRect();
+      tx = Math.max(-1, Math.min(1, ((e.clientX - r.left) / r.width - .5) * 2));
+      ty = Math.max(-1, Math.min(1, ((e.clientY - r.top) / r.height - .5) * 2)); idle = performance.now(); }
+    st.addEventListener('pointermove', mv); st.addEventListener('pointerdown', mv);
+    if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ on = es[0].isIntersecting; }).observe(st);
+    (function loop(t){
+      if (on && !document.hidden){
+        if (t - idle > 2200){ tx = Math.sin(t / 1500) * .7; ty = Math.sin(t / 2100) * .5; }
+        x += (tx - x) * .12; y += (ty - y) * .12;
+        c.style.setProperty('--ry', (x * 11).toFixed(2) + 'deg'); c.style.setProperty('--rx', (-y * 11).toFixed(2) + 'deg');
+        c.style.setProperty('--gx', (50 + x * 45).toFixed(1) + '%'); c.style.setProperty('--gy', (50 + y * 45).toFixed(1) + '%');
+        c.style.setProperty('--hp', (45 + x * 30).toFixed(1) + '%');
+      }
+      requestAnimationFrame(loop);
+    })(0);
+  })();
+
+  /* Filo de luz y reflejo en las tarjetas */
+  var cards = document.querySelectorAll('.fam-card,.loc-card,.gift-card,.rsvp-card,.cd-box,.scratch-card');
+  cards.forEach(function(card, i){
+    card.classList.add('bx');
+    var del = (-i * 1.618 % 10).toFixed(2) + 's';
+    var rim = document.createElement('i'); rim.className = 'bx-rim'; rim.setAttribute('aria-hidden', 'true'); rim.style.setProperty('--del', del); rim.innerHTML = '<i></i>';
+    var sh = document.createElement('i'); sh.className = 'bx-sheen'; sh.setAttribute('aria-hidden', 'true'); sh.style.setProperty('--del', del); sh.innerHTML = '<i></i>';
+    card.appendChild(sh); card.appendChild(rim);
+  });
+  /* destellos de lente solo donde el fondo es oscuro (RSVP sobre seda vino) */
+  var rc = document.querySelector('.rsvp-card');
+  if (rc){ [['0%', '0%', '0s'], ['100%', '100%', '-4.5s']].forEach(function(q){
+    var f = document.createElement('i'); f.className = 'bx-flare'; f.setAttribute('aria-hidden', 'true');
+    f.style.cssText = 'left:' + q[0] + ';top:' + q[1] + ';--del:' + q[2]; f.innerHTML = '<b></b>'; rc.appendChild(f); }); }
+
+  /* Destello (1) de una sola vez al revelar la fecha */
+  window.flareOnce = function(el){
+    if (reduce || !el) return;
+    var f = document.createElement('i'); f.className = 'flare-once'; f.style.left = '18%'; f.style.top = '22%';
+    el.appendChild(f);
+    f.animate([{ opacity: 0, transform: 'scale(.3) rotate(-10deg)' }, { opacity: 1, transform: 'scale(1.15) rotate(0)' }, { opacity: 0, transform: 'scale(.8) rotate(8deg)' }],
+      { duration: 1500, easing: 'cubic-bezier(.45,0,.3,1)' }).onfinish = function(){ f.remove(); };
+  };
 })();
 </script>
 </body>
