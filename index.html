@@ -1110,6 +1110,7 @@ html{background:var(--bg)}
 .itin-time{font-size:16px}
 .itin-evt{font-size:18px;font-weight:600}
 .itin-dot{background:var(--wine);box-shadow:0 0 0 2px var(--gold)}
+.itin-sub{display:block;font-style:italic;font-weight:600;font-size:16px;color:var(--accent);margin-top:2px;line-height:1.35}
 .itin-note{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:17px;color:var(--text);margin:8px auto 0;max-width:300px;line-height:1.5}
 
 /* ── DRESS CODE (formato C-dresscode: figuras levitando + bolitas) ── */
@@ -1825,7 +1826,7 @@ html{background:var(--bg)}
       <div class="loc-pin" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></div>
       <div class="loc-name">Recepción</div>
       <div class="loc-sub">Hacienda de los Morales</div>
-      <div class="loc-hours">Hora por confirmar</div>
+      <div class="loc-hours">8:00 pm</div>
       <div class="loc-city">Juan Vázquez de Mella 525 · Polanco, CDMX</div>
       <iframe class="loc-map-embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="Mapa de la Hacienda de los Morales"
         src="https://maps.google.com/maps?q=Hacienda+de+los+Morales,+Juan+V%C3%A1zquez+de+Mella+525,+Polanco,+Ciudad+de+M%C3%A9xico&output=embed&z=16"></iframe>
@@ -1835,7 +1836,7 @@ html{background:var(--bg)}
     <!-- Calendario -->
     <div class="loc-cal-divider rv"></div>
     <p class="loc-cal-eyebrow rv">Agenda el día especial</p>
-    <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Boda+Julieta+%26+Orlando&dates=20270424T233000Z/20270425T060000Z&details=Ceremonia+religiosa+5%3A30+pm+%E2%80%94+Parroquia+de+San+Agust%C3%ADn.+Recepci%C3%B3n+en+Hacienda+de+los+Morales.&location=Parroquia+de+San+Agust%C3%ADn%2C+Polanco%2C+Ciudad+de+M%C3%A9xico"
+    <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Boda+Julieta+%26+Orlando&dates=20270424T233000Z/20270425T070000Z&details=Ceremonia+religiosa+17%3A30+%E2%80%94+Parroquia+de+San+Agust%C3%ADn.+Recepci%C3%B3n+20%3A00+en+Hacienda+de+los+Morales.&location=Parroquia+de+San+Agust%C3%ADn%2C+Polanco%2C+Ciudad+de+M%C3%A9xico"
        target="_blank" rel="noopener" class="btn-cal rv">
       <svg viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5C3.89 4 3 4.9 3 6v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v10zM7 11h5v5H7z"/></svg>
       Guardar en Mi Calendario
@@ -1888,8 +1889,8 @@ html{background:var(--bg)}
       <div class="itin-spine"></div>
 
       <div class="itin-item itin-row-l">
-        <div class="itin-time">5:30 pm</div>
-        <div class="itin-evt">Ceremonia Religiosa</div>
+        <div class="itin-time">17:30</div>
+        <div class="itin-evt">Ceremonia Religiosa<br><span class="itin-sub">Parroquia San Agustín Polanco</span></div>
       </div>
       <div class="itin-dot-col"><div class="itin-dot"></div></div>
       <div></div>
@@ -1897,11 +1898,32 @@ html{background:var(--bg)}
       <div></div>
       <div class="itin-dot-col"><div class="itin-dot"></div></div>
       <div class="itin-item itin-item--r itin-row-r">
-        <div class="itin-time">Por confirmar</div>
-        <div class="itin-evt">Recepción en Hacienda de los Morales</div>
+        <div class="itin-time">20:00</div>
+        <div class="itin-evt">Recepción<br><span class="itin-sub">La Hacienda de los Morales</span></div>
       </div>
+
+      <div class="itin-item itin-row-l">
+        <div class="itin-time">20:30</div>
+        <div class="itin-evt">Cena</div>
+      </div>
+      <div class="itin-dot-col"><div class="itin-dot"></div></div>
+      <div></div>
+
+      <div></div>
+      <div class="itin-dot-col"><div class="itin-dot"></div></div>
+      <div class="itin-item itin-item--r itin-row-r">
+        <div class="itin-time">21:00</div>
+        <div class="itin-evt">Baile<br><span class="itin-sub">Aquí es donde se define quién aguanta.</span></div>
+      </div>
+
+      <div class="itin-item itin-row-l">
+        <div class="itin-time">01:00</div>
+        <div class="itin-evt">Cierre y las ultimas fotos</div>
+      </div>
+      <div class="itin-dot-col"><div class="itin-dot"></div></div>
+      <div></div>
     </div>
-    <p class="itin-note rv">El programa completo de la noche lo compartiremos muy pronto.</p>
+
   </section>
 
   <!-- ── ORNAMENTO A ── -->
