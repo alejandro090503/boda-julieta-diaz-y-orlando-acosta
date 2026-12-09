@@ -24,11 +24,11 @@
 <script>if('scrollRestoration' in history){history.scrollRestoration='manual';}window.scrollTo(0,0);</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Instrument+Serif:ital@0;1&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
 <style>
 /* ── VARIABLES ── */
 :root{
-  --bg:#FBF6EE;
+  --bg:#F4EFEB;
   --accent:#8A5A12;
   --dark:#3c071b;
   --text:#2A0A14;
@@ -1035,9 +1035,9 @@ html{background:var(--bg)}
 /* Portada */
 .hero-bg{will-change:transform;transform-origin:50% 40%}
 #hero{overflow:hidden}
-.hero-veil{background:linear-gradient(to bottom,rgba(251,246,238,0) 18%,rgba(251,246,238,.55) 58%,var(--bg) 100%)}
+.hero-veil{background:linear-gradient(to bottom,rgba(244,239,235,0) 18%,rgba(244,239,235,.55) 58%,var(--bg) 100%)}
 .hero-eyebrow{display:block;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:14px;letter-spacing:6px;text-transform:uppercase;color:var(--wine);margin-bottom:6px;padding-left:6px}
-.hero-bride,.hero-groom{color:var(--wine);text-shadow:0 2px 18px rgba(251,246,238,.9)}
+.hero-bride,.hero-groom{color:var(--wine);text-shadow:0 2px 18px rgba(244,239,235,.9)}
 .hero-amp{color:var(--gold);font-weight:600}
 .scroll-hint-txt{font-weight:600;color:var(--wine)}
 
@@ -1244,7 +1244,7 @@ html{background:var(--bg)}
 
 /* ── Menú flotante ── */
 .xnav{position:fixed;left:50%;z-index:1200;display:flex;align-items:center;gap:6px;padding:7px 8px;border-radius:999px;
-  background:rgba(251,246,238,.72);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid rgba(153,101,21,.3);
+  background:rgba(244,239,235,.72);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid rgba(153,101,21,.3);
   box-shadow:0 18px 50px -18px rgba(42,4,18,.55);opacity:0;pointer-events:none;transform:translate(-50%,40px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
 .xnav.on{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
 .xnav-mono{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Great Vibes',cursive;font-size:21px;color:var(--wine);border:1px solid rgba(153,101,21,.4);background:#fff;flex-shrink:0;text-decoration:none}
@@ -1266,7 +1266,7 @@ html{background:var(--bg)}
   .xnav-menu{display:flex}
   #music-btn{bottom:calc(max(1rem,env(safe-area-inset-bottom)) + 70px)!important}
 }
-.xsheet{position:fixed;inset:0;z-index:1300;background:rgba(251,246,238,.95);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);
+.xsheet{position:fixed;inset:0;z-index:1300;background:rgba(244,239,235,.95);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);
   clip-path:circle(0% at 85% 95%);transition:clip-path .6s cubic-bezier(.2,.8,.2,1);visibility:hidden;display:flex;flex-direction:column;padding:22px 24px max(22px,env(safe-area-inset-bottom))}
 .xsheet.open{clip-path:circle(150% at 85% 95%);visibility:visible}
 .xsheet.closing{visibility:visible}
@@ -1376,7 +1376,7 @@ html{background:var(--bg)}
   -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 62%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 62%,transparent 100%)}
 .hero-photo .ph-img{position:absolute;inset:-4%;background:url('portada.jpg') 50% 30%/cover no-repeat var(--surface);transform-origin:50% 40%;will-change:transform}
 .hero-velo{position:absolute;inset:0;z-index:1;pointer-events:none;
-  background:linear-gradient(180deg,rgba(42,4,18,.28) 0%,rgba(42,4,18,0) 22%,rgba(42,4,18,0) 36%,rgba(42,4,18,.78) 56%,rgba(42,4,18,.92) 70%,rgba(42,4,18,.6) 84%,rgba(251,246,238,0) 100%)}
+  background:linear-gradient(180deg,rgba(42,4,18,.28) 0%,rgba(42,4,18,0) 22%,rgba(42,4,18,0) 36%,rgba(42,4,18,.78) 56%,rgba(42,4,18,.92) 70%,rgba(42,4,18,.6) 84%,rgba(244,239,235,0) 100%)}
 #hero .lp-caida{z-index:2}
 .nacar-lluvia{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
 #hero .hero-content{z-index:5!important}
@@ -1399,8 +1399,8 @@ html{background:var(--bg)}
 .g3{position:relative;padding:104px 0 120px;overflow:hidden;
   background:radial-gradient(120% 70% at 50% 42%,#5B1230 0%,#3c071b 48%,#2a0412 100%)}
 .g3-fade{position:absolute;left:0;right:0;height:130px;z-index:6;pointer-events:none}
-.g3-fade--top{top:0;background:linear-gradient(180deg,var(--bg) 0%,rgba(251,246,238,.72) 34%,rgba(42,4,18,0) 100%)}
-.g3-fade--bot{bottom:0;background:linear-gradient(0deg,var(--bg) 0%,rgba(251,246,238,.72) 34%,rgba(42,4,18,0) 100%)}
+.g3-fade--top{top:0;background:linear-gradient(180deg,var(--bg) 0%,rgba(244,239,235,.72) 34%,rgba(42,4,18,0) 100%)}
+.g3-fade--bot{bottom:0;background:linear-gradient(0deg,var(--bg) 0%,rgba(244,239,235,.72) 34%,rgba(42,4,18,0) 100%)}
 .g3-ttl{position:relative;z-index:7;text-align:center;opacity:0;transform:translateY(18px);filter:blur(6px);transition:opacity 1s ease,transform 1s ease,filter 1s ease}
 .g3.in .g3-ttl{opacity:1;transform:none;filter:none}
 .g3-ttl .eyebrow{color:var(--gold-hi)}
@@ -1512,6 +1512,110 @@ html{background:var(--bg)}
 #quote{overflow:hidden}
 #quote .lp-niebla{top:auto;height:55%;bottom:0;opacity:.8}
 #quote>*:not(.lp-niebla){position:relative;z-index:2}
+
+/* ════════════ RÉPLICA DEL REEL (encaje, perlas y líneas vino) ════════════ */
+:root{--bg:#F4EFEB;--rp-ink:#4A1628}
+body,html{background:var(--bg)}
+.script-title{font-family:'Instrument Serif',serif!important;font-weight:400;font-size:clamp(40px,11vw,52px);line-height:1.05;letter-spacing:-.2px;color:var(--rp-ink)}
+.script-title .w{padding:.06em .12em;margin:-.06em -.12em}
+.sec--wine .script-title,.sec--wine .script-title .w{color:#F6EEE2}
+.eyebrow{font-size:13px;letter-spacing:4px}
+
+/* Portada: tarjeta de encaje (último cuadro de la apertura, sin corte) */
+#hero{height:100vh;height:100dvh;min-height:620px;padding:0;background:#E8E4DC;position:relative;overflow:hidden;display:block}
+.hero-card{position:absolute;inset:0;background:url('rep/portada-final.jpg') center/cover no-repeat}
+.hero-content{position:absolute;left:0;right:0;top:0;bottom:0;z-index:5!important;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 16%}
+.hero-eyebrow{color:var(--rp-ink)!important;font-size:13px!important;letter-spacing:5px!important;margin-bottom:10px}
+.hero-names{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(40px,11.5vw,54px);line-height:1;color:var(--rp-ink);margin:0;display:flex;flex-direction:column;align-items:center}
+.hero-names .hero-amp{font-family:'Instrument Serif',serif;font-style:italic;font-size:.5em;color:#8A5A12;margin:.08em 0}
+.hero-horizon{position:relative;left:auto;bottom:auto;transform:none;width:72%;height:1px;margin:16px auto 6px;
+  background:linear-gradient(90deg,transparent,#B8862F 22%,#FFF3DA 50%,#B8862F 78%,transparent);box-shadow:0 0 14px 2px rgba(201,154,69,.45)}
+.hero-horizon .hero-flare{position:absolute;left:50%;top:50%;width:170px;height:170px;margin:-85px 0 0 -85px;bottom:auto}
+.hero-horizon .hero-dust{position:absolute;left:-10%;width:120%;top:2px;height:70px;bottom:auto}
+.hero-lugar{width:min(66vw,280px);height:auto;margin:8px auto 2px;display:block}
+.hero-venue{font-family:'Instrument Serif',serif;font-size:21px;color:var(--rp-ink);margin-top:2px}
+.hero-city{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:12.5px;letter-spacing:4px;text-transform:uppercase;color:#7a5a62;margin-top:2px}
+#hero .nacar-lluvia{z-index:2}
+
+/* Bienvenida */
+.rp-cisnes{display:block;width:150px;margin:0 auto 18px;animation:rpBob 5.5s ease-in-out infinite}
+@keyframes rpBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+
+/* Cuenta regresiva: listones y encaje */
+#countdown{padding-top:120px!important;padding-bottom:130px!important;overflow:visible!important}
+.rp-liston{display:block;width:min(92%,400px);margin:0 auto;height:auto;transform-origin:50% 10%}
+.rp-liston--top{margin-bottom:-8px;animation:rpSway 6s ease-in-out infinite}
+.rp-liston--bot{margin-top:6px;animation:rpSway 6s ease-in-out infinite -3s}
+@keyframes rpSway{0%,100%{transform:rotate(-.8deg) translateY(0)}50%{transform:rotate(.8deg) translateY(2px)}}
+.rp-liston.rp-draw{clip-path:inset(0 50% 0 50%)}
+.rp-liston.rp-drawn{clip-path:inset(0 0 0 0);transition:clip-path 1.8s cubic-bezier(.6,0,.2,1)}
+.rp-encaje{position:absolute;left:50%;width:150%;max-width:none;height:auto;transform:translateX(-50%);z-index:3;pointer-events:none;filter:drop-shadow(0 4px 6px rgba(42,4,18,.25))}
+.rp-encaje--top{top:-34px;transform:translateX(-50%) scaleY(-1)}
+.rp-encaje--bot{bottom:-40px}
+#album .rp-encaje--top{transform:translateX(-50%);top:-24px}
+.rp-encaje--cierre{top:-58px;transform:translateX(-50%) scaleY(-1);z-index:4}
+
+/* Ubicación */
+.rp-venue{font-family:'Great Vibes',cursive;font-size:38px;color:var(--rp-ink);margin-top:4px}
+.rp-medallon{display:block;width:min(70%,260px);margin:12px auto 18px;animation:rpBob 6.5s ease-in-out infinite}
+
+/* Itinerario */
+#itinerario{overflow:hidden;padding-top:150px!important}
+.rp-guirnalda{position:absolute;left:0;right:0;top:0;height:150px;display:flex;justify-content:center;pointer-events:none}
+.rp-guirnalda img{width:min(118%,460px);height:auto;margin-top:-30px;transform-origin:50% 0;animation:rpPendulo 4.6s ease-in-out infinite}
+@keyframes rpPendulo{0%,100%{transform:rotate(-1.4deg)}50%{transform:rotate(1.4deg)}}
+.rp-itin{list-style:none;margin:30px auto 10px;padding:0;max-width:360px;position:relative}
+.rp-itin::before{content:'';position:absolute;left:150px;top:10px;bottom:30px;width:1px;background:rgba(74,22,40,.35)}
+.rp-it{display:grid;grid-template-columns:62px 72px 16px 1fr;align-items:start;gap:0;padding:6px 0 22px;text-align:left}
+.rp-ico{width:56px;height:56px;object-fit:contain;animation:rpBob 4.8s ease-in-out infinite}
+.rp-it:nth-child(2) .rp-ico{animation-delay:-1s}.rp-it:nth-child(3) .rp-ico{animation-delay:-2s}.rp-it:nth-child(4) .rp-ico{animation-delay:-3s}.rp-it:nth-child(5) .rp-ico{animation-delay:-4s}
+.rp-hora{font-family:'Instrument Serif',serif;font-size:21px;color:var(--rp-ink);padding-top:14px;text-align:right;padding-right:10px}
+.rp-punto{width:8px;height:8px;margin:21px 0 0 4px;transform:rotate(45deg);background:var(--rp-ink)}
+.rp-txt{padding:14px 0 0 8px}
+.rp-txt b{display:block;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:14px;letter-spacing:3px;text-transform:uppercase;color:var(--rp-ink)}
+.rp-txt em{display:block;font-style:normal;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:16px;line-height:1.4;color:#5e4a50;margin-top:3px}
+.rp-mesa{display:block;width:118%;max-width:none;margin:10px 0 0 -9%;height:auto;clip-path:inset(0 100% 0 0)}
+.rp-mesa.rp-on{clip-path:inset(0 0 0 0);transition:clip-path 2.4s cubic-bezier(.5,0,.2,1)}
+
+/* Código de vestimenta: arco de encaje */
+.rp-arco{position:relative;width:min(88%,330px);margin:0 auto 34px}
+.rp-arco-marco{display:block;width:100%;height:auto}
+.rp-arco-in{position:absolute;left:18%;right:18%;top:24%;bottom:12%;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center}
+.rp-arco-in .script-title{font-size:clamp(34px,9vw,42px)!important;margin:2px 0 4px}
+.rp-arco-in .eyebrow{font-size:11px;letter-spacing:3px;margin:0}
+.rp-pareja{width:auto;height:min(34vw,150px);margin:6px auto 6px;transform-origin:50% 100%;animation:rpSwayP 6s ease-in-out infinite}
+@keyframes rpSwayP{0%,100%{transform:rotate(-1.2deg)}50%{transform:rotate(1.2deg)}}
+.rp-arco-in .dc-note{font-size:14px;margin:0;line-height:1.35}
+.rp-arco-perla{position:absolute;z-index:3;pointer-events:none;animation:rpBob 5s ease-in-out infinite}
+.rp-arco-perla--a{left:-14px;top:30%}.rp-arco-perla--b{right:-12px;top:48%;animation-delay:-2s}
+.rp-arco-perla--c{left:-6px;top:72%;animation-delay:-3.5s}.rp-arco-perla--d{right:-8px;top:18%;animation-delay:-1.2s}
+
+/* Regalos: tul con orillas de encaje */
+.rp-regalos{background:url('rep/fondo-regalos.jpg') center/cover no-repeat!important;padding:150px 28px 160px!important}
+.rp-regalos .gift-card{background:transparent!important;box-shadow:none!important;border:none!important}
+.rp-regalos .bx-rim,.rp-regalos .bx-sheen,.rp-regalos .gift-ico{display:none}
+
+/* Álbum y RSVP */
+#album{overflow:visible!important;padding-top:140px!important}
+.rp-relicario{display:block;width:120px;margin:0 auto 10px;transform-origin:50% 0;animation:rpPendulo 4.2s ease-in-out infinite}
+
+/* Cierre */
+#footer{overflow:visible!important;padding-top:90px!important}
+.rp-anillos{display:block;width:110px;margin:0 auto 14px;animation:rpGiro 6s ease-in-out infinite}
+@keyframes rpGiro{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+
+
+.rp-cisnes,.rp-relicario,.rp-anillos,.rp-medallon,.rp-liston,.hero-lugar,.rp-mesa,.rp-arco-marco,.rp-pareja{height:auto}
+.rp-pareja{height:min(34vw,150px);width:auto}
+.rp-ico{filter:contrast(2.1) brightness(.78) saturate(.6);opacity:.85}
+#dresscode{background:var(--bg)!important}
+.rp-arco-in{top:27%}
+.rp-relicario{width:110px}
+.rp-anillos{width:96px}
+@media (prefers-reduced-motion:reduce){
+  .rp-cisnes,.rp-liston,.rp-medallon,.rp-guirnalda img,.rp-ico,.rp-pareja,.rp-arco-perla,.rp-relicario,.rp-anillos{animation:none!important}
+  .rp-mesa,.rp-liston.rp-draw{clip-path:none!important}
+}
 </style>
 </head>
 <body>
@@ -1540,8 +1644,8 @@ html{background:var(--bg)}
 
 <!-- ═══════════════════════════════════════════ ENVELOPE OPENING -->
 <div id="envelope-screen">
-  <img id="envImage" src="sobre.jpg" alt="Invitación de boda de Julieta y Orlando">
-  <video id="envVideo" src="apertura.mp4" muted playsinline preload="auto" poster="sobre.jpg"></video>
+  <img id="envImage" src="sobre.jpg?v=3" alt="Invitación de boda de Julieta y Orlando">
+  <video id="envVideo" src="apertura.mp4?v=3" muted playsinline preload="auto" poster="sobre.jpg?v=3"></video>
   <div class="env-pearls" id="envPearls" aria-hidden="true"></div>
   <div class="env-burst" id="envBurst" aria-hidden="true"></div>
   <div class="lp-flare" data-x="50%" data-y="50%" data-s="1.15"></div>
@@ -1553,20 +1657,20 @@ html{background:var(--bg)}
 
   <!-- ── 1. HERO ── -->
   <section id="hero">
-    <div class="hero-photo"><div class="ph-img" id="heroBg"></div></div>
-    <div class="hero-velo"></div>
-    <canvas class="nacar-lluvia" data-n="8" aria-hidden="true"></canvas>
+    <div class="hero-card" id="heroCard" role="img" aria-label="Tarjeta de encaje marfil"></div>
+    <canvas class="nacar-lluvia" data-n="7" aria-hidden="true"></canvas>
     <div class="hero-content">
       <span class="hero-eyebrow rv">Nos casamos</span>
       <h1 class="hero-names rv" aria-label="Julieta y Orlando">
-        <span class="lp-glints"><span class="lp-cascada">Julieta</span></span>
+        <span class="lp-glints"><span class="lp-cascada lp-claro">Julieta</span></span>
         <span class="hero-amp">&amp;</span>
-        <span class="lp-glints"><span class="lp-cascada">Orlando</span></span>
+        <span class="lp-glints"><span class="lp-cascada lp-claro">Orlando</span></span>
       </h1>
+      <div class="hero-horizon" aria-hidden="true"><div class="hero-flare"></div><canvas class="hero-dust"></canvas></div>
+      <img class="hero-lugar rv" src="rep/lugar-portada.webp" alt="Dibujo de la Hacienda de los Morales" width="900" height="476">
+      <p class="hero-venue rv">Hacienda de los Morales</p>
+      <p class="hero-city rv">Ciudad de México</p>
     </div>
-    <div class="hero-flare" aria-hidden="true"></div>
-    <div class="hero-horizon" aria-hidden="true"></div>
-    <canvas class="hero-dust" aria-hidden="true"></canvas>
     <div class="scroll-hint" id="scrollHint">
       <span class="scroll-hint-txt">Desliza</span>
       <span class="scroll-hint-arrow">
@@ -1575,67 +1679,6 @@ html{background:var(--bg)}
     </div>
   </section>
 
-  <!-- ── ORNAMENTO A ── -->
-  <div class="ornament rv">
-    <svg viewBox="0 0 360 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <!-- lozenge center -->
-      <path d="M180 23 L188 35 L180 47 L172 35 Z" fill="none" stroke="#996515" stroke-width=".9" opacity=".52"/>
-      <path d="M180 27 L185 35 L180 43 L175 35 Z" fill="none" stroke="#996515" stroke-width=".4" opacity=".24"/>
-      <circle cx="180" cy="35" r="1.9" fill="#996515" opacity=".50"/>
-      <!-- stem + jewel -->
-      <line x1="180" y1="47" x2="180" y2="57" stroke="#996515" stroke-width=".75" opacity=".38" stroke-linecap="round"/>
-      <circle cx="180" cy="59.5" r="2.4" fill="#996515" opacity=".44"/>
-      <circle cx="180" cy="59.5" r="4.8" fill="none" stroke="#996515" stroke-width=".6" opacity=".22"/>
-      <circle cx="180" cy="59.5" r="7.2" fill="none" stroke="#996515" stroke-width=".35" opacity=".12"/>
-      <!-- left main branch -->
-      <path d="M172 35 C156 32 136 24 112 16 C90 9 69 6 47 5" stroke="#996515" stroke-width=".85" opacity=".46" stroke-linecap="round" fill="none"/>
-      <!-- left secondary branch -->
-      <path d="M172 35 C161 31 146 25 128 18" stroke="#996515" stroke-width=".55" opacity=".32" stroke-linecap="round" fill="none"/>
-      <!-- right main branch -->
-      <path d="M188 35 C204 32 224 24 248 16 C270 9 291 6 313 5" stroke="#996515" stroke-width=".85" opacity=".46" stroke-linecap="round" fill="none"/>
-      <!-- right secondary branch -->
-      <path d="M188 35 C199 31 214 25 232 18" stroke="#996515" stroke-width=".55" opacity=".32" stroke-linecap="round" fill="none"/>
-      <!-- left main leaves -->
-      <path d="M160 29 C157 24 159 20 162 22 C163 26 161 29 160 29 Z" fill="none" stroke="#996515" stroke-width=".65" opacity=".44"/>
-      <path d="M150 26 C147 30 145 34 149 33 C152 32 152 28 150 26 Z" fill="none" stroke="#996515" stroke-width=".65" opacity=".42"/>
-      <path d="M138 21 C135 16 137 12 140 14 C141 18 139 21 138 21 Z" fill="none" stroke="#996515" stroke-width=".60" opacity=".38"/>
-      <path d="M127 17 C124 21 122 25 126 24 C129 23 129 19 127 17 Z" fill="none" stroke="#996515" stroke-width=".60" opacity=".36"/>
-      <path d="M113 12 C110 7 112 3 115 5 C116 9 114 12 113 12 Z" fill="none" stroke="#996515" stroke-width=".55" opacity=".30"/>
-      <path d="M100 9 C97 13 95 17 99 16 C102 15 102 11 100 9 Z" fill="none" stroke="#996515" stroke-width=".55" opacity=".26"/>
-      <path d="M85 7 C83 3 85 0 88 1 C88 4 86 7 85 7 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".22"/>
-      <path d="M71 6 C69 9 67 13 71 12 C74 11 74 7 71 6 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".18"/>
-      <!-- left secondary leaves -->
-      <path d="M152 27 C150 23 152 20 154 21 C155 24 153 27 152 27 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".30"/>
-      <path d="M139 21 C137 25 136 28 139 27 C142 26 142 22 139 21 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".26"/>
-      <!-- right main leaves -->
-      <path d="M200 29 C203 24 201 20 198 22 C197 26 199 29 200 29 Z" fill="none" stroke="#996515" stroke-width=".65" opacity=".44"/>
-      <path d="M210 26 C213 30 215 34 211 33 C208 32 208 28 210 26 Z" fill="none" stroke="#996515" stroke-width=".65" opacity=".42"/>
-      <path d="M222 21 C225 16 223 12 220 14 C219 18 221 21 222 21 Z" fill="none" stroke="#996515" stroke-width=".60" opacity=".38"/>
-      <path d="M233 17 C236 21 238 25 234 24 C231 23 231 19 233 17 Z" fill="none" stroke="#996515" stroke-width=".60" opacity=".36"/>
-      <path d="M247 12 C250 7 248 3 245 5 C244 9 246 12 247 12 Z" fill="none" stroke="#996515" stroke-width=".55" opacity=".30"/>
-      <path d="M260 9 C263 13 265 17 261 16 C258 15 258 11 260 9 Z" fill="none" stroke="#996515" stroke-width=".55" opacity=".26"/>
-      <path d="M275 7 C277 3 275 0 272 1 C272 4 274 7 275 7 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".22"/>
-      <path d="M289 6 C291 9 293 13 289 12 C286 11 286 7 289 6 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".18"/>
-      <!-- right secondary leaves -->
-      <path d="M208 27 C210 23 208 20 206 21 C205 24 207 27 208 27 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".30"/>
-      <path d="M221 21 C223 25 224 28 221 27 C218 26 218 22 221 21 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".26"/>
-      <!-- left tip -->
-      <circle cx="47" cy="5" r="3.2" fill="none" stroke="#996515" stroke-width=".65" opacity=".38"/>
-      <circle cx="47" cy="5" r="1.4" fill="#996515" opacity=".42"/>
-      <circle cx="35" cy="4" r="1.7" fill="none" stroke="#996515" stroke-width=".5" opacity=".24"/>
-      <circle cx="25" cy="3" r="1.0" fill="#996515" opacity=".15"/>
-      <!-- right tip -->
-      <circle cx="313" cy="5" r="3.2" fill="none" stroke="#996515" stroke-width=".65" opacity=".38"/>
-      <circle cx="313" cy="5" r="1.4" fill="#996515" opacity=".42"/>
-      <circle cx="325" cy="4" r="1.7" fill="none" stroke="#996515" stroke-width=".5" opacity=".24"/>
-      <circle cx="335" cy="3" r="1.0" fill="#996515" opacity=".15"/>
-      <!-- secondary tips -->
-      <circle cx="128" cy="18" r="2" fill="#996515" opacity=".36"/>
-      <circle cx="128" cy="18" r="3.5" fill="none" stroke="#996515" stroke-width=".5" opacity=".20"/>
-      <circle cx="232" cy="18" r="2" fill="#996515" opacity=".36"/>
-      <circle cx="232" cy="18" r="3.5" fill="none" stroke="#996515" stroke-width=".5" opacity=".20"/>
-    </svg>
-  </div>
 
   <!-- ── 3. FECHA · RASCA PARA DESCUBRIR ── -->
   <section id="fecha">
@@ -1659,6 +1702,8 @@ html{background:var(--bg)}
   <!-- ── 4. CUENTA REGRESIVA ── -->
   <section id="countdown" class="sec sec--wine">
     <canvas class="lp-seda"></canvas>
+    <img class="rp-encaje rp-encaje--top" src="rep/encaje-rosas.webp" alt="" aria-hidden="true">
+    <img class="rp-liston rp-liston--top" src="rep/listones-arriba.webp" alt="" aria-hidden="true" width="900" height="298">
     <p class="eyebrow rv">Faltan</p>
     <h2 class="script-title rv">Cuenta Regresiva</h2>
     <div class="cd-grid">
@@ -1667,13 +1712,14 @@ html{background:var(--bg)}
       <div class="cd-box rv"><div class="cd-num" id="cdMins">00</div><div class="cd-lbl">Minutos</div></div>
       <div class="cd-box rv"><div class="cd-num" id="cdSecs">00</div><div class="cd-lbl">Segundos</div></div>
     </div>
+    <img class="rp-liston rp-liston--bot" src="rep/listones-abajo.webp" alt="" aria-hidden="true" width="900" height="297">
+    <img class="rp-encaje rp-encaje--bot" src="rep/encaje-rosas.webp" alt="" aria-hidden="true">
   </section>
 
-  <!-- ── HILO DE PERLAS ── -->
-  <div class="pearl-strand " aria-hidden="true"><svg viewBox="0 0 320 70" width="320" height="70"><path class="pl-thread" d="M6 10 Q160.0 62 314 10" fill="none" stroke="#C99A45" stroke-width=".7" opacity=".6"/><circle class="pl" cx="6.0" cy="10.0" r="2.2" fill="url(#pg)"/><circle class="pl" cx="21.4" cy="14.9" r="2.5" fill="url(#pg)"/><circle class="pl" cx="36.8" cy="19.4" r="2.7" fill="url(#pg)"/><circle class="pl" cx="52.2" cy="23.3" r="3.0" fill="url(#pg)"/><circle class="pl" cx="67.6" cy="26.6" r="3.2" fill="url(#pg)"/><circle class="pl" cx="83.0" cy="29.5" r="3.5" fill="url(#pg)"/><circle class="pl" cx="98.4" cy="31.8" r="3.8" fill="url(#pg)"/><circle class="pl" cx="113.8" cy="33.7" r="4.0" fill="url(#pg)"/><circle class="pl" cx="129.2" cy="35.0" r="4.3" fill="url(#pg)"/><circle class="pl" cx="144.6" cy="35.7" r="4.5" fill="url(#pg)"/><circle class="pl" cx="160.0" cy="36.0" r="4.8" fill="url(#pg)"/><circle class="pl" cx="175.4" cy="35.7" r="4.5" fill="url(#pg)"/><circle class="pl" cx="190.8" cy="35.0" r="4.3" fill="url(#pg)"/><circle class="pl" cx="206.2" cy="33.7" r="4.0" fill="url(#pg)"/><circle class="pl" cx="221.6" cy="31.8" r="3.8" fill="url(#pg)"/><circle class="pl" cx="237.0" cy="29.5" r="3.5" fill="url(#pg)"/><circle class="pl" cx="252.4" cy="26.6" r="3.2" fill="url(#pg)"/><circle class="pl" cx="267.8" cy="23.3" r="3.0" fill="url(#pg)"/><circle class="pl" cx="283.2" cy="19.4" r="2.7" fill="url(#pg)"/><circle class="pl" cx="298.6" cy="14.9" r="2.5" fill="url(#pg)"/><circle class="pl" cx="314.0" cy="10.0" r="2.2" fill="url(#pg)"/><line x1="160.0" y1="40" x2="160.0" y2="50" stroke="#C99A45" stroke-width=".7"/><circle class="pl pl-drop" cx="160.0" cy="57" r="6.6" fill="url(#pg)"/></svg></div>
 
   <!-- ── 6. FRASE ── -->
   <section id="quote" class="sec sec--bg">
+    <img class="rp-cisnes rv" src="rep/cisnes.webp" alt="" aria-hidden="true" width="674" height="302">
     <p class="quote-txt rv">
       &ldquo;La bendición que viene de la mano de Dios, despertó un día el amor entre nosotros para unirnos y juntos recorrer un solo camino. Es por ello que nos presentamos delante de Él y ponemos en sus manos nuestro matrimonio.&rdquo;
     </p>
@@ -1681,67 +1727,6 @@ html{background:var(--bg)}
     <div class="lp-niebla" aria-hidden="true"></div>
   </section>
 
-  <!-- ── ORNAMENTO A ── -->
-  <div class="ornament ornament--b2s rv">
-    <svg viewBox="0 0 360 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <!-- lozenge center -->
-      <path d="M180 23 L188 35 L180 47 L172 35 Z" fill="none" stroke="#996515" stroke-width=".9" opacity=".52"/>
-      <path d="M180 27 L185 35 L180 43 L175 35 Z" fill="none" stroke="#996515" stroke-width=".4" opacity=".24"/>
-      <circle cx="180" cy="35" r="1.9" fill="#996515" opacity=".50"/>
-      <!-- stem + jewel -->
-      <line x1="180" y1="47" x2="180" y2="57" stroke="#996515" stroke-width=".75" opacity=".38" stroke-linecap="round"/>
-      <circle cx="180" cy="59.5" r="2.4" fill="#996515" opacity=".44"/>
-      <circle cx="180" cy="59.5" r="4.8" fill="none" stroke="#996515" stroke-width=".6" opacity=".22"/>
-      <circle cx="180" cy="59.5" r="7.2" fill="none" stroke="#996515" stroke-width=".35" opacity=".12"/>
-      <!-- left main branch -->
-      <path d="M172 35 C156 32 136 24 112 16 C90 9 69 6 47 5" stroke="#996515" stroke-width=".85" opacity=".46" stroke-linecap="round" fill="none"/>
-      <!-- left secondary branch -->
-      <path d="M172 35 C161 31 146 25 128 18" stroke="#996515" stroke-width=".55" opacity=".32" stroke-linecap="round" fill="none"/>
-      <!-- right main branch -->
-      <path d="M188 35 C204 32 224 24 248 16 C270 9 291 6 313 5" stroke="#996515" stroke-width=".85" opacity=".46" stroke-linecap="round" fill="none"/>
-      <!-- right secondary branch -->
-      <path d="M188 35 C199 31 214 25 232 18" stroke="#996515" stroke-width=".55" opacity=".32" stroke-linecap="round" fill="none"/>
-      <!-- left main leaves -->
-      <path d="M160 29 C157 24 159 20 162 22 C163 26 161 29 160 29 Z" fill="none" stroke="#996515" stroke-width=".65" opacity=".44"/>
-      <path d="M150 26 C147 30 145 34 149 33 C152 32 152 28 150 26 Z" fill="none" stroke="#996515" stroke-width=".65" opacity=".42"/>
-      <path d="M138 21 C135 16 137 12 140 14 C141 18 139 21 138 21 Z" fill="none" stroke="#996515" stroke-width=".60" opacity=".38"/>
-      <path d="M127 17 C124 21 122 25 126 24 C129 23 129 19 127 17 Z" fill="none" stroke="#996515" stroke-width=".60" opacity=".36"/>
-      <path d="M113 12 C110 7 112 3 115 5 C116 9 114 12 113 12 Z" fill="none" stroke="#996515" stroke-width=".55" opacity=".30"/>
-      <path d="M100 9 C97 13 95 17 99 16 C102 15 102 11 100 9 Z" fill="none" stroke="#996515" stroke-width=".55" opacity=".26"/>
-      <path d="M85 7 C83 3 85 0 88 1 C88 4 86 7 85 7 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".22"/>
-      <path d="M71 6 C69 9 67 13 71 12 C74 11 74 7 71 6 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".18"/>
-      <!-- left secondary leaves -->
-      <path d="M152 27 C150 23 152 20 154 21 C155 24 153 27 152 27 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".30"/>
-      <path d="M139 21 C137 25 136 28 139 27 C142 26 142 22 139 21 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".26"/>
-      <!-- right main leaves -->
-      <path d="M200 29 C203 24 201 20 198 22 C197 26 199 29 200 29 Z" fill="none" stroke="#996515" stroke-width=".65" opacity=".44"/>
-      <path d="M210 26 C213 30 215 34 211 33 C208 32 208 28 210 26 Z" fill="none" stroke="#996515" stroke-width=".65" opacity=".42"/>
-      <path d="M222 21 C225 16 223 12 220 14 C219 18 221 21 222 21 Z" fill="none" stroke="#996515" stroke-width=".60" opacity=".38"/>
-      <path d="M233 17 C236 21 238 25 234 24 C231 23 231 19 233 17 Z" fill="none" stroke="#996515" stroke-width=".60" opacity=".36"/>
-      <path d="M247 12 C250 7 248 3 245 5 C244 9 246 12 247 12 Z" fill="none" stroke="#996515" stroke-width=".55" opacity=".30"/>
-      <path d="M260 9 C263 13 265 17 261 16 C258 15 258 11 260 9 Z" fill="none" stroke="#996515" stroke-width=".55" opacity=".26"/>
-      <path d="M275 7 C277 3 275 0 272 1 C272 4 274 7 275 7 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".22"/>
-      <path d="M289 6 C291 9 293 13 289 12 C286 11 286 7 289 6 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".18"/>
-      <!-- right secondary leaves -->
-      <path d="M208 27 C210 23 208 20 206 21 C205 24 207 27 208 27 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".30"/>
-      <path d="M221 21 C223 25 224 28 221 27 C218 26 218 22 221 21 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".26"/>
-      <!-- left tip -->
-      <circle cx="47" cy="5" r="3.2" fill="none" stroke="#996515" stroke-width=".65" opacity=".38"/>
-      <circle cx="47" cy="5" r="1.4" fill="#996515" opacity=".42"/>
-      <circle cx="35" cy="4" r="1.7" fill="none" stroke="#996515" stroke-width=".5" opacity=".24"/>
-      <circle cx="25" cy="3" r="1.0" fill="#996515" opacity=".15"/>
-      <!-- right tip -->
-      <circle cx="313" cy="5" r="3.2" fill="none" stroke="#996515" stroke-width=".65" opacity=".38"/>
-      <circle cx="313" cy="5" r="1.4" fill="#996515" opacity=".42"/>
-      <circle cx="325" cy="4" r="1.7" fill="none" stroke="#996515" stroke-width=".5" opacity=".24"/>
-      <circle cx="335" cy="3" r="1.0" fill="#996515" opacity=".15"/>
-      <!-- secondary tips -->
-      <circle cx="128" cy="18" r="2" fill="#996515" opacity=".36"/>
-      <circle cx="128" cy="18" r="3.5" fill="none" stroke="#996515" stroke-width=".5" opacity=".20"/>
-      <circle cx="232" cy="18" r="2" fill="#996515" opacity=".36"/>
-      <circle cx="232" cy="18" r="3.5" fill="none" stroke="#996515" stroke-width=".5" opacity=".20"/>
-    </svg>
-  </div>
 
   <!-- ── FAMILIA ── -->
   <section id="familia" class="sec">
@@ -1779,47 +1764,14 @@ html{background:var(--bg)}
     </div>
   </section>
 
-  <!-- ── ORNAMENTO B ── -->
-  <div class="ornament rv">
-    <svg viewBox="0 0 260 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <!-- fine rules -->
-      <line x1="10" y1="15.5" x2="113" y2="15.5" stroke="#996515" stroke-width=".75" opacity=".40"/>
-      <line x1="147" y1="15.5" x2="250" y2="15.5" stroke="#996515" stroke-width=".75" opacity=".40"/>
-      <line x1="10" y1="17.5" x2="113" y2="17.5" stroke="#996515" stroke-width=".3" opacity=".18"/>
-      <line x1="147" y1="17.5" x2="250" y2="17.5" stroke="#996515" stroke-width=".3" opacity=".18"/>
-      <!-- 4-petal blossom -->
-      <path d="M130 7 C127 9 127 13 130 14 C133 13 133 9 130 7 Z" fill="none" stroke="#996515" stroke-width=".75" opacity=".52"/>
-      <path d="M130 18 C127 19.5 127 23.5 130 25 C133 23.5 133 19.5 130 18 Z" fill="none" stroke="#996515" stroke-width=".75" opacity=".52"/>
-      <path d="M122 16 C122 13.5 118.5 12.5 117 14.5 C118.5 17 122 17 122 16 Z" fill="none" stroke="#996515" stroke-width=".75" opacity=".52"/>
-      <path d="M138 16 C138 13.5 141.5 12.5 143 14.5 C141.5 17 138 17 138 16 Z" fill="none" stroke="#996515" stroke-width=".75" opacity=".52"/>
-      <circle cx="130" cy="16" r="2.1" fill="#996515" opacity=".48"/>
-      <circle cx="130" cy="16" r="5.8" fill="none" stroke="#996515" stroke-width=".35" opacity=".22"/>
-      <!-- diamond accents -->
-      <path d="M97 15.5 L100 18 L97 20.5 L94 18 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".30"/>
-      <path d="M163 15.5 L166 18 L163 20.5 L160 18 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".30"/>
-      <path d="M72 15.5 L75 18 L72 20.5 L69 18 Z" fill="none" stroke="#996515" stroke-width=".45" opacity=".24"/>
-      <path d="M188 15.5 L191 18 L188 20.5 L185 18 Z" fill="none" stroke="#996515" stroke-width=".45" opacity=".24"/>
-      <!-- leaf pairs (stroke only) -->
-      <path d="M84 14 C82 11 84 9 86 10 C86 13 85 14 84 14 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".26"/>
-      <path d="M84 18 C82 21 84 23 86 22 C86 19 85 18 84 18 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".26"/>
-      <path d="M57 14 C55 11 57 9 59 10 C59 13 58 14 57 14 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".22"/>
-      <path d="M57 18 C55 21 57 23 59 22 C59 19 58 18 57 18 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".22"/>
-      <path d="M176 14 C178 11 176 9 174 10 C174 13 175 14 176 14 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".26"/>
-      <path d="M176 18 C178 21 176 23 174 22 C174 19 175 18 176 18 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".26"/>
-      <path d="M203 14 C205 11 203 9 201 10 C201 13 202 14 203 14 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".22"/>
-      <path d="M203 18 C205 21 203 23 201 22 C201 19 202 18 203 18 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".22"/>
-      <!-- end ornaments -->
-      <circle cx="10" cy="16.5" r="2.3" fill="#996515" opacity=".40"/>
-      <circle cx="10" cy="16.5" r="4.8" fill="none" stroke="#996515" stroke-width=".55" opacity=".20"/>
-      <circle cx="250" cy="16.5" r="2.3" fill="#996515" opacity=".40"/>
-      <circle cx="250" cy="16.5" r="4.8" fill="none" stroke="#996515" stroke-width=".55" opacity=".20"/>
-    </svg>
-  </div>
 
   <!-- ── 8. UBICACIÓN ── -->
   <section id="ubicacion" class="sec sec--bg">
     <p class="eyebrow rv">Dónde Celebramos</p>
     <h2 class="script-title rv">Ubicación</h2>
+    <p class="rp-venue rv">Hacienda de los Morales</p>
+    <p class="hero-city rv">Ciudad de México</p>
+    <img class="rp-medallon rv" src="rep/medallon-lugar.webp" alt="Medallón de encaje con la Hacienda de los Morales en relieve" width="700" height="933">
 
     <!-- Ceremonia religiosa -->
     <div class="loc-card rv">
@@ -1855,166 +1807,63 @@ html{background:var(--bg)}
     </a>
   </section>
 
-  <!-- ── ORNAMENTO B ── -->
-  <div class="ornament rv">
-    <svg viewBox="0 0 260 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <!-- fine rules -->
-      <line x1="10" y1="15.5" x2="113" y2="15.5" stroke="#996515" stroke-width=".75" opacity=".40"/>
-      <line x1="147" y1="15.5" x2="250" y2="15.5" stroke="#996515" stroke-width=".75" opacity=".40"/>
-      <line x1="10" y1="17.5" x2="113" y2="17.5" stroke="#996515" stroke-width=".3" opacity=".18"/>
-      <line x1="147" y1="17.5" x2="250" y2="17.5" stroke="#996515" stroke-width=".3" opacity=".18"/>
-      <!-- 4-petal blossom -->
-      <path d="M130 7 C127 9 127 13 130 14 C133 13 133 9 130 7 Z" fill="none" stroke="#996515" stroke-width=".75" opacity=".52"/>
-      <path d="M130 18 C127 19.5 127 23.5 130 25 C133 23.5 133 19.5 130 18 Z" fill="none" stroke="#996515" stroke-width=".75" opacity=".52"/>
-      <path d="M122 16 C122 13.5 118.5 12.5 117 14.5 C118.5 17 122 17 122 16 Z" fill="none" stroke="#996515" stroke-width=".75" opacity=".52"/>
-      <path d="M138 16 C138 13.5 141.5 12.5 143 14.5 C141.5 17 138 17 138 16 Z" fill="none" stroke="#996515" stroke-width=".75" opacity=".52"/>
-      <circle cx="130" cy="16" r="2.1" fill="#996515" opacity=".48"/>
-      <circle cx="130" cy="16" r="5.8" fill="none" stroke="#996515" stroke-width=".35" opacity=".22"/>
-      <!-- diamond accents -->
-      <path d="M97 15.5 L100 18 L97 20.5 L94 18 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".30"/>
-      <path d="M163 15.5 L166 18 L163 20.5 L160 18 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".30"/>
-      <path d="M72 15.5 L75 18 L72 20.5 L69 18 Z" fill="none" stroke="#996515" stroke-width=".45" opacity=".24"/>
-      <path d="M188 15.5 L191 18 L188 20.5 L185 18 Z" fill="none" stroke="#996515" stroke-width=".45" opacity=".24"/>
-      <!-- leaf pairs (stroke only) -->
-      <path d="M84 14 C82 11 84 9 86 10 C86 13 85 14 84 14 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".26"/>
-      <path d="M84 18 C82 21 84 23 86 22 C86 19 85 18 84 18 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".26"/>
-      <path d="M57 14 C55 11 57 9 59 10 C59 13 58 14 57 14 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".22"/>
-      <path d="M57 18 C55 21 57 23 59 22 C59 19 58 18 57 18 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".22"/>
-      <path d="M176 14 C178 11 176 9 174 10 C174 13 175 14 176 14 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".26"/>
-      <path d="M176 18 C178 21 176 23 174 22 C174 19 175 18 176 18 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".26"/>
-      <path d="M203 14 C205 11 203 9 201 10 C201 13 202 14 203 14 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".22"/>
-      <path d="M203 18 C205 21 203 23 201 22 C201 19 202 18 203 18 Z" fill="none" stroke="#996515" stroke-width=".5" opacity=".22"/>
-      <!-- end ornaments -->
-      <circle cx="10" cy="16.5" r="2.3" fill="#996515" opacity=".40"/>
-      <circle cx="10" cy="16.5" r="4.8" fill="none" stroke="#996515" stroke-width=".55" opacity=".20"/>
-      <circle cx="250" cy="16.5" r="2.3" fill="#996515" opacity=".40"/>
-      <circle cx="250" cy="16.5" r="4.8" fill="none" stroke="#996515" stroke-width=".55" opacity=".20"/>
-    </svg>
-  </div>
 
   <!-- ── 10. ITINERARIO ── -->
   <section id="itinerario" class="sec sec--bg">
+    <div class="rp-guirnalda" aria-hidden="true"><img src="rep/guirnalda-perlas.webp" alt="" width="1000" height="562"></div>
     <p class="eyebrow rv">Programa del Día</p>
     <h2 class="script-title rv">Itinerario</h2>
 
-    <div class="itin-grid" id="itinGrid">
-      <div class="itin-spine"></div>
-
-      <div class="itin-item itin-row-l">
-        <div class="itin-time">17:30</div>
-        <div class="itin-evt">Ceremonia Religiosa<br><span class="itin-sub">Parroquia San Agustín Polanco</span></div>
-      </div>
-      <div class="itin-dot-col"><div class="itin-dot"></div></div>
-      <div></div>
-
-      <div></div>
-      <div class="itin-dot-col"><div class="itin-dot"></div></div>
-      <div class="itin-item itin-item--r itin-row-r">
-        <div class="itin-time">20:00</div>
-        <div class="itin-evt">Recepción<br><span class="itin-sub">La Hacienda de los Morales</span></div>
-      </div>
-
-      <div class="itin-item itin-row-l">
-        <div class="itin-time">20:30</div>
-        <div class="itin-evt">Cena</div>
-      </div>
-      <div class="itin-dot-col"><div class="itin-dot"></div></div>
-      <div></div>
-
-      <div></div>
-      <div class="itin-dot-col"><div class="itin-dot"></div></div>
-      <div class="itin-item itin-item--r itin-row-r">
-        <div class="itin-time">21:00</div>
-        <div class="itin-evt">Baile<br><span class="itin-sub">Aquí es donde se define quién aguanta.</span></div>
-      </div>
-
-      <div class="itin-item itin-row-l">
-        <div class="itin-time">01:00</div>
-        <div class="itin-evt">Cierre y las ultimas fotos</div>
-      </div>
-      <div class="itin-dot-col"><div class="itin-dot"></div></div>
-      <div></div>
-    </div>
-
+    <ol class="rp-itin">
+      <li class="rp-it rv">
+        <img class="rp-ico" src="rep/icono-ceremonia.webp" alt="" aria-hidden="true" width="360" height="360">
+        <span class="rp-hora">17:30</span>
+        <span class="rp-punto" aria-hidden="true"></span>
+        <span class="rp-txt"><b>Ceremonia Religiosa</b><em>Parroquia San Agustín Polanco</em></span>
+      </li>
+      <li class="rp-it rv">
+        <img class="rp-ico" src="rep/icono-recepcion.webp" alt="" aria-hidden="true" width="360" height="360">
+        <span class="rp-hora">20:00</span>
+        <span class="rp-punto" aria-hidden="true"></span>
+        <span class="rp-txt"><b>Recepción</b><em>La Hacienda de los Morales</em></span>
+      </li>
+      <li class="rp-it rv">
+        <img class="rp-ico" src="rep/icono-cena.webp" alt="" aria-hidden="true" width="360" height="360">
+        <span class="rp-hora">20:30</span>
+        <span class="rp-punto" aria-hidden="true"></span>
+        <span class="rp-txt"><b>Cena</b></span>
+      </li>
+      <li class="rp-it rv">
+        <img class="rp-ico" src="rep/icono-baile.webp" alt="" aria-hidden="true" width="360" height="360">
+        <span class="rp-hora">21:00</span>
+        <span class="rp-punto" aria-hidden="true"></span>
+        <span class="rp-txt"><b>Baile</b><em>Aquí es donde se define quién aguanta.</em></span>
+      </li>
+      <li class="rp-it rv">
+        <img class="rp-ico" src="rep/icono-fotos.webp" alt="" aria-hidden="true" width="360" height="360">
+        <span class="rp-hora">01:00</span>
+        <span class="rp-punto" aria-hidden="true"></span>
+        <span class="rp-txt"><b>Cierre y las ultimas fotos</b></span>
+      </li>
+    </ol>
+    <img class="rp-mesa" src="rep/mesa-banquete.webp" alt="Dibujo de la mesa de banquete" width="900" height="449">
   </section>
 
-  <!-- ── ORNAMENTO A ── -->
-  <div class="ornament rv">
-    <svg viewBox="0 0 360 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <!-- lozenge center -->
-      <path d="M180 23 L188 35 L180 47 L172 35 Z" fill="none" stroke="#996515" stroke-width=".9" opacity=".52"/>
-      <path d="M180 27 L185 35 L180 43 L175 35 Z" fill="none" stroke="#996515" stroke-width=".4" opacity=".24"/>
-      <circle cx="180" cy="35" r="1.9" fill="#996515" opacity=".50"/>
-      <!-- stem + jewel -->
-      <line x1="180" y1="47" x2="180" y2="57" stroke="#996515" stroke-width=".75" opacity=".38" stroke-linecap="round"/>
-      <circle cx="180" cy="59.5" r="2.4" fill="#996515" opacity=".44"/>
-      <circle cx="180" cy="59.5" r="4.8" fill="none" stroke="#996515" stroke-width=".6" opacity=".22"/>
-      <circle cx="180" cy="59.5" r="7.2" fill="none" stroke="#996515" stroke-width=".35" opacity=".12"/>
-      <!-- left main branch -->
-      <path d="M172 35 C156 32 136 24 112 16 C90 9 69 6 47 5" stroke="#996515" stroke-width=".85" opacity=".46" stroke-linecap="round" fill="none"/>
-      <!-- left secondary branch -->
-      <path d="M172 35 C161 31 146 25 128 18" stroke="#996515" stroke-width=".55" opacity=".32" stroke-linecap="round" fill="none"/>
-      <!-- right main branch -->
-      <path d="M188 35 C204 32 224 24 248 16 C270 9 291 6 313 5" stroke="#996515" stroke-width=".85" opacity=".46" stroke-linecap="round" fill="none"/>
-      <!-- right secondary branch -->
-      <path d="M188 35 C199 31 214 25 232 18" stroke="#996515" stroke-width=".55" opacity=".32" stroke-linecap="round" fill="none"/>
-      <!-- left main leaves -->
-      <path d="M160 29 C157 24 159 20 162 22 C163 26 161 29 160 29 Z" fill="none" stroke="#996515" stroke-width=".65" opacity=".44"/>
-      <path d="M150 26 C147 30 145 34 149 33 C152 32 152 28 150 26 Z" fill="none" stroke="#996515" stroke-width=".65" opacity=".42"/>
-      <path d="M138 21 C135 16 137 12 140 14 C141 18 139 21 138 21 Z" fill="none" stroke="#996515" stroke-width=".60" opacity=".38"/>
-      <path d="M127 17 C124 21 122 25 126 24 C129 23 129 19 127 17 Z" fill="none" stroke="#996515" stroke-width=".60" opacity=".36"/>
-      <path d="M113 12 C110 7 112 3 115 5 C116 9 114 12 113 12 Z" fill="none" stroke="#996515" stroke-width=".55" opacity=".30"/>
-      <path d="M100 9 C97 13 95 17 99 16 C102 15 102 11 100 9 Z" fill="none" stroke="#996515" stroke-width=".55" opacity=".26"/>
-      <path d="M85 7 C83 3 85 0 88 1 C88 4 86 7 85 7 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".22"/>
-      <path d="M71 6 C69 9 67 13 71 12 C74 11 74 7 71 6 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".18"/>
-      <!-- left secondary leaves -->
-      <path d="M152 27 C150 23 152 20 154 21 C155 24 153 27 152 27 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".30"/>
-      <path d="M139 21 C137 25 136 28 139 27 C142 26 142 22 139 21 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".26"/>
-      <!-- right main leaves -->
-      <path d="M200 29 C203 24 201 20 198 22 C197 26 199 29 200 29 Z" fill="none" stroke="#996515" stroke-width=".65" opacity=".44"/>
-      <path d="M210 26 C213 30 215 34 211 33 C208 32 208 28 210 26 Z" fill="none" stroke="#996515" stroke-width=".65" opacity=".42"/>
-      <path d="M222 21 C225 16 223 12 220 14 C219 18 221 21 222 21 Z" fill="none" stroke="#996515" stroke-width=".60" opacity=".38"/>
-      <path d="M233 17 C236 21 238 25 234 24 C231 23 231 19 233 17 Z" fill="none" stroke="#996515" stroke-width=".60" opacity=".36"/>
-      <path d="M247 12 C250 7 248 3 245 5 C244 9 246 12 247 12 Z" fill="none" stroke="#996515" stroke-width=".55" opacity=".30"/>
-      <path d="M260 9 C263 13 265 17 261 16 C258 15 258 11 260 9 Z" fill="none" stroke="#996515" stroke-width=".55" opacity=".26"/>
-      <path d="M275 7 C277 3 275 0 272 1 C272 4 274 7 275 7 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".22"/>
-      <path d="M289 6 C291 9 293 13 289 12 C286 11 286 7 289 6 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".18"/>
-      <!-- right secondary leaves -->
-      <path d="M208 27 C210 23 208 20 206 21 C205 24 207 27 208 27 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".30"/>
-      <path d="M221 21 C223 25 224 28 221 27 C218 26 218 22 221 21 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".26"/>
-      <!-- left tip -->
-      <circle cx="47" cy="5" r="3.2" fill="none" stroke="#996515" stroke-width=".65" opacity=".38"/>
-      <circle cx="47" cy="5" r="1.4" fill="#996515" opacity=".42"/>
-      <circle cx="35" cy="4" r="1.7" fill="none" stroke="#996515" stroke-width=".5" opacity=".24"/>
-      <circle cx="25" cy="3" r="1.0" fill="#996515" opacity=".15"/>
-      <!-- right tip -->
-      <circle cx="313" cy="5" r="3.2" fill="none" stroke="#996515" stroke-width=".65" opacity=".38"/>
-      <circle cx="313" cy="5" r="1.4" fill="#996515" opacity=".42"/>
-      <circle cx="325" cy="4" r="1.7" fill="none" stroke="#996515" stroke-width=".5" opacity=".24"/>
-      <circle cx="335" cy="3" r="1.0" fill="#996515" opacity=".15"/>
-      <!-- secondary tips -->
-      <circle cx="128" cy="18" r="2" fill="#996515" opacity=".36"/>
-      <circle cx="128" cy="18" r="3.5" fill="none" stroke="#996515" stroke-width=".5" opacity=".20"/>
-      <circle cx="232" cy="18" r="2" fill="#996515" opacity=".36"/>
-      <circle cx="232" cy="18" r="3.5" fill="none" stroke="#996515" stroke-width=".5" opacity=".20"/>
-    </svg>
-  </div>
 
   <!-- ── 12. DRESS CODE ── -->
   <section id="dresscode" class="sec" aria-label="Código de vestimenta">
-    <p class="eyebrow rv">Código de vestimenta</p>
-    <h2 class="script-title rv">Formal</h2>
-    <p class="dc-note rv">Acompáñanos vestido para la ocasión</p>
-
-    <div class="dc-figs rv">
-      <figure class="dc-fig">
-        <img src="caballero.png" alt="Caballero con traje formal oscuro" width="300" height="610">
-        <figcaption><span class="dc-fig-rol">Caballeros</span><span class="dc-fig-sub">Traje formal</span></figcaption>
-      </figure>
-      <figure class="dc-fig">
-        <img src="dama.png" alt="Dama con vestido largo formal" width="248" height="604">
-        <figcaption><span class="dc-fig-rol">Damas</span><span class="dc-fig-sub">Vestido formal</span></figcaption>
-      </figure>
+    <div class="rp-arco rv">
+      <img class="rp-arco-marco" src="rep/marco-arco.webp" alt="" aria-hidden="true" width="760" height="1013">
+      <canvas class="nacar-suelta rp-arco-perla rp-arco-perla--a" data-size="16" aria-hidden="true"></canvas>
+      <canvas class="nacar-suelta rp-arco-perla rp-arco-perla--b" data-size="12" aria-hidden="true"></canvas>
+      <canvas class="nacar-suelta rp-arco-perla rp-arco-perla--c" data-size="14" aria-hidden="true"></canvas>
+      <canvas class="nacar-suelta rp-arco-perla rp-arco-perla--d" data-size="11" aria-hidden="true"></canvas>
+      <div class="rp-arco-in">
+        <p class="eyebrow">Código de vestimenta</p>
+        <h2 class="script-title">Formal</h2>
+        <img class="rp-pareja" src="rep/pareja.webp" alt="Dibujo de una pareja en traje y vestido de gala" width="410" height="670">
+        <p class="dc-note">Acompáñanos vestido para la ocasión</p>
+      </div>
     </div>
 
     <div class="dc-avoid-block rv">
@@ -2041,8 +1890,6 @@ html{background:var(--bg)}
     </div>
   </section>
 
-  <!-- ── HILO DE PERLAS ── -->
-  <div class="pearl-strand " aria-hidden="true"><svg viewBox="0 0 320 70" width="320" height="70"><path class="pl-thread" d="M6 10 Q160.0 62 314 10" fill="none" stroke="#C99A45" stroke-width=".7" opacity=".6"/><circle class="pl" cx="6.0" cy="10.0" r="2.2" fill="url(#pg)"/><circle class="pl" cx="21.4" cy="14.9" r="2.5" fill="url(#pg)"/><circle class="pl" cx="36.8" cy="19.4" r="2.7" fill="url(#pg)"/><circle class="pl" cx="52.2" cy="23.3" r="3.0" fill="url(#pg)"/><circle class="pl" cx="67.6" cy="26.6" r="3.2" fill="url(#pg)"/><circle class="pl" cx="83.0" cy="29.5" r="3.5" fill="url(#pg)"/><circle class="pl" cx="98.4" cy="31.8" r="3.8" fill="url(#pg)"/><circle class="pl" cx="113.8" cy="33.7" r="4.0" fill="url(#pg)"/><circle class="pl" cx="129.2" cy="35.0" r="4.3" fill="url(#pg)"/><circle class="pl" cx="144.6" cy="35.7" r="4.5" fill="url(#pg)"/><circle class="pl" cx="160.0" cy="36.0" r="4.8" fill="url(#pg)"/><circle class="pl" cx="175.4" cy="35.7" r="4.5" fill="url(#pg)"/><circle class="pl" cx="190.8" cy="35.0" r="4.3" fill="url(#pg)"/><circle class="pl" cx="206.2" cy="33.7" r="4.0" fill="url(#pg)"/><circle class="pl" cx="221.6" cy="31.8" r="3.8" fill="url(#pg)"/><circle class="pl" cx="237.0" cy="29.5" r="3.5" fill="url(#pg)"/><circle class="pl" cx="252.4" cy="26.6" r="3.2" fill="url(#pg)"/><circle class="pl" cx="267.8" cy="23.3" r="3.0" fill="url(#pg)"/><circle class="pl" cx="283.2" cy="19.4" r="2.7" fill="url(#pg)"/><circle class="pl" cx="298.6" cy="14.9" r="2.5" fill="url(#pg)"/><circle class="pl" cx="314.0" cy="10.0" r="2.2" fill="url(#pg)"/><line x1="160.0" y1="40" x2="160.0" y2="50" stroke="#C99A45" stroke-width=".7"/><circle class="pl pl-drop" cx="160.0" cy="57" r="6.6" fill="url(#pg)"/></svg></div>
 
   <!-- ── 13. GALERÍA · CARRUSEL 3D ── -->
   <section id="galeria" class="g3" aria-label="Galería de fotos">
@@ -2067,7 +1914,7 @@ html{background:var(--bg)}
   </section>
 
   <!-- ── REGALOS ── -->
-  <section id="regalos">
+  <section id="regalos" class="rp-regalos">
     <p class="eyebrow rv">Mesa de Regalos</p>
     <h2 class="script-title rv">Lluvia de Sobres</h2>
     <div class="gift-card rv">
@@ -2087,71 +1934,11 @@ html{background:var(--bg)}
     </div>
   </section>
 
-  <!-- ── ORNAMENTO A ── -->
-  <div class="ornament rv">
-    <svg viewBox="0 0 360 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <!-- lozenge center -->
-      <path d="M180 23 L188 35 L180 47 L172 35 Z" fill="none" stroke="#996515" stroke-width=".9" opacity=".52"/>
-      <path d="M180 27 L185 35 L180 43 L175 35 Z" fill="none" stroke="#996515" stroke-width=".4" opacity=".24"/>
-      <circle cx="180" cy="35" r="1.9" fill="#996515" opacity=".50"/>
-      <!-- stem + jewel -->
-      <line x1="180" y1="47" x2="180" y2="57" stroke="#996515" stroke-width=".75" opacity=".38" stroke-linecap="round"/>
-      <circle cx="180" cy="59.5" r="2.4" fill="#996515" opacity=".44"/>
-      <circle cx="180" cy="59.5" r="4.8" fill="none" stroke="#996515" stroke-width=".6" opacity=".22"/>
-      <circle cx="180" cy="59.5" r="7.2" fill="none" stroke="#996515" stroke-width=".35" opacity=".12"/>
-      <!-- left main branch -->
-      <path d="M172 35 C156 32 136 24 112 16 C90 9 69 6 47 5" stroke="#996515" stroke-width=".85" opacity=".46" stroke-linecap="round" fill="none"/>
-      <!-- left secondary branch -->
-      <path d="M172 35 C161 31 146 25 128 18" stroke="#996515" stroke-width=".55" opacity=".32" stroke-linecap="round" fill="none"/>
-      <!-- right main branch -->
-      <path d="M188 35 C204 32 224 24 248 16 C270 9 291 6 313 5" stroke="#996515" stroke-width=".85" opacity=".46" stroke-linecap="round" fill="none"/>
-      <!-- right secondary branch -->
-      <path d="M188 35 C199 31 214 25 232 18" stroke="#996515" stroke-width=".55" opacity=".32" stroke-linecap="round" fill="none"/>
-      <!-- left main leaves -->
-      <path d="M160 29 C157 24 159 20 162 22 C163 26 161 29 160 29 Z" fill="none" stroke="#996515" stroke-width=".65" opacity=".44"/>
-      <path d="M150 26 C147 30 145 34 149 33 C152 32 152 28 150 26 Z" fill="none" stroke="#996515" stroke-width=".65" opacity=".42"/>
-      <path d="M138 21 C135 16 137 12 140 14 C141 18 139 21 138 21 Z" fill="none" stroke="#996515" stroke-width=".60" opacity=".38"/>
-      <path d="M127 17 C124 21 122 25 126 24 C129 23 129 19 127 17 Z" fill="none" stroke="#996515" stroke-width=".60" opacity=".36"/>
-      <path d="M113 12 C110 7 112 3 115 5 C116 9 114 12 113 12 Z" fill="none" stroke="#996515" stroke-width=".55" opacity=".30"/>
-      <path d="M100 9 C97 13 95 17 99 16 C102 15 102 11 100 9 Z" fill="none" stroke="#996515" stroke-width=".55" opacity=".26"/>
-      <path d="M85 7 C83 3 85 0 88 1 C88 4 86 7 85 7 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".22"/>
-      <path d="M71 6 C69 9 67 13 71 12 C74 11 74 7 71 6 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".18"/>
-      <!-- left secondary leaves -->
-      <path d="M152 27 C150 23 152 20 154 21 C155 24 153 27 152 27 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".30"/>
-      <path d="M139 21 C137 25 136 28 139 27 C142 26 142 22 139 21 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".26"/>
-      <!-- right main leaves -->
-      <path d="M200 29 C203 24 201 20 198 22 C197 26 199 29 200 29 Z" fill="none" stroke="#996515" stroke-width=".65" opacity=".44"/>
-      <path d="M210 26 C213 30 215 34 211 33 C208 32 208 28 210 26 Z" fill="none" stroke="#996515" stroke-width=".65" opacity=".42"/>
-      <path d="M222 21 C225 16 223 12 220 14 C219 18 221 21 222 21 Z" fill="none" stroke="#996515" stroke-width=".60" opacity=".38"/>
-      <path d="M233 17 C236 21 238 25 234 24 C231 23 231 19 233 17 Z" fill="none" stroke="#996515" stroke-width=".60" opacity=".36"/>
-      <path d="M247 12 C250 7 248 3 245 5 C244 9 246 12 247 12 Z" fill="none" stroke="#996515" stroke-width=".55" opacity=".30"/>
-      <path d="M260 9 C263 13 265 17 261 16 C258 15 258 11 260 9 Z" fill="none" stroke="#996515" stroke-width=".55" opacity=".26"/>
-      <path d="M275 7 C277 3 275 0 272 1 C272 4 274 7 275 7 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".22"/>
-      <path d="M289 6 C291 9 293 13 289 12 C286 11 286 7 289 6 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".18"/>
-      <!-- right secondary leaves -->
-      <path d="M208 27 C210 23 208 20 206 21 C205 24 207 27 208 27 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".30"/>
-      <path d="M221 21 C223 25 224 28 221 27 C218 26 218 22 221 21 Z" fill="none" stroke="#996515" stroke-width=".50" opacity=".26"/>
-      <!-- left tip -->
-      <circle cx="47" cy="5" r="3.2" fill="none" stroke="#996515" stroke-width=".65" opacity=".38"/>
-      <circle cx="47" cy="5" r="1.4" fill="#996515" opacity=".42"/>
-      <circle cx="35" cy="4" r="1.7" fill="none" stroke="#996515" stroke-width=".5" opacity=".24"/>
-      <circle cx="25" cy="3" r="1.0" fill="#996515" opacity=".15"/>
-      <!-- right tip -->
-      <circle cx="313" cy="5" r="3.2" fill="none" stroke="#996515" stroke-width=".65" opacity=".38"/>
-      <circle cx="313" cy="5" r="1.4" fill="#996515" opacity=".42"/>
-      <circle cx="325" cy="4" r="1.7" fill="none" stroke="#996515" stroke-width=".5" opacity=".24"/>
-      <circle cx="335" cy="3" r="1.0" fill="#996515" opacity=".15"/>
-      <!-- secondary tips -->
-      <circle cx="128" cy="18" r="2" fill="#996515" opacity=".36"/>
-      <circle cx="128" cy="18" r="3.5" fill="none" stroke="#996515" stroke-width=".5" opacity=".20"/>
-      <circle cx="232" cy="18" r="2" fill="#996515" opacity=".36"/>
-      <circle cx="232" cy="18" r="3.5" fill="none" stroke="#996515" stroke-width=".5" opacity=".20"/>
-    </svg>
-  </div>
 
   <!-- ── ÁLBUM COMPARTIDO ── -->
   <section id="album" class="sec sec--wine album-sec" data-lp-union="velo" data-lp-borde-bot="#3c071b">
     <canvas class="lp-seda"></canvas>
+    <img class="rp-encaje rp-encaje--top" src="rep/encaje-flores.webp" alt="" aria-hidden="true">
     <p class="eyebrow rv">Comparte el momento</p>
     <h2 class="script-title rv">Álbum de Fotos</h2>
     <p class="album-txt rv">Ayúdanos a guardar cada momento: sube aquí las fotos que tomes durante el evento.</p>
@@ -2169,6 +1956,7 @@ html{background:var(--bg)}
   <!-- ── 15. RSVP (Panel Celestial · X pases) ── -->
   <section id="rsvp" class="sec sec--wine" data-lp-borde-top="#3c071b">
     <canvas class="lp-seda"></canvas>
+    <img class="rp-relicario rv" src="rep/relicario.webp" alt="" aria-hidden="true" width="456" height="532">
     <p class="eyebrow rv">Confirma tu asistencia</p>
     <h2 class="script-title rv">R.S.V.P.</h2>
     <p class="rsvp-note rv">Nos encantaría contar contigo</p>
@@ -2225,7 +2013,9 @@ html{background:var(--bg)}
 
   <!-- ── 16. FOOTER ── -->
   <footer id="footer">
+    <img class="rp-encaje rp-encaje--cierre" src="rep/encaje-cierre.webp" alt="" aria-hidden="true">
     <canvas class="nacar-lluvia" data-n="6" aria-hidden="true"></canvas>
+    <img class="rp-anillos rv" src="rep/anillos.webp" alt="" aria-hidden="true" width="350" height="242">
     <div class="lp-niebla"></div>
     <div class="footer-names rv"><span class="lp-glints"><span class="lp-cascada lp-claro">Julieta &amp; Orlando</span></span></div>
     <div class="footer-date rv">24 &middot; Abril &middot; 2027</div>
@@ -2312,7 +2102,7 @@ function initEnvelope(){
   );
   /* Perlas sueltas sobre el sobre */
   const envPearls = document.getElementById('envPearls');
-  const PEARL_POS = [[5,22,8],[94,30,9],[4,64,7],[95,70,8],[10,92,9],[88,94,7],[50,4,6],[30,97,6]];
+  const PEARL_POS = [];
   PEARL_POS.forEach(function(p, i){
     const d = document.createElement('canvas');
     d.className = 'env-pearl';
@@ -2359,7 +2149,6 @@ function initEnvelope(){
     e.preventDefault();
 
     gsap.to(envTap, { opacity: 0, duration: .3 });
-    burst();
 
     /* Arrancar audio aquí, dentro del gesto del usuario, para que el navegador lo permita */
     const audio = document.getElementById('bgAudio');
@@ -2396,8 +2185,8 @@ function initEnvelope(){
   function checkFlash(){
     if (flashStarted) return;
     if (!isFinite(envVideo.duration)) return;
-    if (envVideo.currentTime >= envVideo.duration - 2){
-      startFlash(1.6);
+    if (envVideo.currentTime >= envVideo.duration - 0.12){
+      startFlash(0);
     }
   }
 
@@ -2406,25 +2195,22 @@ function initEnvelope(){
     startFlash(.5);
   }
 
+  /* sin destello blanco extra: la apertura termina en la misma tarjeta de la portada */
   function startFlash(dur){
     flashStarted = true;
-    gsap.to(envFlash, {
-      opacity: 1, duration: dur, ease: 'power2.in',
-      onComplete: finishSequence
-    });
+    finishSequence();
   }
 
   function finishSequence(){
     if (finished) return;
     finished = true;
     document.body.classList.add('opened');
-    envScreen.style.display = 'none';
     mainWrap.style.visibility = 'visible';
+    gsap.set(mainWrap, { opacity: 1 });
+    envFlash.style.display = 'none';
     initAll();
-    gsap.to(envFlash, { opacity: 0, duration: 1.8, ease: 'power1.out',
-      onComplete(){ envFlash.style.display = 'none'; }
-    });
-    gsap.to(mainWrap, { opacity: 1, duration: 1.6, delay: 0.15, ease: 'power1.out' });
+    /* la portada ya está debajo con el mismo cuadro: el sobre solo se desvanece */
+    gsap.to(envScreen, { opacity: 0, duration: .7, ease: 'power1.out', onComplete(){ envScreen.style.display = 'none'; } });
   }
 
   envScreen.addEventListener('click', onTap, { passive: false });
@@ -3267,7 +3053,7 @@ initEnvelope();
 <script>
 window.LP_CONFIG={flareMini:'assets/flare-mini.webp',
   seda:{sombra:'#1c020b',base:'#4d0e27',luz:'#F3DCA6'},
-  borde:'#FBF6EE',fundido:200,
+  borde:'#F4EFEB',fundido:200,
   cortina:{sombra:'#5E3C0B',base:'#B8862F',luz:'#FFF3D6'},
   niebla:'247,231,206'};
 </script>
@@ -3450,6 +3236,27 @@ window.LP_CONFIG={flareMini:'assets/flare-mini.webp',
       }).observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['data-en', 'data-es', 'data-en-html', 'title', 'aria-label', 'placeholder'] });
     })
     .catch(function(){});
+})();
+</script>
+<script>
+/* ═════ RÉPLICA · entradas como en el reel ═════ */
+(function(){
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function cuandoSeVea(el, cb, m){
+    if (!el) return;
+    if (reduce || !('IntersectionObserver' in window)){ cb(); return; }
+    var io = new IntersectionObserver(function(es){ if (es[0].isIntersecting){ cb(); io.disconnect(); } }, { rootMargin: m || '0px 0px -18% 0px' });
+    io.observe(el);
+  }
+  /* listones que se dibujan desde el moño */
+  document.querySelectorAll('.rp-liston').forEach(function(l){
+    if (reduce) return;
+    l.classList.add('rp-draw');
+    cuandoSeVea(l, function(){ requestAnimationFrame(function(){ l.classList.add('rp-drawn'); l.classList.remove('rp-draw'); }); });
+  });
+  /* la mesa se dibuja de izquierda a derecha */
+  var mesa = document.querySelector('.rp-mesa');
+  cuandoSeVea(mesa, function(){ mesa.classList.add('rp-on'); });
 })();
 </script>
 </body>
