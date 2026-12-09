@@ -1624,6 +1624,71 @@ body,html{background:var(--bg)}
 }
 .nacar-colgantes{position:absolute;left:0;top:0;width:100%;height:240px;pointer-events:none;z-index:1;filter:drop-shadow(0 2px 2px rgba(74,22,40,.18))}
 #itinerario{padding-top:250px!important}
+
+/* ════════════ RÉPLICA · ronda 3: tarjetas minimalistas y detalles del reel ════════════ */
+/* Encaje curvo arriba y abajo de la cuenta regresiva */
+.rp-encaje.rp-curva{width:128%;filter:drop-shadow(0 5px 7px rgba(42,4,18,.28))}
+.rp-encaje--top.rp-curva{top:-30px;transform:translateX(-50%)}
+.rp-encaje--bot.rp-curva{bottom:-70px;transform:translateX(-50%) scaleY(-1)}
+#countdown{padding-top:180px!important;padding-bottom:200px!important}
+
+/* Cuenta regresiva sin cajas: números como en el reel */
+.cd-grid{gap:0!important;max-width:320px!important}
+.cd-box{background:none!important;border:none!important;box-shadow:none!important;padding:6px 0!important;overflow:visible!important}
+.cd-box .bx-rim,.cd-box .bx-sheen,.cd-box::after{display:none!important}
+.cd-num{font-family:'Instrument Serif',serif!important;font-weight:400!important;font-size:clamp(36px,10vw,44px)!important;letter-spacing:0}
+.cd-lbl{font-size:10.5px!important;letter-spacing:1.6px!important;color:#EADCCB!important;margin-top:2px!important}
+
+/* Ubicación: medallón grande y bloques de texto */
+.rp-medallon{width:min(94%,370px)!important;margin:14px auto 28px!important}
+.rp-lugar{text-align:center;margin:0 auto;max-width:330px}
+.rp-lugar-tipo{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:13px;letter-spacing:3.5px;text-transform:uppercase;color:var(--rp-ink)}
+.rp-lugar .rp-venue{font-size:36px;line-height:1.15;margin:4px 0 2px}
+.rp-lugar .hero-city{font-size:12px;letter-spacing:2.6px}
+.rp-pill{display:inline-flex;align-items:center;justify-content:center;min-height:46px;margin-top:16px;padding:0 34px;border:1px solid rgba(74,22,40,.45);border-radius:999px;
+  font-family:'Cormorant Garamond',serif;font-weight:700;font-size:13px;letter-spacing:3.5px;text-transform:uppercase;color:var(--rp-ink);text-decoration:none;background:transparent;transition:background .3s,color .3s}
+.rp-pill:hover{background:var(--rp-ink);color:#F6EEE2}
+.rp-pill--cal{margin-top:30px}
+.rp-sep{display:block;text-align:center;color:rgba(74,22,40,.5);font-size:14px;margin:26px 0}
+
+/* Familia: sin tarjeta, solo texto con filete fino (se conserva el destello del borde) */
+.fam-card{background:transparent!important;box-shadow:none!important;border:1px solid rgba(74,22,40,.14)!important;border-radius:2px!important;padding:18px 14px!important}
+.fam-card::before{display:none!important}
+.fam-card .bx-sheen{display:none}
+.fam-role{font-size:12px!important;letter-spacing:3.5px!important;color:#7a5a62!important}
+.fam-names{font-size:18px!important}
+
+/* Itinerario: corazón como marcador */
+.rp-punto{width:auto!important;height:auto!important;transform:none!important;background:none!important;color:var(--rp-ink);font-size:11px;line-height:1;margin:19px 0 0 3px!important}
+
+/* Código de vestimenta: arco como en el reel (casi todo el ancho) */
+.rp-arco{width:min(96%,380px)!important}
+.rp-arco-in{top:25%!important}
+.rp-pareja{height:min(40vw,170px)!important}
+
+/* RSVP: sin tarjeta clara, el formulario va directo sobre el vino */
+.rsvp-card{background:transparent!important;border:none!important;box-shadow:none!important;padding:8px 0 0!important;animation:none!important}
+.rsvp-card::before,.rsvp-card .bx-rim,.rsvp-card .bx-sheen,.rsvp-card .bx-flare{display:none!important}
+.rsvp-guest-lbl,.rsvp-contador-nota,.rsvp-contador-pie,.rsvp-msg label,.rsvp-pases-label,.mqr-hint{color:#EADCCB!important}
+.rsvp-guest,.rsvp-pases-num,.rsvp-contador-valor,.mqr-title{color:#F6EEE2!important}
+.rsvp-pases-display,.rsvp-contador{background:rgba(246,238,226,.06)!important;border:1px solid rgba(246,238,226,.28)!important}
+.rsvp-toggle-btn{background:transparent!important;border:1px solid rgba(246,238,226,.4)!important;color:#F6EEE2!important;border-radius:999px!important}
+.rsvp-toggle-btn.rsvp-toggle-selected-yes{background:#F6EEE2!important;color:#3c071b!important;border-color:#F6EEE2!important}
+.rsvp-toggle-btn.rsvp-toggle-selected-no{background:rgba(246,238,226,.14)!important;color:#F6EEE2!important}
+.rsvp-fields input,.rsvp-input,.rsvp-msg textarea{background:rgba(246,238,226,.06)!important;border:1px solid rgba(246,238,226,.32)!important;color:#F6EEE2!important;border-radius:4px!important}
+.rsvp-fields input::placeholder,.rsvp-msg textarea::placeholder{color:rgba(246,238,226,.55)!important}
+.rsvp-contador-btn{background:transparent!important;border-color:rgba(246,238,226,.5)!important;color:#F6EEE2!important}
+.btn-wa{background:transparent!important;border:1px solid rgba(246,238,226,.55)!important;color:#F6EEE2!important;box-shadow:none!important;border-radius:999px!important}
+.rsvp-gracias{background:transparent!important;border:1px solid rgba(246,238,226,.3)!important}
+.rsvp-gracias-title,.rsvp-gracias-icon{color:#F6EEE2!important}
+.rsvp-gracias-sub{color:#EADCCB!important}
+.rsvp-editar-btn{color:#F6EEE2!important;border-color:rgba(246,238,226,.45)!important}
+#rsvp-feedback{color:#F3DCA6}
+
+/* ronda 4: íconos en lápiz, mesa en diagonal y encaje del cierre con perlas hacia arriba */
+.rp-ico{filter:none!important;width:62px!important;height:56px!important}
+.rp-mesa{width:135%!important;margin:16px 0 0 -17%!important;transform:none}
+.rp-encaje--cierre{top:-40px!important;transform:translateX(-50%)!important;width:130%!important}
 </style>
 </head>
 <body>
@@ -1708,9 +1773,9 @@ body,html{background:var(--bg)}
   </section>
 
   <!-- ── 4. CUENTA REGRESIVA ── -->
-  <section id="countdown" class="sec sec--wine">
+  <section id="countdown" class="sec sec--wine" data-lp-borde-top="none" data-lp-borde-bot="none">
     <canvas class="lp-seda"></canvas>
-    <img class="rp-encaje rp-encaje--top" src="rep/encaje-rosas.webp" alt="" aria-hidden="true">
+    <img class="rp-encaje rp-encaje--top rp-curva" src="rep/encaje-rosas-curva.webp" alt="" aria-hidden="true">
     <img class="rp-liston rp-liston--top" src="rep/listones-arriba.webp" alt="" aria-hidden="true" width="900" height="298">
     <p class="eyebrow rv">Faltan</p>
     <h2 class="script-title rv">Cuenta Regresiva</h2>
@@ -1721,7 +1786,7 @@ body,html{background:var(--bg)}
       <div class="cd-box rv"><div class="cd-num" id="cdSecs">00</div><div class="cd-lbl">Segundos</div></div>
     </div>
     <img class="rp-liston rp-liston--bot" src="rep/listones-abajo.webp" alt="" aria-hidden="true" width="900" height="297">
-    <img class="rp-encaje rp-encaje--bot" src="rep/encaje-rosas.webp" alt="" aria-hidden="true">
+    <img class="rp-encaje rp-encaje--bot rp-curva" src="rep/encaje-rosas-curva.webp" alt="" aria-hidden="true">
   </section>
 
 
@@ -1777,40 +1842,26 @@ body,html{background:var(--bg)}
   <section id="ubicacion" class="sec sec--bg">
     <p class="eyebrow rv">Dónde Celebramos</p>
     <h2 class="script-title rv">Ubicación</h2>
-    <p class="rp-venue rv">Hacienda de los Morales</p>
-    <p class="hero-city rv">Ciudad de México</p>
     <img class="rp-medallon rv" src="rep/medallon-lugar.webp" alt="Medallón de encaje con la Hacienda de los Morales en relieve" width="700" height="933">
 
-    <!-- Ceremonia religiosa -->
-    <div class="loc-card rv">
-      <div class="loc-pin" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></div>
-      <div class="loc-name">Ceremonia</div>
-      <div class="loc-sub">Ceremonia Religiosa</div>
-      <div class="loc-hours">5:30 pm</div>
-      <div class="loc-city">Parroquia de San Agustín · Polanco, CDMX</div>
-      <iframe class="loc-map-embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="Mapa de la Parroquia de San Agustín"
-        src="https://maps.google.com/maps?q=Parroquia+de+San+Agust%C3%ADn,+Polanco,+Ciudad+de+M%C3%A9xico&output=embed&z=16"></iframe>
-      <a href="https://maps.app.goo.gl/etENnoiJzdbpqDQ49" target="_blank" rel="noopener" class="btn-map"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>Abrir en Google Maps</a>
+    <div class="rp-lugar rv">
+      <p class="rp-lugar-tipo">Ceremonia Religiosa &middot; 5:30 pm</p>
+      <p class="rp-venue">Parroquia de San Agustín</p>
+      <p class="hero-city">Polanco &middot; Ciudad de México</p>
+      <a href="https://maps.app.goo.gl/etENnoiJzdbpqDQ49" target="_blank" rel="noopener" class="rp-pill">Cómo llegar</a>
     </div>
 
-    <!-- Recepción -->
-    <div class="loc-card rv" style="margin-top:22px">
-      <div class="loc-pin" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></div>
-      <div class="loc-name">Recepción</div>
-      <div class="loc-sub">Hacienda de los Morales</div>
-      <div class="loc-hours">8:00 pm</div>
-      <div class="loc-city">Juan Vázquez de Mella 525 · Polanco, CDMX</div>
-      <iframe class="loc-map-embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="Mapa de la Hacienda de los Morales"
-        src="https://maps.google.com/maps?q=Hacienda+de+los+Morales,+Juan+V%C3%A1zquez+de+Mella+525,+Polanco,+Ciudad+de+M%C3%A9xico&output=embed&z=16"></iframe>
-      <a href="https://maps.app.goo.gl/ydc9Kqv8QrXqukef9" target="_blank" rel="noopener" class="btn-map"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>Abrir en Google Maps</a>
+    <span class="rp-sep rv" aria-hidden="true">&hearts;</span>
+
+    <div class="rp-lugar rv">
+      <p class="rp-lugar-tipo">Recepción &middot; 8:00 pm</p>
+      <p class="rp-venue">Hacienda de los Morales</p>
+      <p class="hero-city">Juan Vázquez de Mella 525 &middot; Polanco, CDMX</p>
+      <a href="https://maps.app.goo.gl/ydc9Kqv8QrXqukef9" target="_blank" rel="noopener" class="rp-pill">Cómo llegar</a>
     </div>
 
-    <!-- Calendario -->
-    <div class="loc-cal-divider rv"></div>
-    <p class="loc-cal-eyebrow rv">Agenda el día especial</p>
     <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Boda+Julieta+%26+Orlando&dates=20270424T233000Z/20270425T070000Z&details=Ceremonia+religiosa+17%3A30+%E2%80%94+Parroquia+de+San+Agust%C3%ADn.+Recepci%C3%B3n+20%3A00+en+Hacienda+de+los+Morales.&location=Parroquia+de+San+Agust%C3%ADn%2C+Polanco%2C+Ciudad+de+M%C3%A9xico"
-       target="_blank" rel="noopener" class="btn-cal rv">
-      <svg viewBox="0 0 24 24"><path d="M19 3h-1V1h-2v2H8V1H6v2H5C3.89 4 3 4.9 3 6v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V9h14v10zM7 11h5v5H7z"/></svg>
+       target="_blank" rel="noopener" class="rp-pill rp-pill--cal rv">
       Guardar en Mi Calendario
     </a>
   </section>
@@ -1826,31 +1877,31 @@ body,html{background:var(--bg)}
       <li class="rp-it rv">
         <img class="rp-ico" src="rep/icono-ceremonia.webp" alt="" aria-hidden="true" width="360" height="360">
         <span class="rp-hora">17:30</span>
-        <span class="rp-punto" aria-hidden="true"></span>
+        <span class="rp-punto" aria-hidden="true">&hearts;</span>
         <span class="rp-txt"><b>Ceremonia Religiosa</b><em>Parroquia San Agustín Polanco</em></span>
       </li>
       <li class="rp-it rv">
         <img class="rp-ico" src="rep/icono-recepcion.webp" alt="" aria-hidden="true" width="360" height="360">
         <span class="rp-hora">20:00</span>
-        <span class="rp-punto" aria-hidden="true"></span>
+        <span class="rp-punto" aria-hidden="true">&hearts;</span>
         <span class="rp-txt"><b>Recepción</b><em>La Hacienda de los Morales</em></span>
       </li>
       <li class="rp-it rv">
         <img class="rp-ico" src="rep/icono-cena.webp" alt="" aria-hidden="true" width="360" height="360">
         <span class="rp-hora">20:30</span>
-        <span class="rp-punto" aria-hidden="true"></span>
+        <span class="rp-punto" aria-hidden="true">&hearts;</span>
         <span class="rp-txt"><b>Cena</b></span>
       </li>
       <li class="rp-it rv">
         <img class="rp-ico" src="rep/icono-baile.webp" alt="" aria-hidden="true" width="360" height="360">
         <span class="rp-hora">21:00</span>
-        <span class="rp-punto" aria-hidden="true"></span>
+        <span class="rp-punto" aria-hidden="true">&hearts;</span>
         <span class="rp-txt"><b>Baile</b><em>Aquí es donde se define quién aguanta.</em></span>
       </li>
       <li class="rp-it rv">
         <img class="rp-ico" src="rep/icono-fotos.webp" alt="" aria-hidden="true" width="360" height="360">
         <span class="rp-hora">01:00</span>
-        <span class="rp-punto" aria-hidden="true"></span>
+        <span class="rp-punto" aria-hidden="true">&hearts;</span>
         <span class="rp-txt"><b>Cierre y las ultimas fotos</b></span>
       </li>
     </ol>
@@ -1962,7 +2013,7 @@ body,html{background:var(--bg)}
   </section>
 
   <!-- ── 15. RSVP (Panel Celestial · X pases) ── -->
-  <section id="rsvp" class="sec sec--wine" data-lp-borde-top="#3c071b">
+  <section id="rsvp" class="sec sec--wine" data-lp-borde-top="#3c071b" data-lp-borde-bot="none">
     <canvas class="lp-seda"></canvas>
     <img class="rp-relicario rv" src="rep/relicario.webp" alt="" aria-hidden="true" width="456" height="532">
     <p class="eyebrow rv">Confirma tu asistencia</p>
