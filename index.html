@@ -1689,6 +1689,19 @@ body,html{background:var(--bg)}
 .rp-ico{filter:none!important;width:62px!important;height:56px!important}
 .rp-mesa{width:135%!important;margin:16px 0 0 -17%!important;transform:none}
 .rp-encaje--cierre{top:-40px!important;transform:translateX(-50%)!important;width:130%!important}
+
+/* colores a evitar: una sola bolita que cambia difuminada */
+.dc-swatches{display:none!important}
+.dc-orb{position:relative;width:64px;height:64px;margin:6px auto 10px}
+.dc-orb::before{content:'';position:absolute;inset:-10px;border-radius:50%;background:radial-gradient(circle,rgba(153,101,21,.18),transparent 70%);filter:blur(4px)}
+.dc-orb-dot{position:absolute;inset:0;border-radius:50%;background:#fff;border:1px solid rgba(74,22,40,.22);
+  box-shadow:inset -6px -8px 14px rgba(60,7,27,.12),inset 6px 6px 12px rgba(255,255,255,.9),0 6px 16px rgba(60,7,27,.14);
+  transition:background-color 1.6s ease,filter 1.6s ease,transform 1.6s ease}
+.dc-orb-dot.fx{filter:blur(5px);transform:scale(.92)}
+.dc-orb-n{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:16px;letter-spacing:1px;color:var(--text);text-align:center;transition:opacity .8s ease,filter .8s ease;min-height:22px}
+.dc-orb-n.fx{opacity:0;filter:blur(4px)}
+/* barra inferior: solo el botón de menú */
+.xnav-mono,.xnav-share,.xnav-sep{display:none!important}
 </style>
 </head>
 <body>
@@ -1927,6 +1940,7 @@ body,html{background:var(--bg)}
 
     <div class="dc-avoid-block rv">
       <p class="dc-col-ttl">Colores a evitar</p>
+      <div class="dc-orb" aria-hidden="true"><span class="dc-orb-dot" id="dcOrbDot"></span></div><p class="dc-orb-n" id="dcOrbN">Blanco</p>
       <div class="dc-swatches" id="dcAvoidSwatches">
         <span class="dc-swatch" style="--d:0.00s"><span class="dc-swatch-dot" style="background:#FFFFFF"></span><span class="dc-swatch-n">Blanco</span></span>
         <span class="dc-swatch" style="--d:0.37s"><span class="dc-swatch-dot" style="background:#fefcdd"></span><span class="dc-swatch-n">Crema</span></span>
@@ -3322,6 +3336,14 @@ window.LP_CONFIG={flareMini:'assets/flare-mini.webp',
       scrollTrigger: { trigger: mesa, start: 'top bottom', end: 'bottom top', scrub: .5 } });
   }
 })();
+</script>
+<script>
+(function(){var d=document.getElementById('dcOrbDot'),n=document.getElementById('dcOrbN');if(!d)return;
+var L=[].map.call(document.querySelectorAll('#dcAvoidSwatches .dc-swatch'),function(e){return[e.querySelector('.dc-swatch-dot').style.background,e.querySelector('.dc-swatch-n').textContent]});
+var i=0;d.style.backgroundColor=L[0][0];n.textContent=L[0][1];
+setInterval(function(){i=(i+1)%L.length;d.classList.add('fx');n.classList.add('fx');
+setTimeout(function(){d.style.backgroundColor=L[i][0];n.textContent=L[i][1];n.classList.remove('fx')},800);
+setTimeout(function(){d.classList.remove('fx')},1000)},2600)})();
 </script>
 </body>
 </html>
