@@ -99,6 +99,39 @@
     return it;
   }
 
+
+  /* lluvia de perlas 3D: cada perla copia el cuadro vivo (luz y nácar en tiempo real),
+     con profundidad (tamaño, velocidad, nitidez), vaivén y destello cuando la luz la toca */
+  var FM = new Image(); FM.src = 'assets/flare-mini.webp';
+  function lluvia(cv){
+    var x = cv.getContext('2d'), d = 1, on = false, n = parseInt(cv.dataset.n || (innerWidth < 600 ? 8 : 12)), P = [];
+    function sz(){ d = fit(cv); }
+    for (var i = 0; i < n; i++){ var z = Math.random();
+      P.push({ x: Math.random(), y: Math.random() * 1.2 - .2, z: z, v: .018 + z * .03, s: 7 + z * 15, ph: Math.random() * 6.28, w: .4 + Math.random() * .6, g: Math.random() * 6.28 }); }
+    P.sort(function(a, b){ return a.z - b.z; });
+    sz(); addEventListener('resize', sz);
+    /* se registra en el motor para que el cuadro de luz siga vivo mientras se ve */
+    var it = { cv: cv, draw: function(){} }; observe(it, cv); items.push(it);
+    var last = 0;
+    (function loop(t){
+      if (it.on && !document.hidden){
+        var dt = Math.min(.05, (t - last) / 1000 || 0); last = t;
+        var W = cv.width, H = cv.height; x.clearRect(0, 0, W, H);
+        P.forEach(function(p){
+          if (!reduce){ p.y += p.v * dt * 1.6; if (p.y > 1.12){ p.y = -.12; p.x = Math.random(); } }
+          var X = (p.x + Math.sin(t / 1900 * p.w + p.ph) * .035) * W, Y = p.y * H, r = p.s * d;
+          x.globalAlpha = .55 + p.z * .45;
+          /* sombra suave: la perla flota */
+          x.drawImage(src, X - r, Y - r, r * 2, r * 2);
+          /* destello cuando pasa por la luz */
+          var gl = Math.pow(Math.max(0, Math.sin(t / 900 + p.g)), 24);
+          if (gl > .15 && FM.complete && p.z > .45){ var f = r * 2.6; x.globalAlpha = gl * .9; x.drawImage(FM, X - r * .35 - f / 2, Y - r * .4 - f / 2, f, f); }
+        });
+        x.globalAlpha = 1;
+      } else last = t;
+      requestAnimationFrame(loop);
+    })(0);
+  }
   var fr = 0;
   function loop(now){
     if (!document.hidden){
@@ -113,10 +146,11 @@
     requestAnimationFrame(loop);
   }
   render(0);
-  window.Nacar = { suelta: suelta, hilo: hilo, frame: src };
+  window.Nacar = { suelta: suelta, hilo: hilo, lluvia: lluvia, frame: src };
   function init(){
     document.querySelectorAll('canvas.nacar-suelta').forEach(suelta);
     document.querySelectorAll('.pearl-strand').forEach(hilo);
+    document.querySelectorAll('canvas.nacar-lluvia').forEach(lluvia);
     requestAnimationFrame(loop);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
