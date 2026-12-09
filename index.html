@@ -1574,7 +1574,7 @@ body,html{background:var(--bg)}
 .rp-txt{padding:14px 0 0 8px}
 .rp-txt b{display:block;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:14px;letter-spacing:3px;text-transform:uppercase;color:var(--rp-ink)}
 .rp-txt em{display:block;font-style:normal;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:16px;line-height:1.4;color:#5e4a50;margin-top:3px}
-.rp-mesa{display:block;width:118%;max-width:none;margin:10px 0 0 -9%;height:auto;clip-path:inset(0 100% 0 0)}
+.rp-mesa{display:block;width:118%;max-width:none;margin:10px 0 0 -9%;height:auto}
 .rp-mesa.rp-on{clip-path:inset(0 0 0 0);transition:clip-path 2.4s cubic-bezier(.5,0,.2,1)}
 
 /* Código de vestimenta: arco de encaje */
@@ -1607,15 +1607,23 @@ body,html{background:var(--bg)}
 
 .rp-cisnes,.rp-relicario,.rp-anillos,.rp-medallon,.rp-liston,.hero-lugar,.rp-mesa,.rp-arco-marco,.rp-pareja{height:auto}
 .rp-pareja{height:min(34vw,150px);width:auto}
-.rp-ico{filter:contrast(2.1) brightness(.78) saturate(.6);opacity:.85}
+.rp-ico{filter:contrast(1.6) brightness(.86);opacity:1}
 #dresscode{background:var(--bg)!important}
 .rp-arco-in{top:27%}
 .rp-relicario{width:110px}
 .rp-anillos{width:96px}
+#quote,#familia{background:var(--bg)!important}
+.rp-arco{width:min(94%,360px)!important}
+.rp-ico{width:56px;height:50px;object-fit:contain}
+.rp-cisnes{width:110px!important}
+.rp-medallon{width:min(76%,300px)!important}
+.rp-mesa{width:160%!important;margin:10px 0 0 -30%!important;transform:rotate(-8deg)}
 @media (prefers-reduced-motion:reduce){
   .rp-cisnes,.rp-liston,.rp-medallon,.rp-guirnalda img,.rp-ico,.rp-pareja,.rp-arco-perla,.rp-relicario,.rp-anillos{animation:none!important}
   .rp-mesa,.rp-liston.rp-draw{clip-path:none!important}
 }
+.nacar-colgantes{position:absolute;left:0;top:0;width:100%;height:240px;pointer-events:none;z-index:1;filter:drop-shadow(0 2px 2px rgba(74,22,40,.18))}
+#itinerario{padding-top:250px!important}
 </style>
 </head>
 <body>
@@ -1810,7 +1818,7 @@ body,html{background:var(--bg)}
 
   <!-- ── 10. ITINERARIO ── -->
   <section id="itinerario" class="sec sec--bg">
-    <div class="rp-guirnalda" aria-hidden="true"><img src="rep/guirnalda-perlas.webp" alt="" width="1000" height="562"></div>
+    <canvas class="nacar-colgantes" aria-hidden="true"></canvas>
     <p class="eyebrow rv">Programa del Día</p>
     <h2 class="script-title rv">Itinerario</h2>
 
@@ -3257,6 +3265,11 @@ window.LP_CONFIG={flareMini:'assets/flare-mini.webp',
   /* la mesa se dibuja de izquierda a derecha */
   var mesa = document.querySelector('.rp-mesa');
   cuandoSeVea(mesa, function(){ mesa.classList.add('rp-on'); });
+  /* la mesa avanza en diagonal con el scroll, como en el reel */
+  if (mesa && !reduce && window.gsap && window.ScrollTrigger){
+    gsap.fromTo(mesa, { xPercent: 14, yPercent: 10 }, { xPercent: -14, yPercent: -10, ease: 'none',
+      scrollTrigger: { trigger: mesa, start: 'top bottom', end: 'bottom top', scrub: .5 } });
+  }
 })();
 </script>
 </body>
