@@ -1702,6 +1702,25 @@ body,html{background:var(--bg)}
 .dc-orb-n.fx{opacity:0;filter:blur(4px)}
 /* barra inferior: solo el botón de menú */
 .xnav-mono,.xnav-share,.xnav-sep{display:none!important}
+
+/* ═══ cambios de la clienta 19-dic ═══ */
+.lux-lluvia{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+#footer>*:not(.lux-lluvia):not(.lp-niebla){position:relative;z-index:3}
+.rp-moños{position:absolute;left:50%;top:18px;width:min(108%,470px);transform:translateX(-50%);pointer-events:none;z-index:1;opacity:.9;animation:moSway 7s ease-in-out infinite}
+@keyframes moSway{0%,100%{transform:translateX(-50%) rotate(-.6deg) translateY(0)}50%{transform:translateX(-50%) rotate(.6deg) translateY(4px)}}
+#itinerario{padding-top:200px!important}
+.rp-medallon--2{margin:34px auto 26px!important}
+.dc-orb,.dc-orb-n{display:none!important}
+.dc-swatches{display:flex!important}
+.dc-swatch{animation:none!important}
+.dc-swatch-dot::after{display:none!important}
+.gift-opc{margin-top:26px;padding-top:22px;border-top:1px solid rgba(74,22,40,.14);text-align:center}
+.gift-dato{font-family:'Cormorant Garamond',serif;font-size:18px;color:var(--rp-ink);margin:4px 0}
+.gift-clabe{font-size:20px;letter-spacing:1.5px;font-weight:600}
+.gift-opc .rp-pill{cursor:pointer;font-size:12px;padding:0 26px;min-height:42px;margin-top:12px}
+.gift-logo{display:block;height:34px;width:auto;margin:10px auto 8px;opacity:.9}.gift-logo--bbva{height:28px}
+#regalos.rp-regalos{background:var(--bg)!important;position:relative;overflow:hidden;padding-top:190px!important;padding-bottom:110px!important}
+.rp-encaje--regalos{top:-10px;width:130%;transform:translateX(-50%)}
 </style>
 </head>
 <body>
@@ -1744,7 +1763,7 @@ body,html{background:var(--bg)}
   <!-- ── 1. HERO ── -->
   <section id="hero">
     <div class="hero-card" id="heroCard" role="img" aria-label="Tarjeta de encaje marfil"></div>
-    <canvas class="nacar-lluvia" data-n="7" aria-hidden="true"></canvas>
+    <canvas class="lux-lluvia" data-n="26" aria-hidden="true"></canvas>
     <div class="hero-content">
       <span class="hero-eyebrow rv">Nos casamos</span>
       <h1 class="hero-names rv" aria-label="Julieta y Orlando">
@@ -1771,7 +1790,7 @@ body,html{background:var(--bg)}
     <p class="eyebrow rv">Guarda la fecha</p>
     <h2 class="script-title rv">Nuestro Día</h2>
     <p class="scratch-hint rv">Rasca la tarjeta con tu dedo para descubrir la fecha</p>
-    <div class="scratch-wrap rv"><canvas class="nacar-suelta scratch-perla" data-size="46" aria-hidden="true"></canvas>
+    <div class="scratch-wrap rv">
     <div class="scratch-card" id="scratchCard">
       <div class="scratch-under">
         <span class="scratch-day">Sábado</span>
@@ -1828,26 +1847,7 @@ body,html{background:var(--bg)}
         <div class="fam-names"><span>María Luisa Landa</span><span><span class="fam-dag" title="En memoria">&dagger;</span> Oscar Acosta</span></div>
       </div>
     </div>
-    <p class="eyebrow rv" style="margin-top:46px">Nos acompañan como</p>
-    <h2 class="script-title rv">Padrinos</h2>
-    <div class="fam-grid">
-      <div class="fam-card rv">
-        <div class="fam-role">Padrinos de Velación</div>
-        <div class="fam-names"><span>María del Rocío Arzola</span><span>Martín Diaz</span></div>
-      </div>
-      <div class="fam-card rv">
-        <div class="fam-role">Padrinos de Lazo</div>
-        <div class="fam-names"><span>Aline Acosta</span><span>Felipe</span></div>
-      </div>
-      <div class="fam-card rv">
-        <div class="fam-role">Padrinos de Anillos</div>
-        <div class="fam-names"><span>Maxin</span><span>Martín</span></div>
-      </div>
-      <div class="fam-card rv">
-        <div class="fam-role">Padrinos de Arras</div>
-        <div class="fam-names"><span>Graciela Armas</span><span>Raul</span></div>
-      </div>
-    </div>
+    
   </section>
 
 
@@ -1855,7 +1855,7 @@ body,html{background:var(--bg)}
   <section id="ubicacion" class="sec sec--bg">
     <p class="eyebrow rv">Dónde Celebramos</p>
     <h2 class="script-title rv">Ubicación</h2>
-    <img class="rp-medallon rv" src="rep/medallon-lugar.webp" alt="Medallón de encaje con la Hacienda de los Morales en relieve" width="700" height="933">
+    <img class="rp-medallon rv" src="rep/medallon-iglesia.webp" alt="Medallón de encaje con la Parroquia de San Agustín en relieve" onerror="this.remove()">
 
     <div class="rp-lugar rv">
       <p class="rp-lugar-tipo">Ceremonia Religiosa &middot; 5:30 pm</p>
@@ -1864,7 +1864,7 @@ body,html{background:var(--bg)}
       <a href="https://maps.app.goo.gl/etENnoiJzdbpqDQ49" target="_blank" rel="noopener" class="rp-pill">Cómo llegar</a>
     </div>
 
-    <span class="rp-sep rv" aria-hidden="true">&hearts;</span>
+    <img class="rp-medallon rp-medallon--2 rv" src="rep/medallon-lugar.webp" alt="Medallón de encaje con la Hacienda de los Morales en relieve" width="643" height="861">
 
     <div class="rp-lugar rv">
       <p class="rp-lugar-tipo">Recepción &middot; 8:00 pm</p>
@@ -1882,7 +1882,7 @@ body,html{background:var(--bg)}
 
   <!-- ── 10. ITINERARIO ── -->
   <section id="itinerario" class="sec sec--bg">
-    <canvas class="nacar-colgantes" aria-hidden="true"></canvas>
+    <img class="rp-moños" src="rep/listones-vino.webp" alt="" aria-hidden="true">
     <p class="eyebrow rv">Programa del Día</p>
     <h2 class="script-title rv">Itinerario</h2>
 
@@ -1926,10 +1926,6 @@ body,html{background:var(--bg)}
   <section id="dresscode" class="sec" aria-label="Código de vestimenta">
     <div class="rp-arco rv">
       <img class="rp-arco-marco" src="rep/marco-arco.webp" alt="" aria-hidden="true" width="760" height="1013">
-      <canvas class="nacar-suelta rp-arco-perla rp-arco-perla--a" data-size="16" aria-hidden="true"></canvas>
-      <canvas class="nacar-suelta rp-arco-perla rp-arco-perla--b" data-size="12" aria-hidden="true"></canvas>
-      <canvas class="nacar-suelta rp-arco-perla rp-arco-perla--c" data-size="14" aria-hidden="true"></canvas>
-      <canvas class="nacar-suelta rp-arco-perla rp-arco-perla--d" data-size="11" aria-hidden="true"></canvas>
       <div class="rp-arco-in">
         <p class="eyebrow">Código de vestimenta</p>
         <h2 class="script-title">Formal</h2>
@@ -1957,41 +1953,18 @@ body,html{background:var(--bg)}
       <p class="dc-sug-note">A tu elección</p>
     </div>
 
-    <div class="no-kids rv" id="kids-policy">
-      <svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M5.5 21a7 7 0 0 1 13 0"/><line x1="18" y1="3" x2="21" y2="6"/><line x1="21" y1="3" x2="18" y2="6"/></svg>
-      <span>Esta celebración es exclusiva para adultos. Agradecemos tu comprensión.</span>
-    </div>
+    
   </section>
 
 
-  <!-- ── 13. GALERÍA · CARRUSEL 3D ── -->
-  <section id="galeria" class="g3" aria-label="Galería de fotos">
-    <div class="g3-fade g3-fade--top" aria-hidden="true"></div>
-    <div class="g3-ttl" id="g3Ttl">
-      <p class="eyebrow">Nosotros</p>
-      <h2 class="g3-h">Nuestra Historia</h2>
-    </div>
-    <div class="g3-scene" id="g3Scene">
-      <div class="g3-ring" id="g3Ring">
-        <div class="g3-c"><img src="foto1.jpg" alt="Julieta y Orlando" decoding="async"><div class="g3-r" style="background-image:url(foto1.jpg)"></div></div>
-        <div class="g3-c"><img src="foto2.jpg" alt="Julieta y Orlando" decoding="async"><div class="g3-r" style="background-image:url(foto2.jpg)"></div></div>
-        <div class="g3-c"><img src="foto3.jpg" alt="Julieta y Orlando" decoding="async"><div class="g3-r" style="background-image:url(foto3.jpg)"></div></div>
-        <div class="g3-c"><img src="foto4.jpg" alt="Julieta y Orlando" decoding="async"><div class="g3-r" style="background-image:url(foto4.jpg)"></div></div>
-        <div class="g3-c"><img src="foto5.jpg" alt="Julieta y Orlando" decoding="async"><div class="g3-r" style="background-image:url(foto5.jpg)"></div></div>
-        <div class="g3-c"><img src="foto6.jpg" alt="Julieta y Orlando" decoding="async"><div class="g3-r" style="background-image:url(foto6.jpg)"></div></div>
-      </div>
-    </div>
-    <p class="g3-hint">Arrastra para girar · toca para ver</p>
-    <div class="g3-fade g3-fade--bot" aria-hidden="true"></div>
-    <div class="g3-lb" id="g3Lb" aria-hidden="true"><button type="button" class="g3-x" aria-label="Cerrar">×</button><img alt=""></div>
-  </section>
+  
 
   <!-- ── REGALOS ── -->
   <section id="regalos" class="rp-regalos">
+    <img class="rp-encaje rp-encaje--regalos" src="rep/encaje-rosas.webp" alt="" aria-hidden="true">
     <p class="eyebrow rv">Mesa de Regalos</p>
     <h2 class="script-title rv">Lluvia de Sobres</h2>
     <div class="gift-card rv">
-      <canvas class="nacar-suelta gift-perla" data-size="40" aria-hidden="true"></canvas>
       <div class="gift-ico" aria-hidden="true">
         <svg viewBox="0 0 64 48" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round">
           <rect x="4" y="8" width="56" height="36" rx="3"/>
@@ -2004,6 +1977,19 @@ body,html{background:var(--bg)}
         Tu presencia es el regalo más valioso que podemos recibir.<br>
         Si deseas tener un detalle con nosotros, el día de la boda tendremos una <strong>lluvia de sobres</strong> para recibir tu obsequio en efectivo.
       </p>
+      <div class="gift-opc">
+        <p class="rp-lugar-tipo">Mesa de regalos</p>
+        <img class="gift-logo" src="rep/logo-liverpool.png" alt="Liverpool">
+        <p class="gift-dato">Evento <b>60098312</b></p>
+        <a class="rp-pill" href="https://mesaderegalos.liverpool.com.mx/milistaderegalos/60098312" target="_blank" rel="noopener">Ver mesa de regalos</a>
+      </div>
+      <div class="gift-opc">
+        <p class="rp-lugar-tipo">Para depósitos</p>
+        <img class="gift-logo gift-logo--bbva" src="rep/logo-bbva.png" alt="BBVA">
+        <p class="gift-dato">Julieta Díaz arzola</p>
+        <p class="gift-dato gift-clabe" id="giftClabe">012 180 01505223709 6</p>
+        <button type="button" class="rp-pill" id="giftCopy">Copiar número</button>
+      </div>
     </div>
   </section>
 
@@ -2086,8 +2072,8 @@ body,html{background:var(--bg)}
 
   <!-- ── 16. FOOTER ── -->
   <footer id="footer">
-    <img class="rp-encaje rp-encaje--cierre" src="rep/encaje-cierre.webp" alt="" aria-hidden="true">
-    <canvas class="nacar-lluvia" data-n="6" aria-hidden="true"></canvas>
+    <img class="rp-encaje rp-encaje--cierre" src="rep/encaje-rosas.webp" alt="" aria-hidden="true">
+    <canvas class="lux-lluvia" data-n="22" aria-hidden="true"></canvas>
     <img class="rp-anillos rv" src="rep/anillos.webp" alt="" aria-hidden="true" width="350" height="242">
     <div class="lp-niebla"></div>
     <div class="footer-names rv"><span class="lp-glints"><span class="lp-cascada lp-claro">Julieta &amp; Orlando</span></span></div>
@@ -2975,7 +2961,7 @@ window.celebrar = function(el){
 
 /* ═════════════ MENÚ FLOTANTE ═════════════ */
 (function(){
-  var SECS=[['fecha','Fecha'],['familia','Familia'],['ubicacion','Ubicación'],['itinerario','Itinerario'],['dresscode','Vestimenta'],['galeria','Galería'],['regalos','Regalos'],['album','Álbum'],['rsvp','Confirmar']]
+  var SECS=[['fecha','Fecha'],['familia','Familia'],['ubicacion','Ubicación'],['itinerario','Itinerario'],['dresscode','Vestimenta'],['regalos','Regalos'],['album','Álbum'],['rsvp','Confirmar']]
     .filter(function(x){return document.getElementById(x[0]);});
   var nav=document.getElementById('xnav'), links=document.getElementById('xnavLinks'), pill=document.getElementById('xnavPill'),
       sheet=document.getElementById('xsheet'), list=document.getElementById('xsheetList');
@@ -3344,6 +3330,32 @@ var i=0;d.style.backgroundColor=L[0][0];n.textContent=L[0][1];
 setInterval(function(){i=(i+1)%L.length;d.classList.add('fx');n.classList.add('fx');
 setTimeout(function(){d.style.backgroundColor=L[i][0];n.textContent=L[i][1];n.classList.remove('fx')},800);
 setTimeout(function(){d.classList.remove('fx')},1000)},2600)})();
+</script>
+<script>
+/* destellos: lucecitas que titilan y bajan despacio */
+(function(){
+var R=matchMedia('(prefers-reduced-motion: reduce)').matches;
+[].forEach.call(document.querySelectorAll('canvas.lux-lluvia'),function(cv){
+  var x=cv.getContext('2d'),N=+cv.dataset.n||20,P=[],W=0,H=0,dpr=Math.min(devicePixelRatio||1,2),vis=false;
+  function size(){W=cv.offsetWidth;H=cv.offsetHeight;cv.width=W*dpr;cv.height=H*dpr;x.setTransform(dpr,0,0,dpr,0,0)}
+  function mk(p,top){p.x=Math.random()*W;p.y=top?-10:Math.random()*H;p.z=.3+Math.random()*.7;p.v=(.08+Math.random()*.22)*p.z;
+    p.ph=Math.random()*6.28;p.w=.6+Math.random()*1.4;p.c=Math.random()<.6?'255,236,196':'255,250,240';return p}
+  size();for(var i=0;i<N;i++)P.push(mk({},false));
+  addEventListener('resize',size);
+  new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(cv);
+  function star(p,t){var tw=.5+.5*Math.sin(t*.0016*p.w+p.ph),a=(.25+.75*tw)*p.z,r=(1.2+p.z*2.6)*(.7+.5*tw);
+    var g=x.createRadialGradient(p.x,p.y,0,p.x,p.y,r*5);g.addColorStop(0,'rgba('+p.c+','+(a*.55)+')');g.addColorStop(1,'rgba('+p.c+',0)');
+    x.fillStyle=g;x.beginPath();x.arc(p.x,p.y,r*5,0,6.283);x.fill();
+    x.strokeStyle='rgba('+p.c+','+a+')';x.lineWidth=.8;x.beginPath();
+    x.moveTo(p.x-r*3.2,p.y);x.lineTo(p.x+r*3.2,p.y);x.moveTo(p.x,p.y-r*3.2);x.lineTo(p.x,p.y+r*3.2);x.stroke();
+    x.fillStyle='rgba(255,255,255,'+a+')';x.beginPath();x.arc(p.x,p.y,r*.55,0,6.283);x.fill()}
+  (function loop(t){requestAnimationFrame(loop);if(!vis)return;x.clearRect(0,0,W,H);
+    P.forEach(function(p){if(!R){p.y+=p.v;p.x+=Math.sin(t*.0004+p.ph)*.08}if(p.y>H+10)mk(p,true);star(p,t)})})(0);
+});
+var b=document.getElementById('giftCopy');if(b)b.addEventListener('click',function(){
+  var v=document.getElementById('giftClabe').textContent.replace(/\s/g,'');
+  (navigator.clipboard?navigator.clipboard.writeText(v):Promise.reject()).then(function(){b.textContent='¡Copiado!';setTimeout(function(){b.textContent='Copiar número'},1800)})});
+})();
 </script>
 </body>
 </html>
